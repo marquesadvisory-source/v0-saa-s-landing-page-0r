@@ -8,7 +8,7 @@ import s from "./capital-partners.module.css"
 export const metadata: Metadata = createMetadata({
   title: "Capital Partners",
   description:
-    "Capital partners, family offices, institutional investment relationships, Costa Rica real assets platform, origination, structuring and capital readiness with Marqués Advisory & Investments.",
+    "Marqués helps funds and family offices identify, assess and structure real asset opportunities in Costa Rica.",
   path: "/capital-partners",
 })
 

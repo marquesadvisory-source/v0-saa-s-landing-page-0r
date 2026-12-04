@@ -3,15 +3,15 @@ import { siteConfig } from "@/lib/site"
 import { seoImages } from "@/lib/seo-images"
 import { localeDefinitions, localePath, locales } from "@/lib/i18n/config"
 
-type SeoOptions = { title: string; description: string; path?: string; image?: string }
+type SeoOptions = { title: string; description: string; path?: string; image?: string; absoluteTitle?: boolean }
 
 export function absoluteUrl(path = "/") {
   if (path === "/") return siteConfig.domain
   return new URL(path, siteConfig.domain).toString()
 }
-export function createMetadata({ title, description, path = "/", image = siteConfig.ogImage }: SeoOptions): Metadata {
+export function createMetadata({ title, description, path = "/", image = siteConfig.ogImage, absoluteTitle = false }: SeoOptions): Metadata {
   const url = absoluteUrl(path)
-  const fullTitle = title.includes(siteConfig.name) ? title : title + " | " + siteConfig.name
+  const fullTitle = absoluteTitle || title.includes(siteConfig.name) ? title : title + " | " + siteConfig.name
   const imageInfo = seoImages[image]
   const languages = Object.fromEntries([
     ...locales.map(locale => [locale === "zh-cn" ? "zh-Hans" : locale, absoluteUrl(localePath(path, locale))]),

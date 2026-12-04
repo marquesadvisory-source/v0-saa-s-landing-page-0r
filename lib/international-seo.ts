@@ -277,7 +277,7 @@ export const internationalSeo: Record<string, LocalizedSeoEntry> = {
     description: {
       en: "Capital partner relationships, family offices and institutional investment context for Costa Rica real assets, origination, structuring and capital readiness.",
       es: "Relaciones con socios de capital, family offices y actores institucionales para originación, estructuración y preparación de activos reales en Costa Rica.",
-      fr: "Relations avec des partenaires en capital, family offices et acteurs institutionnels pour l’origination, la structuration et la préparation d’actifs réels au Costa Rica.",
+      fr: "Marqués accompagne les fonds et les family offices dans la recherche, l’analyse et la structuration d’investissements au Costa Rica.",
       "zh-cn": "面向资本合作伙伴、家族办公室及机构投资者，提供哥斯达黎加实物资产的项目发掘、架构设计和资本准备背景。",
     },
   },

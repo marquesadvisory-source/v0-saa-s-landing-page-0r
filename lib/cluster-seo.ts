@@ -11,11 +11,11 @@ type ClusterSeoByLocale = Partial<Record<Locale, ClusterSeoEntry>>
 const clusterSeo: Record<string, ClusterSeoByLocale> = {
   "/residency": {
     es: {
-      title: "Residencia en Costa Rica y residencia por inversión | Marqués",
-      description: "Conozca las principales vías de residencia en Costa Rica, incluida la residencia para inversionistas, sus requisitos clave y el proceso de revisión profesional con Marqués.",
+      title: "Residencia por inversión en Costa Rica | Marqués",
+      description: "Explore la residencia por inversión en Costa Rica con Marqués. Revise su inversión prevista, la documentación y los próximos pasos.",
     },
     fr: {
-      title: "Résidence au Costa Rica et résidence par investissement | Marqués",
+      title: "Résidence par investissement au Costa Rica | Marqués",
       description: "Découvrez les principales voies de résidence au Costa Rica, dont la résidence pour investisseurs, leurs exigences essentielles et l’accompagnement de Marqués.",
     },
     "zh-cn": {
@@ -87,7 +87,7 @@ export function applyClusterSeo(base: Metadata, pathname: string, locale: Locale
 
   return {
     ...base,
-    title: override.title,
+    title: { absolute: override.title },
     description: override.description,
     openGraph: base.openGraph ? {
       ...base.openGraph,

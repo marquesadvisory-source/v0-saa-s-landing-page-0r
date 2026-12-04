@@ -11,13 +11,15 @@ export const pageSeo = {
     path: "/investments", image: "/costa-rica-coast.jpg",
   },
   "/residency": {
-    title: "Costa Rica Residency & Residency by Investment | Marqués",
-    description: "Explore Costa Rica residency pathways, including Investor Residency, with Marqués. Understand residence options, key requirements and the role of professional review.",
+    title: "Costa Rica Residency by Investment | Marqués",
+    absoluteTitle: true,
+    description: "Explore investor residency in Costa Rica and review your planned investment, documents and next steps with Marqués.",
     path: "/residency", image: "/costa-rica-coast.jpg",
   },
   "/residency/real-estate": {
-    title: "Costa Rica Residency by Investment & Real Estate | Marqués",
-    description: "Understand how qualifying real estate may relate to Costa Rica Investor Residency. Property ownership alone does not establish eligibility; requirements and documentation remain subject to review.",
+    title: "Costa Rica Residency Through Real Estate | Marqués",
+    absoluteTitle: true,
+    description: "Buying property in Costa Rica? Learn what to review about the investment and its documentation before relying on it for investor residency.",
     path: "/residency/real-estate", image: "/architecture-interior.jpg",
   },
   "/real-estate": {
