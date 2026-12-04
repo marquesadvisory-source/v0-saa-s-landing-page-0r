@@ -45,6 +45,16 @@ export default function ResidencyRealEstate() {
       </div>
     </section>
 
+    <section className={s.section + " " + s.ivory} aria-labelledby="before-buying-property">
+      <div className={s.container + " " + s.split}>
+        <h2 id="before-buying-property"><T>Buying Property in Costa Rica? What to Review Before You Commit</T></h2>
+        <div className={s.copy}>
+          <p><T>If residency is part of your plan, review three things before signing a purchase agreement or paying a deposit: whether the proposed investment fits the residency route you’re considering, how the purchase will be documented, and whether the closing timeline works for you.</T></p>
+          <p><T>Already looking at a property? Tell us what you’re considering and when you expect to buy.</T></p>
+        </div>
+      </div>
+    </section>
+
     <section className={s.section + " " + s.navy}>
       <div className={s.container + " " + s.split}>
         <div><p className={s.eyebrow}><T>A PRIVATE CONVERSATION</T></p><h2><T>Your residence plans, considered individually.</T></h2></div>
