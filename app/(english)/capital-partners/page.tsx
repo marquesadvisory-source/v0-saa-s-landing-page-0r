@@ -2,15 +2,11 @@ import type { Metadata } from "next"
 import { SiteHeader } from "@/components/site-header"
 import { JsonLd } from "@/components/json-ld"
 import { breadcrumbSchema, createMetadata, webPageSchema } from "@/lib/seo"
+import { pageSeo } from "@/lib/page-seo"
 import { CapitalPartnersExperience } from "./capital-partners-experience"
 import s from "./capital-partners.module.css"
 
-export const metadata: Metadata = createMetadata({
-  title: "Capital Partners",
-  description:
-    "Marqués helps funds and family offices identify, assess and structure real asset opportunities in Costa Rica.",
-  path: "/capital-partners",
-})
+export const metadata: Metadata = createMetadata(pageSeo["/capital-partners"])
 
 export default function CapitalPartnersPage() {
   return (
@@ -21,12 +17,7 @@ export default function CapitalPartnersPage() {
             { name: "Home", path: "/" },
             { name: "Capital Partners", path: "/capital-partners" },
           ]),
-          webPageSchema({
-            title: "Capital Partners",
-            description:
-              "How Marqués Advisory & Investments works with capital partners and institutional counterparties around Costa Rica real asset opportunities.",
-            path: "/capital-partners",
-          }),
+          webPageSchema(pageSeo["/capital-partners"]),
         ]}
       />
 

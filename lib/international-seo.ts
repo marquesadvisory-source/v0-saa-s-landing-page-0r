@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import { localeDefinitions, localePath, type Locale } from "@/lib/i18n/config"
 import { absoluteUrl } from "@/lib/seo"
+import { pageSeo } from "@/lib/page-seo"
 import { siteConfig } from "@/lib/site"
 import type { Opportunity } from "@/lib/opportunities/types"
 import { propertyDescriptionForLocale } from "@/lib/opportunities/translation"
@@ -28,10 +29,10 @@ export const internationalSeo: Record<string, LocalizedSeoEntry> = {
       "zh-cn": "Marqués Advisory & Investments｜哥斯达黎加",
     },
     description: {
-      en: "A Costa Rican partner in Residence by Investment and strategic real assets, with private client real estate and capital relationships.",
-      es: "Un socio costarricense en residencia por inversión y activos reales estratégicos, con experiencia en bienes raíces para clientes privados y relaciones de capital.",
-      fr: "Un partenaire costaricien en résidence par investissement et actifs réels stratégiques, avec une expertise immobilière privée et des relations de capital.",
-      "zh-cn": "立足哥斯达黎加，专注投资居留、战略性实物资产、私人客户房地产及资本合作关系。",
+      en: pageSeo["/"].description,
+      es: "Marqués asesora en residencia por inversión en Costa Rica y ayuda a family offices y fondos a evaluar y estructurar inversiones inmobiliarias.",
+      fr: "Marqués conseille les clients privés en résidence par investissement et accompagne les fonds et family offices en immobilier au Costa Rica.",
+      "zh-cn": "Marqués 为私人客户提供哥斯达黎加投资居留咨询，并协助家族办公室和基金评估及设计房地产投资架构。",
     },
     image: "/costa-rica-coast.jpg",
   },
@@ -269,16 +270,16 @@ export const internationalSeo: Record<string, LocalizedSeoEntry> = {
   },
   "/capital-partners": {
     title: {
-      en: "Capital Partners | Marqués Advisory & Investments",
-      es: "Socios de capital | Marqués Advisory & Investments",
-      fr: "Partenaires en capital | Marqués Advisory & Investments",
-      "zh-cn": "资本合作伙伴｜Marqués Advisory & Investments",
+      en: pageSeo["/capital-partners"].title,
+      es: "Asesoría de inversión inmobiliaria en Costa Rica | Marqués",
+      fr: "Conseil en investissement immobilier au Costa Rica | Marqués",
+      "zh-cn": "哥斯达黎加房地产投资咨询｜Marqués",
     },
     description: {
-      en: "Capital partner relationships, family offices and institutional investment context for Costa Rica real assets, origination, structuring and capital readiness.",
-      es: "Relaciones con socios de capital, family offices y actores institucionales para originación, estructuración y preparación de activos reales en Costa Rica.",
+      en: pageSeo["/capital-partners"].description,
+      es: "Marqués ayuda a family offices y fondos a identificar, evaluar y estructurar inversiones inmobiliarias en Costa Rica y apoya la debida diligencia local.",
       fr: "Marqués accompagne les fonds et les family offices dans la recherche, l’analyse et la structuration d’investissements au Costa Rica.",
-      "zh-cn": "面向资本合作伙伴、家族办公室及机构投资者，提供哥斯达黎加实物资产的项目发掘、架构设计和资本准备背景。",
+      "zh-cn": "Marqués 协助家族办公室和基金寻找、评估及设计哥斯达黎加房地产投资架构，并提供当地尽职调查支持。",
     },
   },
   "/institutional-inquiry": {

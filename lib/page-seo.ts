@@ -2,7 +2,7 @@
 export const pageSeo = {
   "/": {
     title: "Marqués Advisory & Investments | Costa Rica",
-    description: "A Costa Rican partner in Residence by Investment and strategic real assets, with private client real estate and capital relationships.",
+    description: "Marqués advises private clients on Costa Rica residency by investment and helps family offices and funds evaluate and structure real estate investments.",
     path: "/", image: "/costa-rica-coast.jpg",
   },
   "/investments": {
@@ -41,5 +41,11 @@ export const pageSeo = {
     title: "Contact Marqués | Costa Rica Private Advisory",
     description: "Contact Marqués to discuss Costa Rica residency, real estate or investment objectives through a private enquiry or callback.",
     path: "/contact", image: "/costa-rica-coast.jpg",
+  },
+  "/capital-partners": {
+    title: "Costa Rica Real Estate Investment Advisory | Marqués",
+    absoluteTitle: true,
+    description: "Marqués helps family offices and funds identify, evaluate and structure real estate investments in Costa Rica, with local due diligence support.",
+    path: "/capital-partners",
   },
 } as const
