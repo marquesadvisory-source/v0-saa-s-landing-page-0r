@@ -5,7 +5,7 @@ import { ResidencyFooter } from "@/components/residency-editorial"
 import { SiteHeader } from "@/components/site-header"
 import { siteConfig } from "@/lib/site"
 import { FeaturedPropertyCards, type FeaturedProperty } from "./featured-properties"
-import { casaAtardecer, lasBrisasHomesite, villaEncanto } from "./additional-properties"
+import { casaAtardecer, casaAzurSerena, coralisHomesite, lasBrisasHomesite, villaCalma, villaEncanto } from "./additional-properties"
 import { pinillaText, pinillaImageAlt } from "./pinilla-translations"
 import type { Locale } from "@/lib/i18n/config"
 import { localizedMetadata } from "@/lib/international-seo"
@@ -24,6 +24,7 @@ const photos = {
 } as const
 
 const opportunities = [
+  casaAzurSerena,
   {
     name: "Casa Ensueño",
     kind: "residence",
@@ -71,6 +72,8 @@ const opportunities = [
       { file: "https://www.haciendapinilla.com/assets/real-estate/51/51-28.jpg?v=1777474959", alt: "Casa Ensueño official property gallery photo 28" },
     ],
   },
+  casaAtardecer,
+  villaCalma,
   {
     name: "Villa Senderos",
     kind: "residence",
@@ -113,8 +116,9 @@ const opportunities = [
       { file: "https://www.haciendapinilla.com/assets/real-estate/64/64-23.jpg?v=1792693170", alt: "Villa Senderos official property gallery photo 23" },
     ],
   },
-  casaAtardecer,
   villaEncanto,
+  coralisHomesite,
+  lasBrisasHomesite,
   {
     name: "El Jaguar",
     kind: "homesite",
@@ -149,7 +153,6 @@ const opportunities = [
       { file: "las-lapas-plan-detail.webp", alt: "Enlarged section of the Las Lapas lot layout beside the golf course", caption: "Site plan detail" },
     ],
   },
-  lasBrisasHomesite,
 ] satisfies readonly FeaturedProperty[]
 
 const estateHighlights = [
