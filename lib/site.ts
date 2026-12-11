@@ -2,6 +2,7 @@ export const siteConfig = {
   name: "Marqués Advisory & Investments",
   shortName: "Marqués Advisory",
   domain: "https://marquescr.com",
+  pinterestVerification: "7fc6880fad5225877ad70550757ec1c5",
   tagline: "From origination to monetization",
   description:
     "Private advisory for residency, real assets and investment opportunities in Costa Rica.",

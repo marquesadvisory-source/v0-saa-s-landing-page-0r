@@ -41,7 +41,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       index: !isNonProductionDeployment(), follow: !isNonProductionDeployment(),
       googleBot: { index: !isNonProductionDeployment(), follow: !isNonProductionDeployment(), "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     },
-    verification: { google: "mdWw-KcfuQNUAy1PGgRQxKgz_RX75PcqWhMcx0rgQcg" },
+    verification: {
+      google: "mdWw-KcfuQNUAy1PGgRQxKgz_RX75PcqWhMcx0rgQcg",
+      other: { "p:domain_verify": siteConfig.pinterestVerification },
+    },
   }
 }
 
