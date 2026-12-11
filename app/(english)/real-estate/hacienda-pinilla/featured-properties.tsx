@@ -29,6 +29,10 @@ function priceLabel({ price, startingPrice }: FeaturedProperty) {
 const imageBase = "/images/real-estate/hacienda-pinilla/"
 const imageSrc = (file: string) => file.startsWith("https://www.haciendapinilla.com/assets/real-estate/") ? file : imageBase + file
 
+function propertySlug(name: string) {
+  return name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-")
+}
+
 export function FeaturedPropertyCards({ opportunities, locale }: { opportunities: readonly FeaturedProperty[]; locale: Locale }) {
   const t = (message: string) => pinillaText(message, locale)
   const [selected, setSelected] = useState<FeaturedProperty | null>(null)
@@ -42,6 +46,18 @@ export function FeaturedPropertyCards({ opportunities, locale }: { opportunities
     setSelected(item)
   }
   const close = () => setSelected(null)
+
+  useEffect(() => {
+    const property = new URLSearchParams(window.location.search).get("property")
+    if (!property) return
+
+    const match = opportunities.find(item => propertySlug(item.name) === property)
+    if (!match) return
+
+    triggerRef.current = document.getElementById(`pinilla-property-${property}`)?.querySelector("button") ?? null
+    setImageIndex(0)
+    setSelected(match)
+  }, [opportunities])
 
   useEffect(() => {
     const dialog = dialogRef.current
@@ -67,7 +83,7 @@ export function FeaturedPropertyCards({ opportunities, locale }: { opportunities
     <div className={styles.propertyGrid}>
       {opportunities.map(item => {
         const isHomesite = item.kind === "homesite"
-        return <article className={styles.property} key={item.name}>
+        return <article id={`pinilla-property-${propertySlug(item.name)}`} className={styles.property} key={item.name}>
           <div className={styles.propertyOpenArea}>
             <PropertyGallery name={item.name} kind={item.kind} images={item.images} locale={locale} />
             <button type="button" className={styles.cardOpenButton} aria-label={`${t("View gallery & details")} · ${item.name}`} onClick={event => open(item, event.currentTarget)}>
