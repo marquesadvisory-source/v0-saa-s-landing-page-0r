@@ -1,0 +1,45 @@
+import Image from "next/image"
+import Link from "next/link"
+import { SiteHeader } from "@/components/site-header"
+import { insightsCopy, insightsImage, insightsPath, secondBasePath } from "@/lib/insights-copy"
+import { localePath, type Locale } from "@/lib/i18n/config"
+import { siteConfig } from "@/lib/site"
+import s from "./editorial.module.css"
+
+export function EditorialPage({ locale, article = false }: { locale: Locale; article?: boolean }) {
+  const copy = insightsCopy[locale]
+  const whatsapp = `${siteConfig.whatsapp}?text=${encodeURIComponent(copy.whatsapp)}`
+
+  return <>
+    <SiteHeader />
+    <main id="main-content" className={s.page}>
+      <div className={s.masthead}>
+        {article ? <Link href={localePath(insightsPath, locale)}>{copy.name}</Link> : null}
+        <h1>{article ? copy.title : copy.name}</h1>
+        <p>{article ? copy.intro : copy.indexIntro}</p>
+      </div>
+      {article ? <>
+        <Image className={s.cover} src={insightsImage} alt="" width={1400} height={933} sizes="(max-width: 1100px) 94vw, 1100px" preload />
+        <article className={s.reader}>
+          {copy.sections.map(section => <section key={section.title}>
+            <h2>{section.title}</h2>
+            <p>{section.body}</p>
+          </section>)}
+          <div className={s.links}>
+            <Link href={localePath("/residency", locale)}>{copy.residence}</Link>
+            <Link href={localePath("/real-estate", locale)}>{copy.property}</Link>
+          </div>
+        </article>
+        <section className={s.contact}>
+          <h2>{copy.consultTitle}</h2>
+          <p>{copy.service}</p>
+          <a className={s.primary} href={whatsapp}>{copy.consult} · WhatsApp</a>
+          <a href={`mailto:${siteConfig.email}`}>{copy.email}</a>
+        </section>
+      </> : <Link className={s.feature} href={localePath(secondBasePath, locale)}>
+        <Image src={insightsImage} alt="" width={1400} height={933} sizes="(max-width: 760px) 94vw, 620px" preload />
+        <div><h2>{copy.title}</h2><p>{copy.intro}</p><span aria-hidden="true">↗</span></div>
+      </Link>}
+    </main>
+  </>
+}
