@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { localeDefinitions, localePath, type Locale } from "@/lib/i18n/config"
 import { absoluteUrl } from "@/lib/seo"
 import { pageSeo } from "@/lib/page-seo"
+import { insightsCopy, insightsImage, insightsPath, secondBasePath } from "@/lib/insights-copy"
 import { siteConfig } from "@/lib/site"
 import type { Opportunity } from "@/lib/opportunities/types"
 import { propertyDescriptionForLocale } from "@/lib/opportunities/translation"
@@ -17,7 +18,7 @@ export const localizedRoutes = [
   "/partners", "/residency", "/residency/about-costa-rica", "/residency/real-estate",
   "/real-estate", "/real-estate/hacienda-pinilla", "/investments", "/investment-framework", "/projects",
   "/projects/plaza-los-mangos", "/projects/decima-avenida", "/capital-partners",
-  "/institutional-inquiry",
+  "/institutional-inquiry", insightsPath, secondBasePath,
 ] as const
 
 export const internationalSeo: Record<string, LocalizedSeoEntry> = {
@@ -352,7 +353,13 @@ export function localizedPropertyMetadata(asset: Opportunity, locale: Locale, pa
 }
 
 export function localizedMetadata(path: string, locale: Locale): Metadata {
-  const entry = internationalSeo[path]
+  const entry = path === insightsPath || path === secondBasePath
+    ? {
+        title: Object.fromEntries(Object.entries(insightsCopy).map(([code, copy]) => [code, `${path === insightsPath ? copy.name : copy.title} | Marqués Advisory`])),
+        description: Object.fromEntries(Object.entries(insightsCopy).map(([code, copy]) => [code, path === insightsPath ? copy.indexIntro : copy.intro])),
+        image: insightsImage,
+      }
+    : internationalSeo[path]
   if (!entry) return { robots: { index: false, follow: false } }
 
   const url = localizedUrl(path, locale)

@@ -25,6 +25,8 @@ import ResidencyLayout from "@/app/(english)/residency/layout"
 import { localeFromSegment } from "@/lib/i18n/config"
 import { hasCompletePropertyTranslation, localizedMetadata, localizedPropertyMetadata, localizedRoutes } from "@/lib/international-seo"
 import { applyClusterSeo } from "@/lib/cluster-seo"
+import { EditorialPage } from "@/app/(english)/insights/editorial"
+import { insightsPath, secondBasePath } from "@/lib/insights-copy"
 import { getPublicRealEstateOpportunities } from "@/lib/opportunities/repository"
 
 const pages: Record<string, ComponentType> = {
@@ -70,7 +72,7 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
   const locale = localeFromSegment(segment)
   if (!locale || locale === "en") return { robots: { index: false, follow: false } }
   const pathname = pagePath(path)
-  if (pathname === "/real-estate/hacienda-pinilla") return localizedMetadata(pathname, locale)
+  if (pathname === insightsPath || pathname === secondBasePath || pathname === "/real-estate/hacienda-pinilla") return localizedMetadata(pathname, locale)
   if (pages[pathname]) return applyClusterSeo(localizedMetadata(pathname, locale), pathname, locale)
 
   if (path?.length === 2 && path[0] === "real-estate") {
@@ -88,6 +90,7 @@ export default async function LocalizedPage({ params }: RouteProps) {
   if (!locale || locale === "en") notFound()
   const pathname = pagePath(path)
   if (pathname === "/real-estate/hacienda-pinilla") return <HaciendaPinillaPage locale={locale} />
+  if (pathname === insightsPath || pathname === secondBasePath) return <EditorialPage locale={locale} article={pathname === secondBasePath} />
   const Page = pages[pathname]
   if (Page) return pathname.startsWith("/residency") ? <ResidencyLayout><Page /></ResidencyLayout> : <Page />
 

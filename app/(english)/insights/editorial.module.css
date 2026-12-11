@@ -1,0 +1,64 @@
+.page {
+  --ink: #16352d;
+  --gold: #89642b;
+  background: #f7f3ea;
+  color: var(--ink);
+  padding: clamp(3rem, 8vw, 7rem) max(1.25rem, calc((100vw - 1100px) / 2)) clamp(3rem, 7vw, 6rem);
+}
+
+.masthead {
+  margin: 0 auto clamp(2rem, 5vw, 3.75rem);
+  max-width: 48rem;
+  text-align: center;
+}
+
+.masthead > a {
+  color: var(--gold);
+  display: inline-block;
+  margin-bottom: 1.1rem;
+  text-underline-offset: .25em;
+  text-decoration: underline;
+}
+
+.masthead h1, .page h2 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: .98;
+  text-wrap: balance;
+}
+
+.masthead h1 { font-size: clamp(3rem, 9vw, 6rem); }
+.masthead p { margin: 1rem auto 0; max-width: 37rem; line-height: 1.65; text-wrap: pretty; }
+
+.cover, .feature img { display: block; width: 100%; object-fit: cover; }
+.cover { aspect-ratio: 2.2; height: auto; }
+.feature img { height: 100%; min-height: 16rem; }
+.feature {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  background: #fbf9f3;
+  border: 1px solid #d8cdb8;
+}
+.feature:hover h2 { text-decoration: underline; text-underline-offset: .15em; }
+.feature div { padding: clamp(1.5rem, 5vw, 4rem); align-content: center; }
+.feature p, .reader p { line-height: 1.75; margin-top: .7rem; }
+.feature span { display: block; margin-top: 1rem; color: var(--gold); }
+
+.reader { max-width: 43rem; margin: auto; }
+.reader section { margin-top: clamp(2rem, 5vw, 4rem); }
+.page h2 { font-size: clamp(2rem, 4vw, 3.4rem); }
+.links { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin: 2rem 0 3rem; }
+.links a, .contact a { text-decoration: underline; text-underline-offset: .23em; }
+.links a:hover { color: var(--gold); }
+
+.contact { display: grid; justify-items: center; gap: 1.15rem; text-align: center; padding: clamp(1.75rem, 6vw, 4rem); background: var(--ink); color: #fbf9f3; }
+.contact p { max-width: 38rem; line-height: 1.65; }
+.contact .primary { background: #e4d1a0; color: var(--ink); font-weight: 650; padding: .8rem 1.2rem; text-decoration: none; }
+.contact .primary:hover { background: #f3e4ba; }
+.contact a:focus-visible { outline-color: #e4d1a0; }
+
+@media (max-width: 760px) {
+  .feature { grid-template-columns: 1fr; }
+  .feature img { height: auto; min-height: 0; aspect-ratio: 1.5; }
+  .cover { aspect-ratio: 1.5; }
+}

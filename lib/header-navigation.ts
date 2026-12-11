@@ -16,6 +16,7 @@ export const headerNavigation: readonly HeaderItem[] = [
       { label: "Residence by Investment", href: "/residency" },
       { label: "Luxury Real Estate", href: "/real-estate" },
       { label: "Private Client Services", href: "/services" },
+      { label: "Insights", href: "/insights" },
     ] }],
   },
   {
