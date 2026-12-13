@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react"
 import { ArrowUpRight, ChevronLeft, ChevronRight, X } from "lucide-react"
+import { PinterestSave } from "@/components/pinterest-save"
 import { PropertyGallery, type PropertyImage } from "./property-gallery"
 import { siteConfig } from "@/lib/site"
 import type { Locale } from "@/lib/i18n/config"
@@ -153,6 +154,12 @@ export function FeaturedPropertyCards({ opportunities, locale }: { opportunities
           {selected.narrative.map((paragraph,index) => <p key={index}>{paragraph}</p>)}
         </div>
         {selected.kind === "homesite" && <HomesiteOptions name={selected.name} locale={locale} />}
+        <PinterestSave
+          locale={locale}
+          path={`/real-estate/hacienda-pinilla?property=${propertySlug(selected.name)}`}
+          image={imageSrc(selected.images[0].file)}
+          description={`${selected.name} | Hacienda Pinilla, Costa Rica`}
+        />
         <div className={styles.dialogActions}>
           <a href={siteConfig.whatsapp + "?text=" + encodeURIComponent(`${t("Hello Marqués, I would like more information and a private consultation about")} ${selected.name} ${t("at Hacienda Pinilla.")}`)} target="_blank" rel="noopener noreferrer" className={styles.spotlightInquiry}>
             {t(selected.kind === "homesite" ? "Request homesite information" : "Request a private viewing")} <ArrowUpRight size={18} aria-hidden="true" />

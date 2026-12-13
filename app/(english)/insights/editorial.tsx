@@ -1,7 +1,8 @@
 import Image from "next/image"
 import Link from "next/link"
+import { PinterestSave } from "@/components/pinterest-save"
 import { SiteHeader } from "@/components/site-header"
-import { insightsCopy, insightsImage, insightsPath, secondBasePath } from "@/lib/insights-copy"
+import { insightsCopy, insightsImage, insightsPath, secondBasePath, insightsPinterestImage } from "@/lib/insights-copy"
 import { localePath, type Locale } from "@/lib/i18n/config"
 import { siteConfig } from "@/lib/site"
 import s from "./editorial.module.css"
@@ -28,6 +29,9 @@ export function EditorialPage({ locale, article = false }: { locale: Locale; art
           <div className={s.links}>
             <Link href={localePath("/residency", locale)}>{copy.residence}</Link>
             <Link href={localePath("/real-estate", locale)}>{copy.property}</Link>
+          </div>
+          <div className={s.save}>
+            <PinterestSave locale={locale} path={secondBasePath} image={insightsPinterestImage} description={copy.title} />
           </div>
         </article>
         <section className={s.contact}>

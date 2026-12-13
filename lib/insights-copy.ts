@@ -4,6 +4,8 @@ export const insightsPath = "/insights"
 export const secondBasePath = "/insights/second-base-costa-rica"
 export const insightsImage = "/images/optimized/architecture-interior-1400.webp"
 
+export const insightsPinterestImage = "/images/optimized/second-base-pinterest.jpg"
+
 type EditorialCopy = {
   name: string
   indexIntro: string
