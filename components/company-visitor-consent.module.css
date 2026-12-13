@@ -1,0 +1,54 @@
+.preferences {
+  padding: .45rem 1.25rem;
+  color: #f8f4eb;
+  background: #0d1b2a;
+}
+
+.preferences button,
+.banner a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.preferences button {
+  min-height: 44px;
+  font-size: .8125rem;
+  cursor: pointer;
+}
+
+.banner {
+  position: fixed;
+  z-index: 110;
+  inset-inline-start: max(.75rem, env(safe-area-inset-left));
+  inset-block-end: max(.75rem, env(safe-area-inset-bottom));
+  width: min(31rem, calc(100% - 1.5rem));
+  padding: 1rem;
+  border: 1px solid #d8cdb8;
+  border-radius: .4rem;
+  background: #fbf9f3;
+  color: #0d1b2a;
+  box-shadow: 0 8px 28px #0d1b2a22;
+}
+
+.banner h2 { font-size: 1rem; font-weight: 650; }
+.banner p { margin-block: .4rem .75rem; font-size: .875rem; line-height: 1.55; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+
+.actions button {
+  min-height: 44px;
+  padding: .45rem .7rem;
+  border: 1px solid #506377;
+  border-radius: .25rem;
+  background: #fff;
+  font-size: .8125rem;
+  cursor: pointer;
+}
+
+.actions button:hover { background: #eee8da; }
+
+.preferences button:focus-visible,
+.banner button:focus-visible,
+.banner a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

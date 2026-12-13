@@ -2,6 +2,7 @@ import type React from "react"
 import type { Metadata } from "next"
 import { Cormorant_Garamond, Inter } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
+import { CompanyVisitorConsent } from "@/components/company-visitor-consent"
 import { EnquiryProvider } from "@/components/enquiry-provider"
 import { FixedCallback } from "@/components/fixed-callback"
 import { LanguageProvider } from "@/components/language-provider"
@@ -45,6 +46,7 @@ export default function EnglishRootLayout({ children }: Readonly<{ children: Rea
     <LanguageProvider initialLocale="en">
       <JsonLd data={[organizationSchema(), websiteSchema()]} />
       <EnquiryProvider>{children}<FixedCallback /></EnquiryProvider>
+      <CompanyVisitorConsent />
       <Analytics />
     </LanguageProvider>
   </body></html>

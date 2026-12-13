@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { Cormorant_Garamond, Inter } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
+import { CompanyVisitorConsent } from "@/components/company-visitor-consent"
 import { EnquiryProvider } from "@/components/enquiry-provider"
 import { FixedCallback } from "@/components/fixed-callback"
 import { LanguageProvider } from "@/components/language-provider"
@@ -56,6 +57,7 @@ export default async function LocaleRootLayout({ children, params }: Readonly<{ 
     <LanguageProvider initialLocale={locale as Locale}>
       <JsonLd data={[organizationSchema(), websiteSchema()]} />
       <EnquiryProvider>{children}<FixedCallback /></EnquiryProvider>
+      <CompanyVisitorConsent />
       <Analytics />
     </LanguageProvider>
   </body></html>
