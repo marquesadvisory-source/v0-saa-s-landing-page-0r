@@ -5,6 +5,10 @@ import { useLanguage } from "@/components/language-provider"
 
 // Page-scoped wording leaves shared navigation and other Residence pages unchanged.
 const messages: Record<string, readonly [string, string, string]> = {
+  "Buying property in Costa Rica with residency in mind?": ["¿Está pensando en comprar una propiedad en Costa Rica y solicitar la residencia?","Vous envisagez d’acheter un bien au Costa Rica et d’y demander la résidence ?","考虑在哥斯达黎加购置房产并申请居留吗？"],
+  "Before you reserve a property, consider how you plan to use it, when your family wants to move, and what your legal and tax advisers should review before you commit.": ["Antes de reservar una propiedad, considere el uso que piensa darle, cuándo le gustaría mudarse con su familia y qué deberían revisar sus asesores legales y fiscales antes de comprometerse.","Avant de réserver un bien, réfléchissez à l’usage que vous souhaitez en faire, à la date à laquelle votre famille envisage de s’installer et aux points à examiner avec vos conseillers juridiques et fiscaux avant de vous engager.","预订房产前，请考虑房产的用途、家人的迁居时间，以及在作出承诺前应请法律和税务顾问审查哪些事项。"],
+  "Marqués helps private clients evaluate properties against those priorities and coordinate with qualified independent advisers.": ["Marqués ayuda a sus clientes privados a evaluar propiedades según esas prioridades y a coordinar con asesores independientes cualificados.","Marqués aide ses clients privés à évaluer les biens selon ces priorités et à coordonner les échanges avec des conseillers indépendants qualifiés.","Marqués 协助私人客户根据这些优先事项评估房产，并与具备资质的独立顾问协调。"],
+  "Discuss your plans with Marqués": ["Converse con Marqués sobre sus planes","Parlez de votre projet avec Marqués","与 Marqués 探讨您的计划"],
   "Documentation": ["Documentación", "Documentation", "文件手续"],
   "Residency": [
     "Residencia",

@@ -75,6 +75,21 @@ export default function ResidencyPage() {
       </div>
     </section>
 
+    <section id="before-you-buy" aria-labelledby="before-you-buy-title" className={s.section}>
+      <div className={s.container + " " + s.intro}>
+        <h2 id="before-you-buy-title"><T>Buying property in Costa Rica with residency in mind?</T></h2>
+        <div className={c.paragraphs}>
+          <p><T>Before you reserve a property, consider how you plan to use it, when your family wants to move, and what your legal and tax advisers should review before you commit.</T></p>
+          <p><T>Marqués helps private clients evaluate properties against those priorities and coordinate with qualified independent advisers.</T></p>
+          <div className={s.actions}>
+            <EnquiryButton kind="general" className={s.button}>
+              <T>Discuss your plans with Marqués</T><ArrowUpRight size={16} aria-hidden="true" />
+            </EnquiryButton>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="residence-program" className={s.section + " " + s.ivory} >
       <div className={s.container + " " + s.split}>
         <SeoImage src="/images/private-client/residence-program.webp" alt="Illustrative family breakfast overlooking a tropical mountain garden" loading="lazy" />
