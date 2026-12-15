@@ -21,8 +21,18 @@ function ProcessFlow({ stages, label }: { stages: readonly string[]; label: stri
 }
 
 export default function ResidencyPage() {
+  const guideCtaVariant = process.env.RESIDENCY_GUIDE_CTA_VARIANT === "private-enquiry"
+    ? "private-enquiry"
+    : "discuss-plans"
+  const guideCtaLabel = guideCtaVariant === "private-enquiry"
+    ? "Private Client Enquiry"
+    : "Discuss your plans with Marqués"
+  // Only the two fixed public variant values can enter this JSON data script.
+  const analyticsFlags = JSON.stringify({ "residency-guide-cta": guideCtaVariant })
+
   return <>
     <ResidencySchema name="Residence by Investment" path="/residency" />
+    <script type="application/json" data-flag-values="" dangerouslySetInnerHTML={{ __html: analyticsFlags }} />
     <section id="residency-hero" className={s.hero} >
       <SeoImage src="/costa-rica-coast.jpg" alt="Pacific coastline and forest in Costa Rica" fetchPriority="high" loading="eager" sizes="100vw" />
       <div className={s.container + " " + s.heroCopy}>
@@ -83,7 +93,7 @@ export default function ResidencyPage() {
           <p><T>Marqués helps private clients evaluate properties against those priorities and coordinate with qualified independent advisers.</T></p>
           <div className={s.actions}>
             <EnquiryButton kind="general" className={s.button}>
-              <T>Discuss your plans with Marqués</T><ArrowUpRight size={16} aria-hidden="true" />
+              <T>{guideCtaLabel}</T><ArrowUpRight size={16} aria-hidden="true" />
             </EnquiryButton>
           </div>
         </div>
