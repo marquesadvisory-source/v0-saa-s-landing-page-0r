@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react"
 import Image from "next/image"
 import { LocaleLink as Link } from "@/components/locale-link"
 import { track } from "@vercel/analytics"
+import { trackSiteEvent } from "@/lib/analytics/site-ga4"
 import { T, useLanguage } from "@/components/language-provider"
 import { ResidencyFooter } from "@/components/residency-editorial"
 import styles from "./partners.module.css"
@@ -61,7 +62,10 @@ export function PartnersExperience() {
       })
       const result = await response.json().catch(() => null)
       if (!response.ok || !result || result.ok !== true) throw new Error("Partner enquiry submission failed")
-      if (result.ignored !== true) trackClick("partner_enquiry_submitted")
+      if (result.ignored !== true) {
+        trackClick("partner_enquiry_submitted")
+        trackSiteEvent("generate_lead", { enquiry_type: "partner" })
+      }
       setSubmissionState("success")
     } catch {
       setSubmissionState("error")

@@ -7,7 +7,7 @@ import { ArrowUpRight, Download, Mail, MessageCircle, X } from "lucide-react"
 import { getEnquiryForm, type EnquiryKind } from "@/lib/forms/config"
 import { factSheets, getResidenceFactSheet } from "@/lib/documents"
 import { emitEvent } from "@/lib/analytics/events"
-import { trackResidenceGuide } from "@/lib/analytics/guide-ga4"
+import { trackSiteEvent } from "@/lib/analytics/site-ga4"
 import { siteConfig } from "@/lib/site"
 import s from "./enquiry.module.css"
 
@@ -44,6 +44,7 @@ export function EnquiryProvider({ children }: { children: ReactNode }) {
     trigger.current = document.activeElement as HTMLElement
     setLanguage(locale)
     setRequest(next)
+    if (next.kind !== "fact-sheet") trackSiteEvent("enquiry_open", { enquiry_type: next.kind })
     if (next.kind !== "fact-sheet") emitEvent({ name: next.kind === "callback" ? "callback_opened" : next.kind === "real-estate" ? "real_estate_enquiry_opened" : "general_enquiry_opened" })
   }
   const embed = request && request.kind !== "fact-sheet" ? getEnquiryForm(request.kind).publicUrl : null
@@ -63,8 +64,8 @@ export function EnquiryProvider({ children }: { children: ReactNode }) {
           <select id="guide-language" value={sheet.language} onChange={event => setLanguage(event.target.value)}>
             {factSheets.map(item => <option key={item.language} value={item.language}><T>{item.label}</T></option>)}
           </select>
-          <a className={s.primary} href={sheet.href} onClick={() => trackResidenceGuide("residence_guide_download", sheet.language)} download><T>Download Fact Sheet </T><Download size={17} /></a>
-          <a className={s.secondary} href={sheet.href} onClick={() => trackResidenceGuide("residence_guide_read", sheet.language)} target="_blank" rel="noopener noreferrer"><T>Read in browser </T><ArrowUpRight size={16} /></a>
+          <a className={s.primary} href={sheet.href} onClick={() => trackSiteEvent("residence_guide_download", { guide_language: sheet.language })} download><T>Download Fact Sheet </T><Download size={17} /></a>
+          <a className={s.secondary} href={sheet.href} onClick={() => trackSiteEvent("residence_guide_read", { guide_language: sheet.language })} target="_blank" rel="noopener noreferrer"><T>Read in browser </T><ArrowUpRight size={16} /></a>
         </> : <>
           {request.subject && <p className={s.subject}><T>{request.subject}</T></p>}
           {embed ? <iframe key={embed} src={embed} title={t(titles[request.kind]) + " - Zoho Forms"} className={s.embed} /> : <div data-integration-slot={request.kind}>
