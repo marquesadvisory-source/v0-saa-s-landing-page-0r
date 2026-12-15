@@ -12,6 +12,7 @@ export const siteConfig = {
   whatsapp: "https://wa.me/50672679806",
   linkedIn: "https://www.linkedin.com/company/marquesadvisory",
   logo: "/images/marques-official.png",
+  displayLogo: { src: "/images/optimized/marques-logo-528.webp", width: 528, height: 297 },
   ogImage: "/images/marques-official.png",
   disclaimer:
     "Marqués Advisory & Investments does not present this website as a public offering of securities, investment solicitation, regulated financial advice or guarantee of investment performance. All opportunities are evaluated privately and remain subject to appropriate diligence, documentation, regulatory compliance and legal review.",

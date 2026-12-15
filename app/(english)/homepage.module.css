@@ -32,7 +32,7 @@
 .goldRule { display: block; width: 48px; height: 1px; margin-top: 26px; background: var(--gold); }
 .heroMedia, .residenceMedia, .investmentsMedia { position: relative; min-width: 0; overflow: hidden; }
 .heroMedia { min-height: 520px; animation: home-image-in 1s cubic-bezier(0.2, 0.7, 0.2, 1) 80ms both; }
-.heroMedia img { object-fit: cover; object-position: 56% 57%; }
+.heroMedia img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 56% 57%; }
 .heroMedia::after { position: absolute; inset: 62% 0 0; background: linear-gradient(transparent, rgb(16 28 37 / 48%)); content: ""; pointer-events: none; }
 .heroMedia figcaption { position: absolute; z-index: 1; right: 32px; bottom: 25px; left: 32px; display: flex; align-items: center; gap: 11px; color: #fff; font-size: 11px; }
 .heroMedia figcaption span { color: #d9c391; }

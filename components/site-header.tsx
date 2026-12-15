@@ -147,7 +147,7 @@ export function SiteHeader() {
       </div>
       <div className={styles.main}>
         <Link href="/" className={styles.brand} aria-label={t(siteConfig.name + " home")}>
-          <img src={siteConfig.logo} alt={siteConfig.name} width={1672} height={941} />
+          <img {...siteConfig.displayLogo} alt={siteConfig.name} />
         </Link>
         <nav className={styles.desktopNav} aria-label={t("Main navigation")}>
           <ul className={styles.primaryList}>

@@ -2,6 +2,7 @@ import { LocaleLink as Link } from "@/components/locale-link"
 import { ArrowUpRight } from "lucide-react"
 import { Localized, T } from "@/components/language-provider"
 import { HomepageImage } from "@/components/homepage-image"
+import { SeoImage } from "@/components/seo-image"
 import { JsonLd } from "@/components/json-ld"
 import { SiteHeader } from "@/components/site-header"
 import { pageSeo } from "@/lib/page-seo"
@@ -32,7 +33,7 @@ export default function Home() {
             <p className={styles.heroDescription}><T>Private advisory for international clients, investors and capital partners through one trusted local relationship.</T></p>
           </div>
           <figure className={styles.heroMedia}>
-            <HomepageImage src="/costa-rica-coast.jpg" alt="Pacific coastline and forested headland in Costa Rica" sizes="(max-width: 760px) 100vw, (max-width: 1200px) 56vw, 55vw" priority />
+            <SeoImage src="/costa-rica-coast.jpg" alt="Pacific coastline and forested headland in Costa Rica" sizes="(max-width: 760px) 100vw, (min-width: 1680px) 908px, 54vw" fetchPriority="high" />
             <figcaption><T>Costa Rica</T><span aria-hidden="true">/</span><T>Pacific perspective</T></figcaption>
           </figure>
         </div>
@@ -177,7 +178,7 @@ export default function Home() {
       <div className={styles.container}>
         <div className={styles.footerTop}>
           <div className={styles.footerBrand}>
-            <Link href="/" aria-label={siteConfig.name + " home"}><Localized as="img" src={siteConfig.logo} alt={siteConfig.name} width={1672} height={941} /></Link>
+            <Link href="/" aria-label={siteConfig.name + " home"}><img {...siteConfig.displayLogo} alt={siteConfig.name} loading="lazy" /></Link>
             <p><T>A local perspective.</T><br /><T>An international outlook.</T></p>
           </div>
           {footerNavigation.map((group, index) => <div className={styles.footerGroup} key={group.label}>
