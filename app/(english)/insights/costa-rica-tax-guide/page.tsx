@@ -9,14 +9,8 @@ import { siteConfig } from "@/lib/site"
 import { taxInsight } from "@/lib/tax-insight"
 import s from "../editorial.module.css"
 
-const { title, description, path } = taxInsight
+const { title, description, path, cover } = taxInsight
 const url = absoluteUrl(path)
-const cover = {
-  src: "/images/editorial/costa-rica-taxation.webp",
-  width: 1600,
-  height: 800,
-  alt: "Calculator, notebook and financial charts on a wooden desk",
-}
 const baseMetadata = createMetadata({ title: "Costa Rica Tax Guide for Private Clients", description, path, image: cover.src })
 
 export const metadata: Metadata = {
@@ -34,7 +28,7 @@ export default function CostaRicaTaxGuidePage() {
 
   return <>
     <SiteHeader />
-    <main id="main-content" className={`${s.page} ${s.taxPage}`}>
+    <main id="main-content" className={`${s.page} ${s.belowHeader}`}>
       <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "Article",

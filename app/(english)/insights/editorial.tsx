@@ -1,5 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
+import { ArrowUpRight } from "lucide-react"
 import { SiteHeader } from "@/components/site-header"
 import { insightsCopy, insightsImage, insightsPath, secondBasePath } from "@/lib/insights-copy"
 import { localePath, type Locale } from "@/lib/i18n/config"
@@ -11,9 +12,17 @@ export function EditorialPage({ locale, article = false }: { locale: Locale; art
   const copy = insightsCopy[locale]
   const whatsapp = `${siteConfig.whatsapp}?text=${encodeURIComponent(copy.whatsapp)}`
 
+  const secondBase = {
+    path: localePath(secondBasePath, locale),
+    title: copy.title,
+    description: copy.intro,
+    cover: { src: insightsImage, alt: "", width: 1400, height: 933 },
+  }
+  const features = locale === "en" ? [taxInsight, secondBase] : [secondBase]
+
   return <>
     <SiteHeader />
-    <main id="main-content" className={s.page}>
+    <main id="main-content" className={`${s.page}${article ? "" : ` ${s.belowHeader}`}`}>
       <div className={s.masthead}>
         {article ? <Link href={localePath(insightsPath, locale)}>{copy.name}</Link> : null}
         <h1>{article ? copy.title : copy.name}</h1>
@@ -38,14 +47,21 @@ export function EditorialPage({ locale, article = false }: { locale: Locale; art
           <a href={`mailto:${siteConfig.email}`}>{copy.email}</a>
         </section>
       </> : <div className={s.features}>
-        {locale === "en" && <Link className={s.brief} href={taxInsight.path}>
-          <h2>{taxInsight.title}</h2>
-          <p>{taxInsight.description}</p>
-        </Link>}
-        <Link className={s.feature} href={localePath(secondBasePath, locale)}>
-          <Image src={insightsImage} alt="" width={1400} height={933} sizes="(max-width: 760px) 94vw, 620px" preload />
-          <div><h2>{copy.title}</h2><p>{copy.intro}</p><span aria-hidden="true">↗</span></div>
-        </Link>
+        {features.map(({ path, title, description, cover }, index) => (
+          <Link className={s.feature} key={path} href={path}>
+            <Image
+              {...cover}
+              className={path === taxInsight.path ? s.taxFeatureImage : undefined}
+              sizes="(max-width: 760px) 94vw, 620px"
+              preload={index === 0}
+            />
+            <div>
+              <h2>{title}</h2>
+              <p>{description}</p>
+              <ArrowUpRight aria-hidden="true" className={s.featureArrow} size={20} />
+            </div>
+          </Link>
+        ))}
       </div>}
     </main>
   </>

@@ -2,6 +2,12 @@ export const taxInsight = {
   path: "/insights/costa-rica-tax-guide",
   title: "Costa Rica Tax Guide",
   sectionLabel: "Taxation",
+  cover: {
+    src: "/images/editorial/costa-rica-taxation.webp",
+    width: 1600,
+    height: 800,
+    alt: "Calculator, notebook and financial charts on a wooden desk",
+  },
   description: "A private client guide to wealth and inheritance taxes, property ownership, rental income, and cross-border tax obligations in Costa Rica.",
   sections: [
     {
