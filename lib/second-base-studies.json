@@ -1,0 +1,600 @@
+[
+  {
+    "slug": "stability-and-legal-certainty",
+    "path": "/insights/stability-and-legal-certainty",
+    "title": "Stability and Legal Certainty",
+    "description": "What Costa Rica’s institutions and property records can tell a family before it commits capital.",
+    "intro": "Costa Rica’s democratic record is relevant when a family is choosing a second base. A purchase decision also requires a separate review of the property, the seller and the rights that will transfer. This study follows the evidence from the Constitution to the closing file.",
+    "sections": [
+      {
+        "id": "democratic-institutions",
+        "title": "Democratic Institutions",
+        "hook": "What gives Costa Rica’s democratic system continuity?",
+        "summary": "Costa Rica’s Constitution defines the country as a democratic republic and gives the independent Supreme Electoral Tribunal authority over electoral administration. That institutional design is relevant to families making long-term plans.",
+        "paragraphs": [
+          "The constitutional starting point is concrete. Article 1 defines Costa Rica as a democratic republic. Article 99 gives the Supreme Electoral Tribunal (TSE) exclusive responsibility for organizing, directing and supervising acts relating to suffrage and recognizes its independence. Article 102 sets out core functions. The TSE and the constitutional text provide primary evidence of the electoral framework.",
+          "For a family deciding where to spend time or hold property, those provisions give a basis for evaluating institutional continuity. The investment decision still turns on the type of right being acquired and which authorities have jurisdiction over it. Keep the country-level assessment and the transaction file distinct."
+        ],
+        "sources": [
+          {
+            "label": "Costa Rica Political Constitution · Articles 1, 99 and 102",
+            "url": "https://www.tse.go.cr/pdf/normativa/constitucion.pdf"
+          },
+          {
+            "label": "Supreme Electoral Tribunal · Electoral jurisdiction",
+            "url": "https://tse.go.cr/generalidades_jurisdiccion.html"
+          }
+        ],
+        "image": {
+          "file": "01_democratic-institutions.jpg",
+          "credit": "Pexels contributor",
+          "creditUrl": "https://www.pexels.com/el-gr/photo/39402244/",
+          "id": 39402244
+        }
+      },
+      {
+        "id": "peaceful-tradition",
+        "title": "A Peaceful Tradition",
+        "hook": "What does Costa Rica’s peaceful tradition mean for a family?",
+        "summary": "The Constitution prohibits a standing army. A family should still assess its local emergency routes, property management and insurance at the address it is considering.",
+        "paragraphs": [
+          "Article 12 prohibits a standing army and provides for police forces to maintain public order. It also describes narrow circumstances in which military forces may be organized under civilian authority. Those are more precise statements than a blanket claim that Costa Rica has no security institutions.",
+          "A family evaluating a particular residence should verify ordinary security arrangements, emergency access and the insurance it can actually obtain. A guarded condominium and an isolated home can have very different operating needs. Ask for written pricing, exclusions and who responds when the property is unoccupied."
+        ],
+        "sources": [
+          {
+            "label": "Costa Rica Political Constitution · Article 12",
+            "url": "https://www.tse.go.cr/pdf/normativa/constitucion.pdf"
+          }
+        ],
+        "image": {
+          "file": "02_peaceful-tradition.jpg",
+          "credit": "Laura Hilkovic",
+          "creditUrl": "https://www.pexels.com/photo/aerial-view-of-green-mountain-under-cloudy-sky-14714541/",
+          "id": 14714541
+        }
+      },
+      {
+        "id": "switzerland-comparison",
+        "title": "The Switzerland Comparison",
+        "hook": "Why is Costa Rica called the Switzerland of Central America?",
+        "summary": "Switzerland’s foreign ministry links the nickname to Costa Rica’s political stability and relative prosperity. For a buyer, the next question is what Costa Rican law says about the specific property.",
+        "paragraphs": [
+          "Switzerland’s Federal Department of Foreign Affairs uses the expression “Switzerland of Central America” in its bilateral brief and attributes it to political stability and relative economic prosperity. This gives the comparison an identifiable source and a defined basis.",
+          "A useful comparison is therefore institutional. The relevant rules for an actual acquisition come from Costa Rican property, zoning and concession law. Likewise, a family moving capital or changing tax residence needs separate advice for its own jurisdictions. The nickname supplies context for a conversation about a second base."
+        ],
+        "sources": [
+          {
+            "label": "Swiss Federal Department of Foreign Affairs · Bilateral relations with Costa Rica",
+            "url": "https://www.eda.admin.ch/en/bilateral-relations-switzerland-costa-rica"
+          }
+        ],
+        "image": {
+          "file": "03_switzerland-comparison.jpg",
+          "credit": "Mario Spencer",
+          "creditUrl": "https://www.pexels.com/photo/cloud-covered-mountains-in-costa-rica-s-bajos-del-toro-28518785/",
+          "id": 28518785
+        }
+      },
+      {
+        "id": "checking-property-rights",
+        "title": "Checking Property Rights",
+        "hook": "What should you verify before signing a Costa Rican purchase agreement?",
+        "summary": "Ask counsel to reconcile the registered title, survey plan and property rights, and confirm whether the parcel is titled or subject to a concession before committing funds.",
+        "paragraphs": [
+          "The National Registry offers property, plan, encumbrance and document records. Ask your Costa Rican lawyer and notary to confirm the registered owner, signing authority, mortgages, annotations and easements, then reconcile the survey plan with the site and documented access. If the seller is a company, verify who can bind it. Check permitted use and existing permits with the appropriate municipality.",
+          "Coastal property requires an additional distinction. The Maritime-Terrestrial Zone Law generally describes a 200-metre strip divided into public and restricted areas and includes exceptions under Article 6. An apparent beachfront boundary does not establish fee-simple ownership. Have counsel establish the applicable status and any concession terms, transfer approvals or restrictions before the deposit becomes non-refundable."
+        ],
+        "sources": [
+          {
+            "label": "National Registry · Property, surveys and encumbrances",
+            "url": "https://webdigital.rnpdigital.go.cr/registro_inmobiliario/"
+          },
+          {
+            "label": "National Territorial Information System · Maritime-Terrestrial Zone Law 6043",
+            "url": "https://www.snitcr.go.cr/pdfs/leyes/Ley-6043.pdf"
+          }
+        ],
+        "image": {
+          "file": "04_checking-property-rights.jpg",
+          "credit": "Pexels contributor",
+          "creditUrl": "https://www.pexels.com/photo/marketing-notebook-office-pen-97076/",
+          "id": 97076
+        }
+      }
+    ],
+    "cover": {
+      "src": "/images/editorial/second-base/stability-and-legal-certainty.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": "Costa Rican flag in San José",
+      "credit": "aboodi vesakaran",
+      "creditUrl": "https://www.pexels.com/photo/flag-of-costa-rica-swaying-by-the-wind-13966934/",
+      "file": "stability-and-legal-certainty.webp"
+    }
+  },
+  {
+    "slug": "quality-of-life-costa-rica",
+    "path": "/insights/quality-of-life-costa-rica",
+    "title": "Quality of Life in Costa Rica",
+    "description": "A practical comparison of healthcare, schooling and year-round routines in Guanacaste and the Central Valley.",
+    "intro": "Quality of life is best evaluated from a candidate address on a working weekday. This study compares the questions a family should ask in Guanacaste and the Central Valley and identifies the evidence that can change its shortlist.",
+    "sections": [
+      {
+        "id": "healthcare-access",
+        "title": "Healthcare Access",
+        "hook": "How close is the healthcare your family would actually use?",
+        "summary": "In Guanacaste, start with regional care in Liberia and Nicoya. Compare emergency access and specialist follow-up from the exact home under consideration.",
+        "paragraphs": [
+          "The Costa Rican Social Security Fund (CCSS) regional network includes Enrique Baltodano Briceño Hospital in Liberia and La Anexión in Nicoya. Its network also includes national hospitals. Before choosing a home, a family should identify where its routine care, urgent care and any specialist follow-up would take place. For a particular condition, verify the relevant service directly with the provider.",
+          "Compare public eligibility and referral arrangements with private insurance terms, accepted facilities and emergency transport. Run the actual route from each candidate address. A Guanacaste home with an acceptable route to Liberia may work well for one household, while frequent specialist appointments can move another household’s search toward the Central Valley."
+        ],
+        "sources": [
+          {
+            "label": "CCSS · Institutional report and hospital network",
+            "url": "https://aissfa.ccss.sa.cr/arc/cultura-organizacional/2023.pdf#page=134"
+          },
+          {
+            "label": "CCSS · Coverage and assigned primary care",
+            "url": "https://www.ccss.sa.cr/index.php/web/appedus/ccssmovil/asegurados"
+          }
+        ],
+        "image": {
+          "file": "05_healthcare-access.jpg",
+          "credit": "Pexels contributor",
+          "creditUrl": "https://www.pexels.com/photo/bright-hospital-corridor-with-windows-37036967/",
+          "id": 37036967
+        }
+      },
+      {
+        "id": "schools-and-admissions",
+        "title": "Schools and Admissions",
+        "hook": "Would you buy before confirming a school place?",
+        "summary": "An authorized programme listing is a starting point. Confirm grade, language, admissions and the door-to-school drive before committing to a home.",
+        "paragraphs": [
+          "The International Baccalaureate directory lists La Paz Community School in Guanacaste and The Blue Valley School in the Central Valley. These are examples of how to verify a named programme. Confirm the campus, the programme offered for your child’s grade and the applicable school year directly with the school. An authorized programme listing says nothing about current admission availability.",
+          "Ask about language support, admissions deadlines, transportation, total annual fees and the school calendar. Drive the route from the house at both drop-off and pick-up. For a family arriving mid-year or requiring additional support, a confirmed place and workable commute can matter more than an attractive property."
+        ],
+        "sources": [
+          {
+            "label": "International Baccalaureate · La Paz Community School",
+            "url": "https://www.ibo.org/school/049377/"
+          },
+          {
+            "label": "International Baccalaureate · The Blue Valley School",
+            "url": "https://www.ibo.org/en/school/001486/"
+          }
+        ],
+        "image": {
+          "file": "06_schools-and-admissions.jpg",
+          "credit": "Merve Nur Kirazlı",
+          "creditUrl": "https://www.pexels.com/photo/sunlit-classroom-interior-with-desks-36244514/",
+          "id": 36244514
+        }
+      },
+      {
+        "id": "guanacaste-versus-central-valley",
+        "title": "Guanacaste or Central Valley?",
+        "hook": "Which location supports your ordinary week?",
+        "summary": "The best comparison starts with two addresses and the same weekly routine: school, care, work, errands and airport access.",
+        "paragraphs": [
+          "Start with one address near Guanacaste’s coast or inland service centres and one in the Central Valley. Give both places the same weekly itinerary. Include school, groceries, healthcare, home-office connectivity and the airport. Weigh each trip by how often you make it and how costly a disruption would be.",
+          "A household splitting time between North America and Guanacaste may value easy access to LIR. A family with multiple weekly commitments around San José may give more weight to an address close to those services. The comparison is about actual routes and schedules. Time them rather than relying on province-wide averages."
+        ],
+        "sources": [
+          {
+            "label": "Costa Rica Tourism Board · International gateways",
+            "url": "https://es.visitcostarica.com/planning-your-trip/airlines"
+          },
+          {
+            "label": "Guanacaste Airport · Location and access",
+            "url": "https://www.guanacasteairport.com/en/location"
+          }
+        ],
+        "image": {
+          "file": "07_guanacaste-versus-central-valley.jpg",
+          "credit": "Pexels contributor",
+          "creditUrl": "https://www.pexels.com/photo/aerial-view-of-a-roundabout-8414300/",
+          "id": 8414300
+        }
+      },
+      {
+        "id": "year-round-test",
+        "title": "The Year-Round Test",
+        "hook": "Can your preferred home work outside the holiday season?",
+        "summary": "Test a normal week, including rainy-season access, internet at the house and a written plan for maintenance when you are away.",
+        "paragraphs": [
+          "For part-time use, test how the property will be managed while empty. For full-time use, run a working week at each address, including school or appointments, internet and routine shopping. Ask neighbours and service providers how road access, power and water behave under different conditions. If possible, visit in a different season before closing.",
+          "Build a decision rule around the family’s requirements. If the school route must remain below 35 minutes, measure the route at school hours and treat that number as a family threshold, not a regional benchmark. Ask the local water provider for written confirmation where relevant and verify broadband for the exact address."
+        ],
+        "sources": [
+          {
+            "label": "Costa Rican Water and Sewer Institute · Service availability form",
+            "url": "https://www.aya.go.cr/servicioCliente/FormulariosdeServicio/Formulario%20GNU-41-01-F1%20Solicitud%20de%20constancia%20de%20disponibilidad%20de%20servicios.pdf"
+          }
+        ],
+        "image": {
+          "file": "08_year-round-test.jpg",
+          "credit": "Pexels contributor",
+          "creditUrl": "https://www.pexels.com/photo/asphalt-road-beside-trees-and-grasses-under-white-clouds-daytime-995307/",
+          "id": 995307
+        }
+      }
+    ],
+    "cover": {
+      "src": "/images/editorial/second-base/quality-of-life-costa-rica.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": "Cityscape in San José, Costa Rica",
+      "credit": "Pexels contributor",
+      "creditUrl": "https://www.pexels.com/photo/aerial-photography-of-city-buildings-under-a-bright-sun-6654862/",
+      "file": "quality-of-life-costa-rica.webp"
+    }
+  },
+  {
+    "slug": "costa-rica-flight-connectivity",
+    "path": "/insights/costa-rica-flight-connectivity",
+    "title": "Flight Connectivity in Costa Rica",
+    "description": "How to compare Liberia and San José, test seasonal routes and plan the full journey to your second home.",
+    "intro": "A route map is a useful starting point. To judge whether a home works as a second base, test a real arrival in a busy period and a return in a quieter period, with ground travel and a backup route included.",
+    "sections": [
+      {
+        "id": "liberia-or-san-jose",
+        "title": "Liberia or San José?",
+        "hook": "Which airport actually makes your home easier to reach?",
+        "summary": "Liberia serves Guanacaste and Juan Santamaría serves the Central Valley. Compare the entire trip to the address, including the arrival-hour drive.",
+        "paragraphs": [
+          "The Costa Rica Tourism Board identifies Juan Santamaría (SJO), located in Alajuela near San José, and Daniel Oduber Quirós (LIR), in Liberia, as the two main international gateways. LIR can serve as an entry point for Guanacaste, while SJO can suit homes and commitments in the Central Valley. The right gateway depends on where the family is going after landing.",
+          "Choose two real itineraries from your home airport. Compare time from your front door to the flight, connections, scheduled arrival and the drive to the Costa Rican home. Set a maximum reasonable arrival time and identify the alternate airport if a preferred flight is cancelled."
+        ],
+        "sources": [
+          {
+            "label": "Costa Rica Tourism Board · Airlines and airports",
+            "url": "https://es.visitcostarica.com/planning-your-trip/airlines"
+          },
+          {
+            "label": "Guanacaste Airport · Ground access",
+            "url": "https://www.guanacasteairport.com/en/location"
+          }
+        ],
+        "image": {
+          "file": "09_liberia-or-san-jose.jpg",
+          "credit": "Tiago Alvar",
+          "creditUrl": "https://www.pexels.com/photo/terminal-at-airport-4401167/",
+          "id": 4401167
+        }
+      },
+      {
+        "id": "routes-and-seasonality",
+        "title": "Routes and Seasonality",
+        "hook": "Will your nonstop flight still operate when you need it?",
+        "summary": "Air Canada announced Vancouver–Liberia for December 13, 2026 through April 12, 2027. Test travel dates outside that announced season before relying on a single route.",
+        "paragraphs": [
+          "Guanacaste Airport’s destination directory shows international links across the United States, Canada and Europe. An airport route list is a snapshot. For example, Air Canada announced Vancouver–Liberia for December 13, 2026 to April 12, 2027. That date window is a scheduled example, subject to change, rather than proof of service year-round.",
+          "Test the travel months when family visits or business travel are most likely. Compare the nonstop with a connection and with an arrival through SJO. Use the airline’s own booking calendar for the actual dates, and note the date you checked. If a connection is the only realistic option in one season, build it into the decision."
+        ],
+        "sources": [
+          {
+            "label": "Guanacaste Airport · Published destinations",
+            "url": "https://www.guanacasteairport.com/en/destinations"
+          },
+          {
+            "label": "Air Canada · Winter 2026/27 route announcement",
+            "url": "https://www.aircanada.com/media/air-canada-brings-the-sun-next-winter-new-flights-to-the-canary-islands-plus-more-vacation-options-from-coast-to-coast/"
+          }
+        ],
+        "image": {
+          "file": "10_routes-and-seasonality.jpg",
+          "credit": "Fahad Puthawala",
+          "creditUrl": "https://www.pexels.com/photo/aerial-view-of-airplane-wing-above-clouds-38761268/",
+          "id": 38761268
+        }
+      },
+      {
+        "id": "domestic-connections",
+        "title": "Domestic Connections",
+        "hook": "Can a domestic connection save you time end to end?",
+        "summary": "SANSA lists San José–Liberia service. Check ticketing, baggage, check-in and missed-connection arrangements before relying on a separate domestic flight.",
+        "paragraphs": [
+          "SANSA publishes San José–Liberia service and lists Tamarindo in its domestic network. Domestic flights may shorten the airborne leg. For anyone travelling with children, pets or extra baggage, check baggage limits, pet policies, check-in deadlines and the exact terminal.",
+          "For a trip with separate tickets, ask each carrier who bears the cost if the international flight arrives late. Price a ground transfer as a fallback and compare total travel time. The most useful route is the one the household can reliably repeat."
+        ],
+        "sources": [
+          {
+            "label": "SANSA · Liberia route information",
+            "url": "https://www.flysansa.com/destinations/liberia"
+          },
+          {
+            "label": "SANSA · Tamarindo route information",
+            "url": "https://flysansa.com/destinations/tamarindo"
+          }
+        ],
+        "image": {
+          "file": "11_domestic-connections.jpg",
+          "credit": "Pexels contributor",
+          "creditUrl": "https://www.pexels.com/photo/small-propeller-plane-at-airport-runway-38173455/",
+          "id": 38173455
+        }
+      },
+      {
+        "id": "door-to-door-planning",
+        "title": "Door-to-Door Planning",
+        "hook": "What happens if you land after dark or miss your connection?",
+        "summary": "Test a second itinerary and the drive from the actual home. Give airport convenience the weight it deserves based on how often your family travels.",
+        "paragraphs": [
+          "A second base needs both a regular trip and a fallback. For a coastal address, confirm the transfer cost, the route in rain, and who can assist if the arrival slips late. For a Central Valley address, measure the airport drive at the hours you are likely to travel. Where possible, have a local contact test it.",
+          "Record the probable number of trips each year, the door-to-door duration of each candidate route and the consequences of delays. A family expecting monthly travel may rank reliability differently from one visiting twice a year. Recheck schedules and operators before treating access as a reason to buy."
+        ],
+        "sources": [
+          {
+            "label": "Guanacaste Airport · Airport access",
+            "url": "https://www.guanacasteairport.com/en/location"
+          },
+          {
+            "label": "Costa Rica Tourism Board · Airlines and international gateways",
+            "url": "https://es.visitcostarica.com/planning-your-trip/airlines"
+          }
+        ],
+        "image": {
+          "file": "12_door-to-door-planning.jpg",
+          "credit": "Pexels contributor",
+          "creditUrl": "https://www.pexels.com/photo/asphalt-road-through-hilly-terrain-in-countryside-5891732/",
+          "id": 5891732
+        }
+      }
+    ],
+    "cover": {
+      "src": "/images/editorial/second-base/costa-rica-flight-connectivity.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": "Aerial landscape seen from a flight",
+      "credit": "Keven Morales",
+      "creditUrl": "https://www.pexels.com/photo/aerial-view-of-lush-costa-rica-coastline-from-plane-31490180/",
+      "file": "costa-rica-flight-connectivity.webp"
+    }
+  },
+  {
+    "slug": "sustainability-in-costa-rica",
+    "path": "/insights/sustainability-in-costa-rica",
+    "title": "Sustainability in Costa Rica",
+    "description": "What renewable electricity, the Happy Planet Index and local environmental constraints mean for a second home.",
+    "intro": "National indicators help explain Costa Rica’s environmental reputation. The more consequential decision for a family is whether utilities, land-use rules and maintenance at a specific address support its plans.",
+    "sections": [
+      {
+        "id": "renewable-electricity",
+        "title": "Renewable Electricity",
+        "hook": "What does Costa Rica’s renewable electricity figure actually measure?",
+        "summary": "ICE reported 98.6% renewable electricity production in 2025. Verify service reliability and backup needs separately at the home you are considering.",
+        "paragraphs": [
+          "The Costa Rican Electricity Institute (ICE) reported 98.6% of electricity produced in 2025 from renewable sources. It identifies water, geothermal, wind, biomass and solar as the five sources. The published figure concerns national electricity production in that year, a defined measure that families can trace.",
+          "For a home with remote work or critical equipment, request address-specific information about service interruptions, internet availability and feasible backup power. A national generation figure is useful environmental context. A written service and backup plan is what makes a property practical for a particular household."
+        ],
+        "sources": [
+          {
+            "label": "ICE · Costa Rica’s 2025 renewable electricity production",
+            "url": "https://www.grupoice.com/wps/portal/ICE/quienessomos/comunicacion/sala-de-prensa/noticiasanteriores/costa%2Brica%2Bprodujo%2B98%2B6%2Bde%2Bsu%2Belectricidad%2Bcon%2Bfuentes%2Brenovables%2Ben%2B2025/costa%2Brica%2Bprodujo%2B98%2B6%2Bde%2Bsu%2Belectricidad%2Bcon%2Bfuentes%2Brenovables%2Ben%2B2025"
+          }
+        ],
+        "image": {
+          "file": "13_renewable-electricity.jpg",
+          "credit": "Pexels contributor",
+          "creditUrl": "https://www.pexels.com/photo/wind-turbines-in-mountains-17579670/",
+          "id": 17579670
+        }
+      },
+      {
+        "id": "happy-planet-index",
+        "title": "The Happy Planet Index",
+        "hook": "What does Costa Rica’s first-place Happy Planet Index ranking tell you?",
+        "summary": "The 2026 edition places Costa Rica first. The index combines life expectancy, self-reported wellbeing and ecological footprint at country level.",
+        "paragraphs": [
+          "The publisher’s country table lists Costa Rica first in the 2026 edition, with a score of 68.3. Its time series associates those values with 2025. The 2026 methodology describes the three components as life expectancy, self-reported wellbeing and ecological footprint. This is a measure of sustainable wellbeing, with a defined methodology and reference period.",
+          "A family should use the ranking as a country-level signal and then test the features that shape its own life: access to healthcare, schooling, mobility and social support. The national result cannot establish which town will suit a particular household. Consult the publisher’s methodology before comparing editions."
+        ],
+        "sources": [
+          {
+            "label": "Happy Planet Index · Costa Rica 2026 results and historical table",
+            "url": "https://happyplanetindex.org/accessible-hpi/CRI/"
+          },
+          {
+            "label": "Happy Planet Index · 2026 edition methodology overview",
+            "url": "https://happyplanetindex.org/general-press-release-2026-english/"
+          }
+        ],
+        "image": {
+          "file": "14_happy-planet-index.jpg",
+          "credit": "Gene Samit",
+          "creditUrl": "https://www.pexels.com/photo/landscape-of-green-mountains-19155571/",
+          "id": 19155571
+        }
+      },
+      {
+        "id": "conservation-and-land-use",
+        "title": "Conservation and Land Use",
+        "hook": "What should a family verify near a protected area?",
+        "summary": "Check the parcel against the official maps and confirm allowed uses with the relevant authority before relying on plans to build or expand.",
+        "paragraphs": [
+          "SINAC describes protected areas as geographic spaces formally designated for conservation or related management objectives. Its map library is a useful first source for orientation. Parcel-specific status calls for checking the registered survey and relevant mapped boundaries, along with a written determination from the competent authority where the intended use could be affected.",
+          "If you plan to build, expand, clear vegetation or operate a rental, ask for the documented status of that activity. A short visit may reveal the landscape. A professional review can identify whether a site is suitable for the improvement the family intends to make."
+        ],
+        "sources": [
+          {
+            "label": "SINAC · Protected-area categories",
+            "url": "https://www.sinac.go.cr/ES/asp/Paginas/default.aspx"
+          },
+          {
+            "label": "SINAC · Map library",
+            "url": "https://www.sinac.go.cr/ES/bimapas/Paginas/mapasinac.aspx"
+          }
+        ],
+        "image": {
+          "file": "15_conservation-and-land-use.jpg",
+          "credit": "Costa Rica Drone Tours",
+          "creditUrl": "https://www.pexels.com/photo/green-trees-near-blue-sea-13501101/",
+          "id": 13501101
+        }
+      },
+      {
+        "id": "water-and-utilities",
+        "title": "Water and Utilities",
+        "hook": "Would the property support your plans for water and utilities?",
+        "summary": "Ask the authorized provider about capacity and the proposed use. If you plan to add rooms, a pool or rental units, verify the increased demand before buying.",
+        "paragraphs": [
+          "AyA provides a form for requesting service availability. The CFIA’s APC Requisitos platform identifies water availability, wastewater and certain alignments among pre-construction inquiries. Determine the authorized local provider. In some communities that can be an ASADA, so ask who serves the specific parcel and what documentation applies.",
+          "An existing tap or a seller’s statement is a starting point. A family planning an extension or added rental capacity should ask about capacity, proposed water demand, wastewater and any documented connection conditions. Put unresolved availability or applicable requirements into the purchase decision before committing to construction."
+        ],
+        "sources": [
+          {
+            "label": "AyA · Service availability form",
+            "url": "https://www.aya.go.cr/servicioCliente/FormulariosdeServicio/Formulario%20GNU-41-01-F1%20Solicitud%20de%20constancia%20de%20disponibilidad%20de%20servicios.pdf"
+          },
+          {
+            "label": "CFIA · APC pre-construction requirements",
+            "url": "https://infoapcrequisitos.cfia.or.cr/"
+          }
+        ],
+        "image": {
+          "file": "16_water-and-utilities.jpg",
+          "credit": "Laura Hilkovic",
+          "creditUrl": "https://www.pexels.com/photo/trees-and-boulders-along-a-river-14714544/",
+          "id": 14714544
+        }
+      }
+    ],
+    "cover": {
+      "src": "/images/editorial/second-base/sustainability-in-costa-rica.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": "Forested landscape in Costa Rica",
+      "credit": "Mario Rojas",
+      "creditUrl": "https://www.pexels.com/photo/green-deep-forest-by-river-6198925/",
+      "file": "sustainability-in-costa-rica.webp"
+    }
+  },
+  {
+    "slug": "buying-property-in-guanacaste",
+    "path": "/insights/buying-property-in-guanacaste",
+    "title": "Buying Property in Guanacaste",
+    "description": "A decision guide for seasonal and full-time buyers comparing location, ownership costs, diligence and investor residence.",
+    "intro": "Guanacaste contains several distinct property decisions. The question is which location and ownership costs suit the family’s plans, and whether the legal position and investment documentation support the proposed purchase.",
+    "sections": [
+      {
+        "id": "seasonal-or-full-time",
+        "title": "Seasonal or Full-Time?",
+        "hook": "Would the same property work for visits and year-round living?",
+        "summary": "A seasonal home needs reliable management while vacant. A full-time home needs workable access to everyday services. Test the property against the way your family will use it.",
+        "paragraphs": [
+          "Start with a use case. Seasonal owners should ask who handles routine maintenance, urgent repairs and insurance requirements while the house is empty. Full-time households should test daily trips, care, schools where relevant and service reliability. Buyers considering intermittent rentals need a third scenario with management, taxes and periods of vacancy.",
+          "Compare at least two actual candidate addresses or homes under the same assumptions. For example, a managed coastal home and an inland home near services may have different recurring costs and travel patterns. Ask what would make either candidate unsuitable, then visit for an ordinary working week before narrowing the shortlist."
+        ],
+        "sources": [
+          {
+            "label": "Guanacaste Airport · Regional location",
+            "url": "https://www.guanacasteairport.com/en/location"
+          },
+          {
+            "label": "CCSS · Regional health network",
+            "url": "https://aissfa.ccss.sa.cr/arc/cultura-organizacional/2023.pdf#page=134"
+          }
+        ],
+        "image": {
+          "file": "17_seasonal-or-full-time.jpg",
+          "credit": "Orphic Clicks",
+          "creditUrl": "https://www.pexels.com/photo/charming-tropical-villa-with-lush-garden-in-costa-rica-36183959/",
+          "id": 36183959
+        }
+      },
+      {
+        "id": "location-and-costs",
+        "title": "Location and Ownership Costs",
+        "hook": "How do you compare the real cost of owning two Guanacaste properties?",
+        "summary": "Compare the same line items: closing, taxes, insurance, maintenance, association charges and management. Use written quotes rather than the asking price as your cost model.",
+        "paragraphs": [
+          "Compare a coastal address and an inland or service-centre address using actual drive times, then prepare a five-year ownership budget. Show purchase and closing separately from annual insurance, municipal tax, any applicable solidarity tax, association charges, utilities, maintenance and management. Ask whether any major works or assessments are planned and request records where available.",
+          "For condominium or managed properties, request the governing rules and association budgets, and confirm any restrictions relevant to the family’s intended use. Add an allowance for irregular expenses as an explicit assumption. If rental revenue is part of the plan, model a no-rental case and check local, tax and condominium requirements with qualified advisers before counting on income."
+        ],
+        "sources": [
+          {
+            "label": "Marqués Insights · Costa Rica Tax Guide",
+            "url": "https://marquescr.com/insights/costa-rica-tax-guide"
+          },
+          {
+            "label": "Costa Rica · Property Tax Law 7509",
+            "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=26598&param2=148757&param3=1"
+          }
+        ],
+        "image": {
+          "file": "18_location-and-costs.jpg",
+          "credit": "Skylar Kang",
+          "creditUrl": "https://www.pexels.com/photo/workplace-with-office-supplies-and-papers-6368843/",
+          "id": 6368843
+        }
+      },
+      {
+        "id": "guanacaste-due-diligence",
+        "title": "Guanacaste Due Diligence",
+        "hook": "What needs to be on a Guanacaste buyer’s diligence checklist?",
+        "summary": "Verify the title, survey, access, land use, water and permits. Where a coastal parcel is involved, ask counsel whether a concession or another special regime applies.",
+        "paragraphs": [
+          "Ask the local legal team for a registry report and survey reconciliation, confirmation of documented access, the seller’s authority and a written review of any liens or conditions. For the buyer’s intended use, confirm municipal land use, water availability, relevant permits, and restrictions affecting the exact parcel. Review the structure with a qualified inspector if it is already built.",
+          "For coastal property, have counsel determine whether Law 6043 or a concession applies, including any eligibility or approval requirements. If future building or commercial use matters to the purchase, make the relevant approvals or verification part of the decision before committing the funds."
+        ],
+        "sources": [
+          {
+            "label": "National Registry · Property and survey records",
+            "url": "https://webdigital.rnpdigital.go.cr/registro_inmobiliario/"
+          },
+          {
+            "label": "Maritime-Terrestrial Zone Law 6043",
+            "url": "https://www.snitcr.go.cr/pdfs/leyes/Ley-6043.pdf"
+          },
+          {
+            "label": "CFIA · Pre-construction and utility requirements",
+            "url": "https://infoapcrequisitos.cfia.or.cr/"
+          }
+        ],
+        "image": {
+          "file": "19_guanacaste-due-diligence.jpg",
+          "credit": "Anete Lusina",
+          "creditUrl": "https://www.pexels.com/photo/architecture-plan-on-wooden-surface-4792483/",
+          "id": 4792483
+        }
+      },
+      {
+        "id": "property-and-residency",
+        "title": "Property and Investor Residency",
+        "hook": "Can a Guanacaste property fit an investor residence application?",
+        "summary": "Review the investment route before committing. Ask immigration counsel which evidence applies to your ownership structure and the rules in force when you file.",
+        "paragraphs": [
+          "Article 79 of Costa Rica’s General Immigration Law 8764 lists investors as a temporary-resident subcategory. A purchase provides a set of investment records that immigration counsel can review against the requirements and applicable framework. Verify the asset, how it will be held and the evidence the Directorate of Immigration requires at the time of filing.",
+          "Marqués helps families assess the property against their objectives, coordinate the documentation review with qualified local professionals and evaluate whether the planned or existing investment fits the residency route. Retain the deed or register references, purchase and payment evidence, and valuation and ownership records as applicable. Confirm current requirements with counsel before choosing a structure or paying a non-refundable deposit."
+        ],
+        "sources": [
+          {
+            "label": "General Immigration Law 8764 · Article 79",
+            "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=66139&param2=145230&param3=3&param4=80"
+          },
+          {
+            "label": "Costa Rica · Investor attraction framework, Law 9996",
+            "url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=94782&param2=126312&param3=1&param5=9996"
+          }
+        ],
+        "image": {
+          "file": "20_property-and-residency.jpg",
+          "credit": "Atlantic Ambience",
+          "creditUrl": "https://www.pexels.com/photo/wooden-house-moder-keys-and-contract-on-table-12955837/",
+          "id": 12955837
+        }
+      }
+    ],
+    "cover": {
+      "src": "/images/editorial/second-base/buying-property-in-guanacaste.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": "Aerial photograph of Playa Hermosa, Guanacaste",
+      "credit": "Chalo Garcia",
+      "creditUrl": "https://www.pexels.com/photo/aerial-photography-of-a-beach-14863857/",
+      "file": "buying-property-in-guanacaste.webp"
+    }
+  }
+]

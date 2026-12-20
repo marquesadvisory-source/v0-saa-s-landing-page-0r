@@ -4,6 +4,7 @@ import { isNonProductionDeployment } from "@/lib/crawl-policy"
 import { getPublicRealEstateOpportunities } from "@/lib/opportunities/repository"
 import { hasCompletePropertyTranslation, localizedRoutes, localizedUrl } from "@/lib/international-seo"
 import { taxInsight } from "@/lib/tax-insight"
+import studies from "@/lib/second-base-studies.json"
 import { locales } from "@/lib/i18n/config"
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -28,5 +29,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ...(hasAlternates ? { alternates: { languages } } : {}),
     }))
   })
-  return [...localizedEntries, { url: absoluteUrl(taxInsight.path) }]
+  return [...localizedEntries, ...[taxInsight, ...studies].map(({ path }) => ({ url: absoluteUrl(path) }))]
 }

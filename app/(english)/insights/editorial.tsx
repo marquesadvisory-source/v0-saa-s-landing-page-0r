@@ -5,6 +5,7 @@ import { SiteHeader } from "@/components/site-header"
 import { insightsCopy, insightsImage, insightsPath, secondBasePath } from "@/lib/insights-copy"
 import { localePath, type Locale } from "@/lib/i18n/config"
 import { taxInsight } from "@/lib/tax-insight"
+import studies from "@/lib/second-base-studies.json"
 import { siteConfig } from "@/lib/site"
 import s from "./editorial.module.css"
 
@@ -18,7 +19,7 @@ export function EditorialPage({ locale, article = false }: { locale: Locale; art
     description: copy.intro,
     cover: { src: insightsImage, alt: "", width: 1400, height: 933 },
   }
-  const features = locale === "en" ? [taxInsight, secondBase] : [secondBase]
+  const features = locale === "en" ? [taxInsight, ...studies, secondBase] : [secondBase]
 
   return <>
     <SiteHeader />
@@ -50,7 +51,10 @@ export function EditorialPage({ locale, article = false }: { locale: Locale; art
         {features.map(({ path, title, description, cover }, index) => (
           <Link className={s.feature} key={path} href={path}>
             <Image
-              {...cover}
+              src={cover.src}
+              alt={cover.alt}
+              width={cover.width}
+              height={cover.height}
               className={path === taxInsight.path ? s.taxFeatureImage : undefined}
               sizes="(max-width: 760px) 94vw, 620px"
               preload={index === 0}
