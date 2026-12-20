@@ -56,7 +56,7 @@ export default function CostaRicaTaxGuidePage() {
           </a>
         </figcaption>
       </figure>
-      <article className={s.reader}>
+      <article className={`${s.reader} ${s.taxReader}`}>
         <p>If you already own a home in Costa Rica, or plan to use the country as a second base, review three decisions together: how you hold the property, how you will use it and where your family has tax obligations.</p>
         <nav className={s.articleContents} aria-label="In this guide">
           <ul className={s.sources}>

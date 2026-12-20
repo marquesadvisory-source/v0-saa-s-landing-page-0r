@@ -46,6 +46,7 @@
 .featureArrow { display: block; margin-top: 1rem; color: var(--gold); }
 
 .reader { max-width: 43rem; margin: auto; }
+.taxReader p:not(.sectionLabel) { text-align: justify; hyphens: auto; }
 .reader section { margin-top: clamp(2rem, 5vw, 4rem); }
 .page h2 { font-size: clamp(2rem, 4vw, 3.4rem); }
 .links { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin: 2rem 0 3rem; }
