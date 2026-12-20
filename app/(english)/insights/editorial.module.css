@@ -21,7 +21,7 @@
 }
 
 .masthead h1, .page h2 {
-  font-family: var(--font-serif);
+  font-family: var(--font-cormorant), Georgia, serif;
   font-weight: 600;
   line-height: .98;
   text-wrap: balance;
@@ -61,4 +61,36 @@
   .feature { grid-template-columns: 1fr; }
   .feature img { height: auto; min-height: 0; aspect-ratio: 1.5; }
   .cover { aspect-ratio: 1.5; }
+}
+
+.features { display: grid; gap: 1.5rem; }
+.brief {
+  display: block;
+  background: #fbf9f3;
+  border: 1px solid #d8cdb8;
+  padding: clamp(1.5rem, 5vw, 3rem);
+}
+.brief:hover h2, .sources a { text-decoration: underline; text-underline-offset: .2em; }
+.brief p { margin-top: .75rem; line-height: 1.65; }
+.sources { display: grid; gap: .4rem; margin-top: 1rem; font-size: .9rem; }
+.sources a:hover { color: var(--gold); }
+.reader .articleNote { margin: 2.5rem 0; font-size: .9rem; }
+
+.reader .sectionLabel { color: var(--gold); font-size: .8rem; font-weight: 650; letter-spacing: .09em; margin: 0 0 .6rem; text-transform: uppercase; }
+
+.articleContents { margin-top: 1.4rem; }
+.taxPage .reader section[id] { scroll-margin-top: calc(var(--header-clearance) + 1rem); }
+
+.articlePhoto { margin: 0 auto 2.25rem; }
+.articlePhoto img { display: block; width: 100%; height: auto; }
+.articlePhoto figcaption { margin-top: .55rem; font-size: .78rem; text-align: right; }
+.articlePhoto figcaption a { text-underline-offset: .2em; text-decoration: underline; }
+
+.taxPage {
+  --header-clearance: 143px;
+  padding-top: calc(var(--header-clearance) + clamp(2rem, 4.5vw, 4rem));
+}
+
+@media (max-width: 600px) {
+  .taxPage { --header-clearance: 119px; }
 }

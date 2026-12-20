@@ -3,6 +3,7 @@ import { absoluteUrl } from "@/lib/seo"
 import { isNonProductionDeployment } from "@/lib/crawl-policy"
 import { getPublicRealEstateOpportunities } from "@/lib/opportunities/repository"
 import { hasCompletePropertyTranslation, localizedRoutes, localizedUrl } from "@/lib/international-seo"
+import { taxInsight } from "@/lib/tax-insight"
 import { locales } from "@/lib/i18n/config"
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -11,7 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const publicAssets = await getPublicRealEstateOpportunities()
   const propertyRoutes = publicAssets.map(asset => `/real-estate/${encodeURIComponent(asset.slug)}`)
   const routes = [...new Set([...localizedRoutes, "/privacy", ...propertyRoutes])]
-  return routes.flatMap(route => {
+  const localizedEntries = routes.flatMap(route => {
     if (route === "/privacy") return [{ url: absoluteUrl(route) }]
     const asset = route.startsWith("/real-estate/")
       ? publicAssets.find(item => `/real-estate/${encodeURIComponent(item.slug)}` === route)
@@ -27,4 +28,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ...(hasAlternates ? { alternates: { languages } } : {}),
     }))
   })
+  return [...localizedEntries, { url: absoluteUrl(taxInsight.path) }]
 }

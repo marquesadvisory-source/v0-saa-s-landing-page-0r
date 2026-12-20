@@ -3,6 +3,7 @@ import Link from "next/link"
 import { SiteHeader } from "@/components/site-header"
 import { insightsCopy, insightsImage, insightsPath, secondBasePath } from "@/lib/insights-copy"
 import { localePath, type Locale } from "@/lib/i18n/config"
+import { taxInsight } from "@/lib/tax-insight"
 import { siteConfig } from "@/lib/site"
 import s from "./editorial.module.css"
 
@@ -36,10 +37,16 @@ export function EditorialPage({ locale, article = false }: { locale: Locale; art
           <a className={s.primary} href={whatsapp}>{copy.consult} · WhatsApp</a>
           <a href={`mailto:${siteConfig.email}`}>{copy.email}</a>
         </section>
-      </> : <Link className={s.feature} href={localePath(secondBasePath, locale)}>
-        <Image src={insightsImage} alt="" width={1400} height={933} sizes="(max-width: 760px) 94vw, 620px" preload />
-        <div><h2>{copy.title}</h2><p>{copy.intro}</p><span aria-hidden="true">↗</span></div>
-      </Link>}
+      </> : <div className={s.features}>
+        {locale === "en" && <Link className={s.brief} href={taxInsight.path}>
+          <h2>{taxInsight.title}</h2>
+          <p>{taxInsight.description}</p>
+        </Link>}
+        <Link className={s.feature} href={localePath(secondBasePath, locale)}>
+          <Image src={insightsImage} alt="" width={1400} height={933} sizes="(max-width: 760px) 94vw, 620px" preload />
+          <div><h2>{copy.title}</h2><p>{copy.intro}</p><span aria-hidden="true">↗</span></div>
+        </Link>
+      </div>}
     </main>
   </>
 }
