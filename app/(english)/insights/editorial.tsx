@@ -10,6 +10,12 @@ import studies from "@/lib/second-base-studies.json"
 import { siteConfig } from "@/lib/site"
 import s from "./editorial.module.css"
 
+function EditorialBrandBadge() {
+  return <span className={s.brandBadge} aria-hidden="true">
+    <Image src={siteConfig.displayLogo.src} alt="" width={siteConfig.displayLogo.width} height={siteConfig.displayLogo.height} sizes="112px" />
+  </span>
+}
+
 export function EditorialPage({ locale, article = false }: { locale: Locale; article?: boolean }) {
   const copy = insightsCopy[locale]
   const whatsapp = `${siteConfig.whatsapp}?text=${encodeURIComponent(copy.whatsapp)}`
@@ -31,7 +37,10 @@ export function EditorialPage({ locale, article = false }: { locale: Locale; art
         <p>{article ? copy.intro : copy.indexIntro}</p>
       </div>
       {article ? <>
-        <Image className={s.cover} src={insightsImage} alt="" width={1400} height={933} sizes="(max-width: 1100px) 94vw, 1100px" preload />
+        <div className={s.coverMedia}>
+          <Image className={s.cover} src={insightsImage} alt="" width={1400} height={933} sizes="(max-width: 1100px) 94vw, 1100px" preload />
+          <EditorialBrandBadge />
+        </div>
         <article className={s.reader}>
           {copy.sections.map(section => <section key={section.title}>
             <h2>{section.title}</h2>
@@ -52,16 +61,19 @@ export function EditorialPage({ locale, article = false }: { locale: Locale; art
       </> : <div className={s.features}>
         {features.map(({ path, title, description, cover }, index) => (
           <Link className={s.feature} key={path} href={path}>
-            <Image
-              src={cover.src}
-              alt={cover.alt}
-              width={cover.width}
-              height={cover.height}
-              className={path === taxInsight.path ? s.taxFeatureImage : undefined}
-              sizes="(max-width: 760px) 94vw, 620px"
-              preload={index === 0}
-            />
-            <div>
+            <div className={s.featureMedia}>
+              <Image
+                src={cover.src}
+                alt={cover.alt}
+                width={cover.width}
+                height={cover.height}
+                className={`${s.featureImage}${cover.src !== insightsImage ? ` ${s.brandedFeatureImage}` : ""}`}
+                sizes="(max-width: 760px) 94vw, 620px"
+                preload={index === 0}
+              />
+              {cover.src === insightsImage && <EditorialBrandBadge />}
+            </div>
+            <div className={s.featureCopy}>
               <h2>{title}</h2>
               <p>{description}</p>
               <ArrowUpRight aria-hidden="true" className={s.featureArrow} size={20} />
