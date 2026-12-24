@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
 import { JsonLd } from "@/components/json-ld"
+import { EnquiryButton } from "@/components/enquiry-provider"
 import { SiteHeader } from "@/components/site-header"
 import { insightsPath } from "@/lib/insights-copy"
 import { absoluteUrl, breadcrumbSchema, createMetadata, imageSchema } from "@/lib/seo"
@@ -79,7 +80,8 @@ export default function CostaRicaTaxGuidePage() {
         <h2>Residency by Investment</h2>
         <p>Our Private Client team specializes in Costa Rica Residency by Investment. If you already own property or are planning to invest, we help you assess whether your investment may qualify and coordinate your application with Costa Rican immigration counsel.</p>
         <Link href="/residency">Explore Residency by Investment</Link>
-        <a className={s.primary} href={whatsapp}>Book a private consultation on WhatsApp</a>
+        <EnquiryButton className={s.primary}>Request a private consultation</EnquiryButton>
+        <a href={whatsapp}>Book a private consultation on WhatsApp</a>
         <a href={`mailto:${siteConfig.email}?subject=Costa%20Rica%20Residency%20by%20Investment`}>Contact by email</a>
       </section>
     </main>

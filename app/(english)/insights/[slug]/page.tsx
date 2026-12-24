@@ -3,6 +3,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { JsonLd } from "@/components/json-ld"
+import { EnquiryButton } from "@/components/enquiry-provider"
 import { SiteHeader } from "@/components/site-header"
 import { insightsPath } from "@/lib/insights-copy"
 import studies from "@/lib/second-base-studies.json"
@@ -92,7 +93,8 @@ export default async function StudyPage({ params }: Props) {
         <h2>Residency by Investment</h2>
         <p>Our Private Client team helps you evaluate your plans for Costa Rica and coordinates your residency review and application with qualified immigration counsel.</p>
         <Link href="/residency">Explore Residency by Investment</Link>
-        <a className={s.primary} href={whatsapp}>Request a private consultation on WhatsApp</a>
+        <EnquiryButton className={s.primary}>Request a private consultation</EnquiryButton>
+        <a href={whatsapp}>Request a private consultation on WhatsApp</a>
         <a href={`mailto:${siteConfig.email}`}>Contact by email</a>
       </section>
     </main>

@@ -1,4 +1,5 @@
 import type { Locale } from "@/lib/i18n/config"
+import type { SocialPlatform } from "@/lib/social-profiles"
 
 const id = process.env.NEXT_PUBLIC_GA4_MEASUREMENT_ID ?? ""
 export const siteAnalyticsEnabled = /^G-[A-Z0-9]+$/.test(id)
@@ -6,10 +7,11 @@ export const siteAnalyticsPreferenceKey = "marques-site-analytics-v2"
 export const siteAnalyticsLoaderId = "marques-site-ga4-loader"
 
 const campaignKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_id"] as const
-type EventName = "page_view" | "residence_guide_download" | "residence_guide_read" | "enquiry_open" | "contact_link_click" | "generate_lead"
+type EventName = "page_view" | "residence_guide_download" | "residence_guide_read" | "enquiry_open" | "contact_link_click" | "generate_lead" | "social_profile_click"
 type GoogleTag = (...args: unknown[]) => void
 type AnalyticsWindow = Window & { dataLayer?: unknown[]; gtag?: GoogleTag }
 type EventParameters = {
+  social_platform?: SocialPlatform
   guide_language?: Locale
   contact_method?: "whatsapp" | "email" | "phone"
   enquiry_type?: "general" | "callback" | "real-estate" | "partner"

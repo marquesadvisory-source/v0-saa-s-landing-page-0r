@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { siteConfig } from "@/lib/site"
+import { socialProfiles } from "@/lib/social-profiles"
 import { seoImages } from "@/lib/seo-images"
 import { localeDefinitions, localePath, locales } from "@/lib/i18n/config"
 
@@ -42,6 +43,7 @@ export function organizationSchema() {
     name: siteConfig.name, url: absoluteUrl(), logo: imageSchema(siteConfig.logo),
     description: siteConfig.description, slogan: siteConfig.tagline,
     email: siteConfig.email, telephone: siteConfig.phone,
+    sameAs: socialProfiles.map(profile => profile.href),
     areaServed: { "@type": "Country", name: "Costa Rica" },
   }
 }

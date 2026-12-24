@@ -6,6 +6,7 @@ import { Analytics } from "@vercel/analytics/next"
 import { CompanyVisitorConsent } from "@/components/company-visitor-consent"
 import { EnquiryProvider } from "@/components/enquiry-provider"
 import { FixedCallback } from "@/components/fixed-callback"
+import { SocialProfileLinks } from "@/components/social-profile-links"
 import { LanguageProvider } from "@/components/language-provider"
 import { JsonLd } from "@/components/json-ld"
 import { absoluteUrl, organizationSchema, websiteSchema } from "@/lib/seo"
@@ -56,7 +57,7 @@ export default async function LocaleRootLayout({ children, params }: Readonly<{ 
   return <html lang={localeDefinitions[locale].htmlLang} className="bg-[#0D1B2A]"><body className={`${inter.variable} ${cormorant.variable} font-sans antialiased`}>
     <LanguageProvider initialLocale={locale as Locale}>
       <JsonLd data={[organizationSchema(), websiteSchema()]} />
-      <EnquiryProvider>{children}<FixedCallback /></EnquiryProvider>
+      <EnquiryProvider>{children}<SocialProfileLinks /><FixedCallback /></EnquiryProvider>
       <CompanyVisitorConsent />
       <Analytics />
     </LanguageProvider>

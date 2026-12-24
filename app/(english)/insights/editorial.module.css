@@ -55,9 +55,9 @@
 
 .contact { display: grid; justify-items: center; gap: 1.15rem; text-align: center; padding: clamp(1.75rem, 6vw, 4rem); background: var(--ink); color: #fbf9f3; }
 .contact p { max-width: 38rem; line-height: 1.65; }
-.contact .primary { background: #e4d1a0; color: var(--ink); font-weight: 650; padding: .8rem 1.2rem; text-decoration: none; }
+.contact .primary { border: 0; cursor: pointer; min-height: 44px; max-width: 100%; background: #e4d1a0; color: var(--ink); font-weight: 650; padding: .8rem 1.2rem; text-decoration: none; }
 .contact .primary:hover { background: #f3e4ba; }
-.contact a:focus-visible { outline-color: #e4d1a0; }
+.contact :is(a, button):focus-visible { outline-color: #e4d1a0; }
 
 @media (max-width: 760px) {
   .feature { grid-template-columns: 1fr; }

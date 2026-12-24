@@ -1,6 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { ArrowUpRight } from "lucide-react"
+import { EnquiryButton } from "@/components/enquiry-provider"
 import { SiteHeader } from "@/components/site-header"
 import { insightsCopy, insightsImage, insightsPath, secondBasePath } from "@/lib/insights-copy"
 import { localePath, type Locale } from "@/lib/i18n/config"
@@ -44,7 +45,8 @@ export function EditorialPage({ locale, article = false }: { locale: Locale; art
         <section className={s.contact}>
           <h2>{copy.consultTitle}</h2>
           <p>{copy.service}</p>
-          <a className={s.primary} href={whatsapp}>{copy.consult} · WhatsApp</a>
+          <EnquiryButton className={s.primary}>{copy.consult}</EnquiryButton>
+          <a href={whatsapp}>{copy.consult} · WhatsApp</a>
           <a href={`mailto:${siteConfig.email}`}>{copy.email}</a>
         </section>
       </> : <div className={s.features}>

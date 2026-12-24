@@ -8,6 +8,7 @@ import { getEnquiryForm, type EnquiryKind } from "@/lib/forms/config"
 import { factSheets, getResidenceFactSheet } from "@/lib/documents"
 import { emitEvent } from "@/lib/analytics/events"
 import { trackSiteEvent } from "@/lib/analytics/site-ga4"
+import { getConsentedSocialReferral, withSocialReferral } from "@/lib/analytics/social-referral"
 import { siteConfig } from "@/lib/site"
 import s from "./enquiry.module.css"
 
@@ -23,6 +24,7 @@ export function EnquiryProvider({ children }: { children: ReactNode }) {
   const {locale, t} = useLanguage()
   const [request, setRequest] = useState<Request | null>(null)
   const [language, setLanguage] = useState("en")
+  const [formUrl, setFormUrl] = useState<string | null>(null)
   const dialog = useRef<HTMLDialogElement>(null)
   const trigger = useRef<HTMLElement | null>(null)
   useEffect(() => {
@@ -43,11 +45,12 @@ export function EnquiryProvider({ children }: { children: ReactNode }) {
   const open = (next: Request) => {
     trigger.current = document.activeElement as HTMLElement
     setLanguage(locale)
+    setFormUrl(next.kind === "fact-sheet" ? null : withSocialReferral(getEnquiryForm(next.kind).publicUrl, getConsentedSocialReferral(), window.location.pathname))
     setRequest(next)
     if (next.kind !== "fact-sheet") trackSiteEvent("enquiry_open", { enquiry_type: next.kind })
     if (next.kind !== "fact-sheet") emitEvent({ name: next.kind === "callback" ? "callback_opened" : next.kind === "real-estate" ? "real_estate_enquiry_opened" : "general_enquiry_opened" })
   }
-  const embed = request && request.kind !== "fact-sheet" ? getEnquiryForm(request.kind).publicUrl : null
+  const embed = request && request.kind !== "fact-sheet" ? formUrl : null
   const sheet = getResidenceFactSheet(language)
   return <Context.Provider value={open}>
     {children}

@@ -1,0 +1,8 @@
+.bar { background: #faf9f6; color: #17332a; border-top: 1px solid #dedfd8; }
+.inner { margin: 0 auto; max-width: 1440px; padding: 18px clamp(24px, 5vw, 80px) 36px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 28px; }
+.label { font-size: 12px; font-weight: 600; letter-spacing: .02em; }
+.links { display: flex; align-items: center; flex-wrap: wrap; column-gap: 22px; row-gap: 4px; margin: 0; padding: 0; list-style: none; }
+.links a { min-height: 44px; display: inline-flex; align-items: center; color: inherit; font-size: 12px; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: #b6b4a8; }
+.links a:hover { color: #826631; text-decoration-color: currentColor; }
+.links a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 600px) { .inner { padding-bottom: 64px; gap: 4px 16px; } .links { column-gap: 18px; } }
