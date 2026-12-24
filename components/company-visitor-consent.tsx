@@ -4,6 +4,8 @@ import { useEffect, useState } from "react"
 import { useLanguage } from "@/components/language-provider"
 import { usePathname } from "next/navigation"
 import { siteAnalyticsEnabled, siteAnalyticsLoaderId, siteAnalyticsPreferenceKey, trackSiteEvent } from "@/lib/analytics/site-ga4"
+import { getConsentedSocialReferral } from "@/lib/analytics/social-referral"
+import { isSocialPlatform } from "@/lib/social-profiles"
 import styles from "./company-visitor-consent.module.css"
 
 const preferenceKey = "marques-company-visitor-preference-v1"
@@ -105,7 +107,10 @@ export function CompanyVisitorConsent() {
   }, [ready, preference])
 
   useEffect(() => {
-    if (ready && analyticsPreference === "allow") trackSiteEvent("page_view")
+    if (ready) {
+      getConsentedSocialReferral()
+      if (analyticsPreference === "allow") trackSiteEvent("page_view")
+    }
   }, [ready, analyticsPreference, pathname])
 
   useEffect(() => {
@@ -113,8 +118,11 @@ export function CompanyVisitorConsent() {
 
     function onContactClick(event: MouseEvent) {
       if (!(event.target instanceof Element)) return
-      const href = event.target.closest("a[href]")?.getAttribute("href")
+      const link = event.target.closest("a[href]")
+      const href = link?.getAttribute("href")
       if (!href) return
+      const platform = link?.getAttribute("data-social-profile")
+      if (isSocialPlatform(platform)) trackSiteEvent("social_profile_click", { social_platform: platform })
       if (href.startsWith("https://wa.me/")) trackSiteEvent("contact_link_click", { contact_method: "whatsapp" })
       else if (href.startsWith("mailto:")) trackSiteEvent("contact_link_click", { contact_method: "email" })
       else if (href.startsWith("tel:")) trackSiteEvent("contact_link_click", { contact_method: "phone" })

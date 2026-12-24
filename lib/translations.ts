@@ -38,6 +38,7 @@ export const messages: Record<string, Translation> = {
   ...homeArchitectureMessages,
   ...homepageMessages,
   ...partnerMessages,
+  "Marqués on social media": ["Marqués en redes sociales", "Marqués sur les réseaux sociaux", "Marqués 社交媒体"],
   "Website language": ["Idioma del sitio", "Langue du site", "网站语言"],
   "Costa Rica residency": ["Residencia en Costa Rica", "Résidence au Costa Rica", "哥斯达黎加居留"],
   "Real estate opportunity views": ["Vistas de oportunidades inmobiliarias", "Vues des opportunités immobilières", "房地产机会视图"],

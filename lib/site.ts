@@ -10,7 +10,7 @@ export const siteConfig = {
   email: "info@marquescr.com",
   phone: "+506 7267-9806",
   whatsapp: "https://wa.me/50672679806",
-  linkedIn: "https://www.linkedin.com/company/marquesadvisory",
+  linkedIn: "https://www.linkedin.com/company/marquescr/",
   logo: "/images/marques-official.png",
   displayLogo: { src: "/images/optimized/marques-logo-528.webp", width: 528, height: 297 },
   ogImage: "/images/marques-official.png",
