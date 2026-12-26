@@ -24,7 +24,12 @@ const photos = {
   map: "https://www.haciendapinilla.com/assets/img/maps/hp-map.png",
 } as const
 
-const opportunities = [
+function askingPriceUsd(property: FeaturedProperty) {
+  const amount = property.price?.match(/\$([\d,]+(?:\.\d+)?)/)?.[1]
+  return amount ? Number(amount.replaceAll(",", "")) : 0
+}
+
+const opportunities = ([
   casaAzurSerena,
   {
     name: "Casa Ensueño",
@@ -155,7 +160,10 @@ const opportunities = [
     ],
   },
   ...additionalProperties,
-] satisfies readonly FeaturedProperty[]
+] satisfies readonly FeaturedProperty[]).sort((first, second) => {
+  if (first.kind !== second.kind) return first.kind === "residence" ? -1 : 1
+  return askingPriceUsd(second) - askingPriceUsd(first)
+})
 
 const estateHighlights = [
   { number: "4,500+", label: "Gated acres" },
