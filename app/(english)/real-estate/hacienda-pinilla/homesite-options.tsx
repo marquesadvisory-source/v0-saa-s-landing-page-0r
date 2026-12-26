@@ -1,9 +1,9 @@
 "use client"
 
+import { WhatsAppLink } from "@/components/whatsapp-link"
 import { useMemo, useState } from "react"
 import { ArrowUpRight } from "lucide-react"
 import type { Locale } from "@/lib/i18n/config"
-import { siteConfig } from "@/lib/site"
 import { jaguarHomesites, lapasHomesites } from "./homesite-inventory"
 import { lapasStartingPriceUsd } from "./catalog-inventory"
 import { pinillaText } from "./pinilla-translations"
@@ -91,9 +91,9 @@ export function HomesiteOptions({ name, locale }: { name: string; locale: Locale
           <strong>{lot.askingUsd === undefined ? t("Price on request") : formatUsd(lot.askingUsd)}</strong>
           <span>{lot.askingUsd === undefined ? t("CONFIRM WITH MARQUÉS") : "USD · " + t("INDICATIVE ASKING PRICE")}</span>
         </div>
-        <a href={siteConfig.whatsapp+"?text="+encodeURIComponent(`${t("Hello Marqués, I am interested in")} Las Lapas ${t("Lot")} ${lot.number} (${formatArea(lot.areaSqm,locale)} m²${lot.askingUsd === undefined ? "" : ", " + formatUsd(lot.askingUsd) + " USD"}). ${t("Please confirm current price and availability.")}`)} target="_blank" rel="noopener noreferrer" aria-label={`${t("Enquire about")} Las Lapas ${t("Lot")} ${lot.number}`}>
+        <WhatsAppLink message={`${t("Hello Marqués, I am interested in")} Las Lapas ${t("Lot")} ${lot.number} (${formatArea(lot.areaSqm,locale)} m²${lot.askingUsd === undefined ? "" : ", " + formatUsd(lot.askingUsd) + " USD"}). ${t("Please confirm current price and availability.")}`} target="_blank" rel="noopener noreferrer" aria-label={`${t("Enquire about")} Las Lapas ${t("Lot")} ${lot.number}`}>
           {t("Enquire")} <ArrowUpRight size={16} aria-hidden="true"/>
-        </a>
+        </WhatsAppLink>
       </article>)}
     </div>
     <p className={styles.lotDisclaimer}>{t("Lot areas are based on the community plan. Displayed prices are indicative; individual pricing and availability may change. Marqués will confirm the current selection and purchase conditions.")}</p>
@@ -140,7 +140,7 @@ export function HomesiteOptions({ name, locale }: { name: string; locale: Locale
         <div className={styles.lotName}><strong>{t("Lot")} {lot.number}</strong><span>{lot.phase}</span></div>
         <div className={styles.lotArea}><strong>{formatArea(lot.areaSqm,locale)} m²</strong><span>{t("LOT AREA")}</span></div>
         <div className={styles.lotPrice}><strong>{formatUsd(lot.askingUsd)}</strong><span>USD · {t("INDICATIVE ASKING PRICE")}</span></div>
-        <a href={siteConfig.whatsapp+"?text="+encodeURIComponent(`${t("Hello Marqués, I am interested in")} El Jaguar ${t("Lot")} ${lot.number} (${formatArea(lot.areaSqm,locale)} m², ${formatUsd(lot.askingUsd)} USD). ${t("Please confirm current price and availability.")}`)} target="_blank" rel="noopener noreferrer" aria-label={`${t("Enquire about")} El Jaguar ${t("Lot")} ${lot.number}`}>{t("Enquire")} <ArrowUpRight size={16} aria-hidden="true"/></a>
+        <WhatsAppLink message={`${t("Hello Marqués, I am interested in")} El Jaguar ${t("Lot")} ${lot.number} (${formatArea(lot.areaSqm,locale)} m², ${formatUsd(lot.askingUsd)} USD). ${t("Please confirm current price and availability.")}`} target="_blank" rel="noopener noreferrer" aria-label={`${t("Enquire about")} El Jaguar ${t("Lot")} ${lot.number}`}>{t("Enquire")} <ArrowUpRight size={16} aria-hidden="true"/></WhatsAppLink>
       </article>)}
     </div>
     <p className={styles.lotDisclaimer}>{t("Prices and lot details are indicative and may change. Contact Marqués to confirm availability, current pricing and purchase conditions.")}</p>
