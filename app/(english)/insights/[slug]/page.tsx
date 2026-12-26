@@ -1,3 +1,4 @@
+import { WhatsAppLink } from "@/components/whatsapp-link"
 import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
@@ -42,7 +43,7 @@ export default async function StudyPage({ params }: Props) {
   if (!study) notFound()
   const { title, description, path, intro, cover, sections } = study
   const url = absoluteUrl(path)
-  const whatsapp = `${siteConfig.whatsapp}?text=${encodeURIComponent(`Hello, I read ${title} in Marqués Insights and would like to discuss Costa Rica residency.`)}`
+  const whatsappMessage = `Hello, I read ${title} in Marqués Insights and would like to discuss Costa Rica residency.`
 
   return <>
     <SiteHeader />
@@ -94,7 +95,7 @@ export default async function StudyPage({ params }: Props) {
         <p>Our Private Client team helps you evaluate your plans for Costa Rica and coordinates your residency review and application with qualified immigration counsel.</p>
         <Link href="/residency">Explore Residency by Investment</Link>
         <EnquiryButton className={s.primary}>Request a private consultation</EnquiryButton>
-        <a href={whatsapp}>Request a private consultation on WhatsApp</a>
+        <WhatsAppLink message={whatsappMessage}>Request a private consultation on WhatsApp</WhatsAppLink>
         <a href={`mailto:${siteConfig.email}`}>Contact by email</a>
       </section>
     </main>
