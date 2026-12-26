@@ -1,0 +1,50 @@
+name: Marqués property IndexNow
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'app/api/property-revisions/route.ts'
+      - 'app/(english)/real-estate/hacienda-pinilla/**'
+      - 'lib/opportunities/**'
+  deployment_status:
+  schedule:
+    - cron: '17 13 * * *'
+  workflow_dispatch:
+    inputs:
+      initialize:
+        type: boolean
+        default: false
+        description: Allow first submission if there is no previous snapshot
+permissions:
+  contents: read
+concurrency:
+  group: production-property-indexnow
+  cancel-in-progress: false
+jobs:
+  notify:
+    if: >-
+      (github.event_name != 'deployment_status' && github.ref == 'refs/heads/main') ||
+      (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production' && github.event.deployment.production_environment == true)
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/cache/restore@v4
+        id: snapshot
+        with:
+          key: pinilla-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: pinilla-v1-
+          path: .indexnow-state.json
+      - name: Wait for production manifest on initial rollout
+        if: github.event_name == 'push'
+        run: curl -fsS --retry 8 --retry-all-errors --retry-delay 15 --max-time 10 https://marquescr.com/api/property-revisions -o /dev/null
+      - run: node lib/property-notify.mjs
+        env:
+          ALLOW_INITIAL: ${{ inputs.initialize || (github.event_name == 'push' && github.event.before == '837e3b24a36cd623fe7596bf1e241c4aeab43772') }}
+      - uses: actions/cache/save@v4
+        with:
+          key: ${{ steps.snapshot.outputs.cache-primary-key }}
+          path: .indexnow-state.json
