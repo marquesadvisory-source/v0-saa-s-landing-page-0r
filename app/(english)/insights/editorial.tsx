@@ -1,3 +1,4 @@
+import { WhatsAppLink } from "@/components/whatsapp-link"
 import Image from "next/image"
 import Link from "next/link"
 import { ArrowUpRight } from "lucide-react"
@@ -18,7 +19,7 @@ function EditorialBrandBadge() {
 
 export function EditorialPage({ locale, article = false }: { locale: Locale; article?: boolean }) {
   const copy = insightsCopy[locale]
-  const whatsapp = `${siteConfig.whatsapp}?text=${encodeURIComponent(copy.whatsapp)}`
+  const whatsappMessage = copy.whatsapp
 
   const secondBase = {
     path: localePath(secondBasePath, locale),
@@ -55,7 +56,7 @@ export function EditorialPage({ locale, article = false }: { locale: Locale; art
           <h2>{copy.consultTitle}</h2>
           <p>{copy.service}</p>
           <EnquiryButton className={s.primary}>{copy.consult}</EnquiryButton>
-          <a href={whatsapp}>{copy.consult} · WhatsApp</a>
+          <WhatsAppLink message={whatsappMessage}>{copy.consult} · WhatsApp</WhatsAppLink>
           <a href={`mailto:${siteConfig.email}`}>{copy.email}</a>
         </section>
       </> : <div className={s.features}>
