@@ -6,6 +6,8 @@ import { SiteHeader } from "@/components/site-header"
 import { siteConfig } from "@/lib/site"
 import { FeaturedPropertyCards, type FeaturedProperty } from "./featured-properties"
 import { casaAtardecer, casaAzurSerena, coralisHomesite, lasBrisasHomesite, villaCalma, villaEncanto } from "./additional-properties"
+import { additionalInventory, lapasStartingPriceUsd } from "./catalog-inventory"
+import { AdditionalInventory } from "./additional-inventory"
 import { pinillaText, pinillaImageAlt } from "./pinilla-translations"
 import type { Locale } from "@/lib/i18n/config"
 import { localizedMetadata } from "@/lib/international-seo"
@@ -140,14 +142,14 @@ const opportunities = [
     name: "Las Lapas",
     kind: "homesite",
     description: "Residential land near the golf setting, offering a canvas for a custom-built home.",
-    price: "From $325,600",
+    price: "$" + lapasStartingPriceUsd.toLocaleString("en-US"),
     startingPrice: true,
-    highlights: "49 planned homesites · price range published",
+    highlights: "49 planned homesites",
     narrative: [
       "Las Lapas offers residential homesites for buyers who prefer to create their own residence rather than purchase an existing home. Its setting within Hacienda Pinilla may appeal to those who value both the coastal lifestyle and proximity to golf.",
       "Review the site plan and its enlarged detail, then speak with Marqués about available lots, dimensions, current prices and any construction or access conditions that apply.",
     ],
-    facts: [ { value: "Homesites", label: "PROPERTY TYPE" }, { value: "Custom", label: "RESIDENCE POTENTIAL" }, { value: "$325,600–$440,000", label: "LOT PRICING" } ],
+    facts: [ { value: "Homesites", label: "PROPERTY TYPE" }, { value: "Custom", label: "RESIDENCE POTENTIAL" }, { value: "49", label: "PUBLISHED LOT OPTIONS" } ],
     images: [
       { file: "las-lapas.webp", alt: "Las Lapas site plan showing residential lots within Hacienda Pinilla", caption: "Community site plan" },
       { file: "las-lapas-plan-detail.webp", alt: "Enlarged section of the Las Lapas lot layout beside the golf course", caption: "Site plan detail" },
@@ -195,9 +197,12 @@ export default function HaciendaPinillaPage({ locale = "en" }: { locale?: Locale
       {
         "@context": "https://schema.org", "@type": "ItemList",
         name: t("Private residences") + " " + t("and homesites"),
-        itemListElement: localizedOpportunities.map((property, position) => ({
+        itemListElement: [
+          ...localizedOpportunities.map(({ name, description }) => ({ name, description })),
+          ...additionalInventory.map(({ name }) => ({ name })),
+        ].map((property, position) => ({
           "@type": "ListItem", position: position + 1,
-          item: { "@type": "Thing", name: property.name, description: property.description },
+          item: { "@type": "Thing", ...property },
         })),
       },
     ]} />
@@ -216,7 +221,9 @@ export default function HaciendaPinillaPage({ locale = "en" }: { locale?: Locale
 
       <section className={styles.opportunities} aria-labelledby="opportunities-title">
         <div className={styles.sectionHeading}><h2 id="opportunities-title">{t("Private residences")} <em>{t("and homesites")}</em></h2><p className={styles.sectionNote}>{t("Property details, pricing and availability are confirmed privately through Marqués.")}</p></div>
+        <a href="#additional-pinilla-inventory" className={styles.propertyLink}>{t("Compare more properties")} <ArrowDownRight size={16} aria-hidden="true" /></a>
         <FeaturedPropertyCards opportunities={localizedOpportunities} locale={locale} />
+        <AdditionalInventory locale={locale} />
         <p className={styles.availability}>{t("Selected opportunities shown for preliminary review. No representation is made regarding current availability or included amenity memberships.")}</p>
       </section>
 

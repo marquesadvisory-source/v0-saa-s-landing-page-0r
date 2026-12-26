@@ -3,6 +3,10 @@ import type { Locale } from "@/lib/i18n/config"
 // Hacienda Pinilla editorial translations: every meaningful visitor-facing string is localized.
 // Proper names, prices and numerals remain consistent across locales.
 const messages: Record<string, readonly [string, string, string]> = {
+  "Compare more properties": ["Comparar más propiedades", "Comparer d’autres biens", "比较更多房源"],
+  "More properties at Hacienda Pinilla": ["Más propiedades en Hacienda Pinilla", "D’autres biens à Hacienda Pinilla", "Hacienda Pinilla 更多房源"],
+  "Published asking prices in USD. Ask Marqués to confirm current pricing, details and availability.": ["Precios de venta publicados en USD. Consultá con Marqués el precio actual, los detalles y la disponibilidad.", "Prix de vente publiés en USD. Contactez Marqués pour confirmer le prix actuel, les caractéristiques et la disponibilité.", "标示价格为公开报价，单位为美元。请联系 Marqués 确认当前价格、详情和房源状态。"],
+  "49 planned homesites": ["49 lotes residenciales planificados", "49 terrains résidentiels prévus", "规划 49 个住宅地块"],
   "Browse all 49 numbered Las Lapas homesites with their individual land areas. Select a lot to request its current price and availability through Marqués.": ["Explorá los 49 lotes numerados de Las Lapas con la superficie de cada terreno. Seleccioná el que te interesa y consultá su precio y disponibilidad actual con Marqués.","Explorez les 49 terrains numérotés de Las Lapas avec leur superficie. Sélectionnez celui qui vous intéresse pour demander son prix actuel et sa disponibilité auprès de Marqués.","浏览 Las Lapas 全部 49 个编号住宅地块及各自面积。选择心仪地块，并通过 Marqués 查询当前价格和供应情况。"],
   "Las Lapas numbered 49-lot masterplan": ["Plano general numerado de los 49 lotes de Las Lapas","Plan général numéroté des 49 terrains de Las Lapas","Las Lapas 49 个编号地块的总体规划图"],
   "Locate each numbered lot on the community plan, then choose it in the options below.": ["Ubicá cada lote numerado en el plano y seleccionalo en la lista inferior.","Repérez chaque terrain numéroté sur le plan, puis choisissez-le dans la liste ci-dessous.","在社区规划图中找到地块编号，然后在下方列表中选择。"],

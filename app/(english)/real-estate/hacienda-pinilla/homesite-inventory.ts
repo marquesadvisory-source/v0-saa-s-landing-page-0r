@@ -1,7 +1,6 @@
 // Published asking prices and areas transcribed from Hacienda Pinilla's official El Jaguar homesites page on 2026-11-18.
 // These are promotional price indications, NOT a live inventory or confirmed availability. Revalidate before presenting offers.
-// The current official Las Lapas page does not disclose prices by lot; its project-level price range is sourced
-// from a separate active brokerage listing and explicitly distinguished in the UI.
+// Las Lapas community starting price is maintained separately from historical per-lot indications.
 export type JaguarHomesite = { number: number; areaSqm: number; askingUsd: number; phase: "Sunset Estates" | "La Sabana" | "Golf Estates" }
 
 export const jaguarHomesites: readonly JaguarHomesite[] = [
@@ -48,15 +47,6 @@ export const jaguarHomesites: readonly JaguarHomesite[] = [
   { number: 53, areaSqm: 2200, askingUsd: 490000, phase: "Golf Estates" },
   { number: 54, areaSqm: 1974, askingUsd: 490000, phase: "Golf Estates" },
 ] as const
-
-export const lapasPublishedRange = {
-  minUsd: 325600,
-  maxUsd: 440000,
-  plannedHomesites: 49,
-  approximateAverageAreaSqm: 1600,
-  pricingSource: "Published third-party listing; confirm individual lots directly before any reservation.",
-} as const
-
 
 /**
  * Las Lapas parcel areas transcribed from the numbered project masterplan.

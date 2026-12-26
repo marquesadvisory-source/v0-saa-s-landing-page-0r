@@ -18,7 +18,7 @@ assert.ok(Object.keys(dictionary).length >= 120, "Complete editorial translation
 for (const [key, values] of Object.entries(dictionary)) {
   assert.ok(values.length === 3 && values.every(value => typeof value === "string" && value.trim().length), "Incomplete es/fr/zh-Hans translation: " + key)
 }
-const keys = [...(page + "\n" + cards + "\n" + gallery + "\n" + read(pinilla + "/homesite-options.tsx")).matchAll(/\bt\("((?:[^"\\]|\\.)*)"\)/g)].map(match => match[1])
+const keys = [...(page + "\n" + cards + "\n" + gallery + "\n" + read(pinilla + "/homesite-options.tsx") + "\n" + read(pinilla + "/additional-inventory.tsx")).matchAll(/\bt\("((?:[^"\\]|\\.)*)"\)/g)].map(match => match[1])
 for (const key of keys) assert.ok(dictionary[key], "Missing localized string: " + key)
 
 assert.equal([...page.matchAll(/51-\d+\.jpg/g)].length, 28, "Casa Ensueño requires all 28 gallery photos")
@@ -36,7 +36,7 @@ assert.equal(lotRecords.length, 42, "El Jaguar must include the 42 individually 
 assert.equal(new Set(lotRecords.map(match => Number(match[1]))).size, 42, "All lot numbers must be unique")
 assert.equal(Math.min(...lotRecords.map(match => Number(match[3]))), 399000, "Jaguar lowest published asking price")
 assert.equal(Math.max(...lotRecords.map(match => Number(match[3]))), 810000, "Jaguar highest published asking price")
-assert.ok(lotsSource.includes("minUsd: 325600") && lotsSource.includes("maxUsd: 440000"), "Las Lapas must show sourced price range, not invented lot data")
+assert.ok(read(pinilla + "/catalog-inventory.ts").includes("lapasStartingPriceUsd = 317900"), "Las Lapas must show the current published starting price")
 assert.ok(optionsSource.includes("jaguarHomesites.filter") && optionsSource.includes("lot.number"), "The user must be able to compare specific Jaguar lots")
 const lapasRecords = [...lotsSource.matchAll(/\{ number: (\d+), areaSqm: (\d+)(?:, askingUsd: (\d+))? \}/g)]
 assert.equal(lapasRecords.length, 49, "Las Lapas must offer 49 individually numbered homesites")

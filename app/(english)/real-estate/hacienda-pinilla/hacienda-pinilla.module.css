@@ -241,3 +241,43 @@
   .lapasPlan img { width: max(650px, 100%); max-width: none; }
   .lapasPlan figcaption { width: max(650px, 100%); }
 }
+
+.additionalInventory {
+  margin-top:clamp(36px,6vw,72px);
+}
+.additionalInventory h3 {
+  scroll-margin-top:calc(var(--header-height) + 16px);
+  margin:0;
+  font-size:clamp(33px,4.5vw,54px);
+  line-height:1.05;
+}
+.inventoryGrid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));
+  gap:14px;
+  margin:24px 0 0;
+  padding:0;
+  list-style:none;
+}
+.inventoryCard {
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  min-width:0;
+  padding:20px;
+  background:#fff;
+  border:1px solid #e0dbd1;
+}
+.inventoryCard h4 {
+  margin:10px 0 5px;
+  font:500 29px/1.08 var(--font-cormorant),Georgia,serif;
+}
+.inventoryPrice {
+  margin:8px 0 3px;
+  font-weight:600;
+}
+.inventoryArea {
+  margin:0 0 10px;
+  font-size:12px;
+  color:#52616a;
+}

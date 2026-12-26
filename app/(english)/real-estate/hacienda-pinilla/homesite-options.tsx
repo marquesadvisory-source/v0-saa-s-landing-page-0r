@@ -4,7 +4,8 @@ import { useMemo, useState } from "react"
 import { ArrowUpRight } from "lucide-react"
 import type { Locale } from "@/lib/i18n/config"
 import { siteConfig } from "@/lib/site"
-import { jaguarHomesites, lapasHomesites, lapasPublishedRange } from "./homesite-inventory"
+import { jaguarHomesites, lapasHomesites } from "./homesite-inventory"
+import { lapasStartingPriceUsd } from "./catalog-inventory"
 import { pinillaText } from "./pinilla-translations"
 import styles from "./hacienda-pinilla.module.css"
 
@@ -50,7 +51,7 @@ export function HomesiteOptions({ name, locale }: { name: string; locale: Locale
         <h3 id="lapas-options">{t("Find the lot for your vision")}</h3>
         <p>{t("Browse all 49 numbered Las Lapas homesites with their individual land areas. Select a lot to request its current price and availability through Marqués.")}</p>
       </div>
-      <div className={styles.lotRange}><span>{t("INDICATIVE PRICE RANGE")}</span><strong>{formatUsd(lapasPublishedRange.minUsd)} – {formatUsd(lapasPublishedRange.maxUsd)}</strong><small>USD</small></div>
+      <div className={styles.lotRange}><span>{t("PUBLISHED STARTING PRICE")}</span><strong>{formatUsd(lapasStartingPriceUsd)}</strong><small>USD</small></div>
     </div>
     <figure className={styles.lapasPlan}>
       <img src="/images/real-estate/hacienda-pinilla/las-lapas.webp" alt={t("Las Lapas numbered 49-lot masterplan")} loading="lazy"/>
