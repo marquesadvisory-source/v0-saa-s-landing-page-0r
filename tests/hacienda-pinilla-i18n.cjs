@@ -18,7 +18,7 @@ assert.ok(Object.keys(dictionary).length >= 120, "Complete editorial translation
 for (const [key, values] of Object.entries(dictionary)) {
   assert.ok(values.length === 3 && values.every(value => typeof value === "string" && value.trim().length), "Incomplete es/fr/zh-Hans translation: " + key)
 }
-const keys = [...(page + "\n" + cards + "\n" + gallery + "\n" + read(pinilla + "/homesite-options.tsx") + "\n" + read(pinilla + "/additional-inventory.tsx")).matchAll(/\bt\("((?:[^"\\]|\\.)*)"\)/g)].map(match => match[1])
+const keys = [...(page + "\n" + cards + "\n" + gallery + "\n" + read(pinilla + "/homesite-options.tsx")).matchAll(/\bt\("((?:[^"\\]|\\.)*)"\)/g)].map(match => match[1])
 for (const key of keys) assert.ok(dictionary[key], "Missing localized string: " + key)
 
 assert.equal([...page.matchAll(/51-\d+\.jpg/g)].length, 28, "Casa Ensueño requires all 28 gallery photos")
@@ -48,6 +48,15 @@ assert.ok(optionsSource.includes("individual pricing and availability may change
 assert.ok(!optionsSource.includes("reproduced from the published Hacienda Pinilla") && !optionsSource.includes("third-party brokerage listing"), "Buyer-facing copy must not direct shoppers to source listings")
 assert.ok(cards.includes("<HomesiteOptions"), "Homesite choices must appear within the existing popup")
 
+const catalog = read(pinilla + "/catalog-inventory.ts")
+const catalogGalleries = [...catalog.matchAll(/images: officialGallery\("([^"]+)",([^)]*)\)/g)]
+assert.equal(catalogGalleries.length, 19, "New Hacienda Pinilla residences require individual galleries")
+assert.equal(new Set(catalogGalleries.map(([, name]) => name)).size, catalogGalleries.length)
+for (const [, name, photos] of catalogGalleries) {
+  const propertyIds = [...photos.matchAll(/"(\d+)\/[^"]+"/g)].map(([, id]) => id)
+  assert.ok(propertyIds.length > 1 && new Set(propertyIds).size === 1, "Use multiple photos from the correct property: " + name)
+}
+assert.ok(page.includes("...additionalProperties"), "The new residences must use the same featured-property grid")
 assert.ok(page.includes("FeaturedPropertyCards opportunities={localizedOpportunities} locale={locale}"))
 assert.ok(cards.includes("<dialog"), "Property details must remain in modals")
 assert.ok(cards.includes('pinillaText'), "Dialog controls must be translated")

@@ -6,8 +6,7 @@ import { SiteHeader } from "@/components/site-header"
 import { siteConfig } from "@/lib/site"
 import { FeaturedPropertyCards, type FeaturedProperty } from "./featured-properties"
 import { casaAtardecer, casaAzurSerena, coralisHomesite, lasBrisasHomesite, villaCalma, villaEncanto } from "./additional-properties"
-import { additionalInventory, lapasStartingPriceUsd } from "./catalog-inventory"
-import { AdditionalInventory } from "./additional-inventory"
+import { additionalProperties, lapasStartingPriceUsd } from "./catalog-inventory"
 import { pinillaText, pinillaImageAlt } from "./pinilla-translations"
 import type { Locale } from "@/lib/i18n/config"
 import { localizedMetadata } from "@/lib/international-seo"
@@ -155,6 +154,7 @@ const opportunities = [
       { file: "las-lapas-plan-detail.webp", alt: "Enlarged section of the Las Lapas lot layout beside the golf course", caption: "Site plan detail" },
     ],
   },
+  ...additionalProperties,
 ] satisfies readonly FeaturedProperty[]
 
 const estateHighlights = [
@@ -171,7 +171,9 @@ export default function HaciendaPinillaPage({ locale = "en" }: { locale?: Locale
     description: t(item.description),
     price: "price" in item && item.price ? t(item.price) : undefined,
     narrative: item.narrative.map(t),
-    highlights: "highlights" in item && item.highlights ? t(item.highlights) : undefined,
+    highlights: "highlights" in item && item.highlights
+      ? t(item.highlights)
+      : item.facts.map(({ value, label }) => `${t(value)} ${t(label)}`).join(" · "),
     facts: item.facts.map(fact => ({ value: t(fact.value), label: t(fact.label) })),
     images: item.images.map((image, index) => ({
       ...image,
@@ -197,12 +199,9 @@ export default function HaciendaPinillaPage({ locale = "en" }: { locale?: Locale
       {
         "@context": "https://schema.org", "@type": "ItemList",
         name: t("Private residences") + " " + t("and homesites"),
-        itemListElement: [
-          ...localizedOpportunities.map(({ name, description }) => ({ name, description })),
-          ...additionalInventory.map(({ name }) => ({ name })),
-        ].map((property, position) => ({
+        itemListElement: localizedOpportunities.map(({ name, description }, position) => ({
           "@type": "ListItem", position: position + 1,
-          item: { "@type": "Thing", ...property },
+          item: { "@type": "Thing", name, description },
         })),
       },
     ]} />
@@ -221,9 +220,7 @@ export default function HaciendaPinillaPage({ locale = "en" }: { locale?: Locale
 
       <section className={styles.opportunities} aria-labelledby="opportunities-title">
         <div className={styles.sectionHeading}><h2 id="opportunities-title">{t("Private residences")} <em>{t("and homesites")}</em></h2><p className={styles.sectionNote}>{t("Property details, pricing and availability are confirmed privately through Marqués.")}</p></div>
-        <a href="#additional-pinilla-inventory" className={styles.propertyLink}>{t("Compare more properties")} <ArrowDownRight size={16} aria-hidden="true" /></a>
         <FeaturedPropertyCards opportunities={localizedOpportunities} locale={locale} />
-        <AdditionalInventory locale={locale} />
         <p className={styles.availability}>{t("Selected opportunities shown for preliminary review. No representation is made regarding current availability or included amenity memberships.")}</p>
       </section>
 

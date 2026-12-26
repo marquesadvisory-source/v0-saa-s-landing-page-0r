@@ -1,6 +1,6 @@
 import type { FeaturedProperty } from "./featured-properties"
 
-function officialGallery(name: string, first: string, second: string, ...remaining: string[]): FeaturedProperty["images"] {
+export function officialGallery(name: string, first: string, second: string, ...remaining: string[]): FeaturedProperty["images"] {
   const photo = (file: string) => ({ file: "https://www.haciendapinilla.com/assets/real-estate/" + file, alt: name })
   return [photo(first), photo(second), ...remaining.map(photo)]
 }
