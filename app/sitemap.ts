@@ -1,3 +1,5 @@
+import { slugs } from "./(english)/real-estate/hacienda-pinilla/inventory"
+import { basePath } from "./(english)/real-estate/hacienda-pinilla/paths"
 import type { MetadataRoute } from "next"
 import { absoluteUrl } from "@/lib/seo"
 import { isNonProductionDeployment } from "@/lib/crawl-policy"
@@ -12,7 +14,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Explicit public-route allowlist. Do not manufacture lastmod dates on each build.
   const publicAssets = await getPublicRealEstateOpportunities()
   const propertyRoutes = publicAssets.map(asset => `/real-estate/${encodeURIComponent(asset.slug)}`)
-  const routes = [...new Set([...localizedRoutes, "/privacy", ...propertyRoutes])]
+  const routes = [...new Set([...localizedRoutes, ...slugs.map(slug => basePath + "/" + slug), "/privacy", ...propertyRoutes])]
   const localizedEntries = routes.flatMap(route => {
     if (route === "/privacy") return [{ url: absoluteUrl(route) }]
     const asset = route.startsWith("/real-estate/")

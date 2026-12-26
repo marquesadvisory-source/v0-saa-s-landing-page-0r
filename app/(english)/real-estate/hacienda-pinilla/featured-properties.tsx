@@ -1,5 +1,8 @@
 "use client"
 
+import { localePath } from "@/lib/i18n/config"
+import { propertyPath, propertySlug, basePath } from "./paths"
+
 import { WhatsAppLink } from "@/components/whatsapp-link"
 import { useEffect, useRef, useState } from "react"
 import { ArrowUpRight, ChevronLeft, ChevronRight, X } from "lucide-react"
@@ -29,20 +32,14 @@ function priceLabel({ price, startingPrice }: FeaturedProperty) {
 const imageBase = "/images/real-estate/hacienda-pinilla/"
 const imageSrc = (file: string) => file.startsWith("https://www.haciendapinilla.com/assets/real-estate/") ? file : imageBase + file
 
-function propertySlug(name: string) {
-  return name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-")
-}
-
 export function FeaturedPropertyCards({ opportunities, locale }: { opportunities: readonly FeaturedProperty[]; locale: Locale }) {
   const t = (message: string) => pinillaText(message, locale)
   const [selected, setSelected] = useState<FeaturedProperty | null>(null)
-  const [imageIndex, setImageIndex] = useState(0)
   const dialogRef = useRef<HTMLDialogElement>(null)
   const triggerRef = useRef<HTMLButtonElement | null>(null)
 
   const open = (item: FeaturedProperty, trigger: HTMLButtonElement) => {
     triggerRef.current = trigger
-    setImageIndex(0)
     setSelected(item)
   }
   const close = () => setSelected(null)
@@ -55,7 +52,6 @@ export function FeaturedPropertyCards({ opportunities, locale }: { opportunities
     if (!match) return
 
     triggerRef.current = document.getElementById(`pinilla-property-${property}`)?.querySelector("button") ?? null
-    setImageIndex(0)
     setSelected(match)
   }, [opportunities])
 
@@ -73,11 +69,6 @@ export function FeaturedPropertyCards({ opportunities, locale }: { opportunities
       }
     }
   }, [selected])
-
-  const step = (direction: -1 | 1) => {
-    if (!selected) return
-    setImageIndex(index => (index + direction + selected.images.length) % selected.images.length)
-  }
 
   return <>
     <div className={styles.propertyGrid}>
@@ -98,9 +89,9 @@ export function FeaturedPropertyCards({ opportunities, locale }: { opportunities
             </p>
             <p className={styles.propertyDescription}>{item.description}</p>
             {item.highlights && <p className={styles.propertyHighlights}>{item.highlights}</p>}
-            <button type="button" className={styles.exploreResidence} onClick={event => open(item, event.currentTarget)}>
+            <a className={styles.exploreResidence} href={localePath(propertyPath(item.name), locale)} aria-label={item.name + " · " + t("View gallery & details")}>
               {t("View gallery & details")} <ArrowUpRight size={17} aria-hidden="true" />
-            </button>
+            </a>
           </div>
         </article>
       })}
@@ -113,15 +104,29 @@ export function FeaturedPropertyCards({ opportunities, locale }: { opportunities
       onClose={close}
       onClick={event => { if (event.target === dialogRef.current) close() }}
     >
-      {selected && <div className={styles.dialogInner}>
+      {selected && <PropertyDetail key={selected.name} selected={selected} locale={locale} close={close} />}
+    </dialog>
+  </>
+}
+
+export function PropertyDetail({ selected, locale, close }: { selected: FeaturedProperty; locale: Locale; close?: () => void }) {
+  const t = (message: string) => pinillaText(message, locale)
+  const Heading = close ? "h3" : "h2"
+  const [imageIndex, setImageIndex] = useState(0)
+  const step = (direction: -1 | 1) => {
+    if (!selected) return
+    setImageIndex(index => (index + direction + selected.images.length) % selected.images.length)
+  }
+
+  return <div className={styles.dialogInner}>
         <div className={styles.dialogTop}>
-          <p>MARQUÉS LUXURY REAL ESTATE <span>·</span> HACIENDA PINILLA</p>
-          <button type="button" className={styles.dialogClose} onClick={close} aria-label={t("Close property details")}><X size={23}/></button>
+          <p>MARQUÉS LUXURY REAL ESTATE <span>·</span> HACIENDA PINILLA · GUANACASTE, COSTA RICA</p>
+          {close ? <button type="button" className={styles.dialogClose} onClick={close} aria-label={t("Close property details")}><X size={23}/></button> : <a className={styles.exploreResidence} href={localePath(basePath, locale)}>{t("View homes and homesites")} ↗</a>}
         </div>
         <div className={styles.dialogIntro}>
           <div>
             <p className={styles.propertyType}>{t(selected.kind === "homesite" ? "Residential homesites · Build your own residence" : "Private residence")}</p>
-            <h2>{selected.name}</h2>
+            {close ? <h2>{selected.name}</h2> : <h1>{selected.name}</h1>}
           </div>
           <div className={styles.dialogPrice}>
             <span>{t(priceLabel(selected))}</span>
@@ -130,7 +135,7 @@ export function FeaturedPropertyCards({ opportunities, locale }: { opportunities
           </div>
         </div>
         <section className={styles.dialogDescription} aria-labelledby="pinilla-property-description">
-          <h3 id="pinilla-property-description">{t("Property description")}</h3>
+          <Heading id="pinilla-property-description">{t("Property description")}</Heading>
           {selected.narrative.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
         </section>
         <div className={styles.dialogGallery}>
@@ -159,7 +164,5 @@ export function FeaturedPropertyCards({ opportunities, locale }: { opportunities
           </WhatsAppLink>
           <p>{t("All property enquiries are handled directly by Marqués Advisory & Investments. Details and availability are subject to confirmation.")}</p>
         </div>
-      </div>}
-    </dialog>
-  </>
+      </div>
 }

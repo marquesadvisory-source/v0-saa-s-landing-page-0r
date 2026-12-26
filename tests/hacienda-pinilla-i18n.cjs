@@ -5,7 +5,7 @@ const path = require("node:path")
 const root = path.resolve(__dirname, "..")
 const read = name => fs.readFileSync(path.join(root, name), "utf8")
 const pinilla = "app/(english)/real-estate/hacienda-pinilla"
-const page = read(pinilla + "/page.tsx")
+const page = read(pinilla + "/page.tsx") + read(pinilla + "/inventory.ts")
 const cards = read(pinilla + "/featured-properties.tsx")
 const gallery = read(pinilla + "/property-gallery.tsx")
 const raw = read(pinilla + "/pinilla-translations.ts")

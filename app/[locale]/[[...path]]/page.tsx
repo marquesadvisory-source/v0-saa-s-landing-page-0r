@@ -1,3 +1,6 @@
+import { slugs } from "@/app/(english)/real-estate/hacienda-pinilla/inventory"
+import { basePath } from "@/app/(english)/real-estate/hacienda-pinilla/paths"
+import { PinillaDetail, detailMetadata } from "@/app/(english)/real-estate/hacienda-pinilla/detail"
 import type { ComponentType } from "react"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
@@ -63,7 +66,7 @@ export async function generateStaticParams() {
   const propertyPaths = (await getPublicRealEstateOpportunities())
     .filter(hasCompletePropertyTranslation)
     .map(asset => ["real-estate", asset.slug])
-  return [...localizedRoutes, ...propertyPaths.map(parts => `/${parts.join("/")}`)]
+  return [...localizedRoutes, ...slugs.map(slug => basePath + "/" + slug), ...propertyPaths.map(parts => `/${parts.join("/")}`)]
     .map(route => ({ path: route === "/" ? [] : route.slice(1).split("/") }))
 }
 
@@ -72,6 +75,7 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
   const locale = localeFromSegment(segment)
   if (!locale || locale === "en") return { robots: { index: false, follow: false } }
   const pathname = pagePath(path)
+  if (pathname.startsWith(basePath + "/")) return detailMetadata(pathname.slice(basePath.length + 1), locale)
   if (pathname === insightsPath || pathname === secondBasePath || pathname === "/real-estate/hacienda-pinilla") return localizedMetadata(pathname, locale)
   if (pages[pathname]) return applyClusterSeo(localizedMetadata(pathname, locale), pathname, locale)
 
@@ -89,6 +93,7 @@ export default async function LocalizedPage({ params }: RouteProps) {
   const locale = localeFromSegment(segment)
   if (!locale || locale === "en") notFound()
   const pathname = pagePath(path)
+  if (pathname.startsWith(basePath + "/")) return <PinillaDetail slug={pathname.slice(basePath.length + 1)} locale={locale} />
   if (pathname === "/real-estate/hacienda-pinilla") return <HaciendaPinillaPage locale={locale} />
   if (pathname === insightsPath || pathname === secondBasePath) return <EditorialPage locale={locale} article={pathname === secondBasePath} />
   const Page = pages[pathname]
