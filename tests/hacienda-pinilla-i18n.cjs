@@ -56,6 +56,15 @@ for (const [, name, photos] of catalogGalleries) {
   const propertyIds = [...photos.matchAll(/"(\d+)\/[^"]+"/g)].map(([, id]) => id)
   assert.ok(propertyIds.length > 1 && new Set(propertyIds).size === 1, "Use multiple photos from the correct property: " + name)
 }
+const expandedDescriptions = [...catalog.matchAll(/description: "([^"]+)",\s*narrative: \["([^"]+)"\]/g)]
+assert.equal(expandedDescriptions.length, catalogGalleries.length, "Each new property needs an expanded description")
+for (const [, summary, description] of expandedDescriptions) {
+  assert.notEqual(description, summary, "The expanded description must add detail to the card summary")
+  assert.ok(dictionary[description], "Missing translation for expanded property description: " + description)
+}
+assert.ok(cards.indexOf('id="pinilla-property-description"') > 0 &&
+  cards.indexOf('id="pinilla-property-description"') < cards.indexOf("className={styles.dialogGallery}"),
+  "The description must be visible before the gallery in the property dialog")
 assert.ok(page.includes("...additionalProperties"), "The new residences must use the same featured-property grid")
 assert.ok(page.includes("FeaturedPropertyCards opportunities={localizedOpportunities} locale={locale}"))
 assert.ok(cards.includes("<dialog"), "Property details must remain in modals")

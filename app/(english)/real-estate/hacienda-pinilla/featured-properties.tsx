@@ -129,6 +129,10 @@ export function FeaturedPropertyCards({ opportunities, locale }: { opportunities
             {selected.price && <small>USD</small>}
           </div>
         </div>
+        <section className={styles.dialogDescription} aria-labelledby="pinilla-property-description">
+          <h3 id="pinilla-property-description">{t("Property description")}</h3>
+          {selected.narrative.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+        </section>
         <div className={styles.dialogGallery}>
           <div className={styles.dialogPhotoFrame}>
             <img src={imageSrc(selected.images[imageIndex].file)} alt={selected.images[imageIndex].alt} />
@@ -148,10 +152,6 @@ export function FeaturedPropertyCards({ opportunities, locale }: { opportunities
         {selected.facts.length > 0 && <div className={styles.dialogFacts}>
           {selected.facts.map(fact => <div key={fact.label}><strong>{fact.value}</strong><span>{fact.label}</span></div>)}
         </div>}
-        <div className={styles.dialogDescription}>
-          <h3>{t(selected.kind === "homesite" ? "A place to build your vision." : "Designed for a remarkable way of life.")}</h3>
-          {selected.narrative.map((paragraph,index) => <p key={index}>{paragraph}</p>)}
-        </div>
         {selected.kind === "homesite" && <HomesiteOptions name={selected.name} locale={locale} />}
         <div className={styles.dialogActions}>
           <a href={siteConfig.whatsapp + "?text=" + encodeURIComponent(`${t("Hello Marqués, I would like more information and a private consultation about")} ${selected.name} ${t("at Hacienda Pinilla.")}`)} target="_blank" rel="noopener noreferrer" className={styles.spotlightInquiry}>

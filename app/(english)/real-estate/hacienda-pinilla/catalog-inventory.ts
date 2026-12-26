@@ -12,7 +12,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$595,000",
     description: "One-bedroom villa in Palma Real with a lake view, near Playa Mansita and Playa Bonita.",
-    narrative: ["One-bedroom villa in Palma Real with a lake view, near Playa Mansita and Playa Bonita."],
+    narrative: ["Tropical gardens and mature trees frame this one-bedroom villa in Palma Real. The villa looks over the lake, and the community’s pool area and the beaches of Mansita and Bonita are within walking distance."],
     facts: [
       { value: "1,108.68", label: "SQ FT" },
       { value: "1", label: "BEDROOMS" },
@@ -43,7 +43,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$825,000",
     description: "Three-bedroom Spanish Colonial villa in Palma Real, near Playa Mansita and Playa Bonita.",
-    narrative: ["Three-bedroom Spanish Colonial villa in Palma Real, near Playa Mansita and Playa Bonita."],
+    narrative: ["Set in Jardines de Palma Real, Villa Oasis has a balcony that wraps around the home and a private terrace overlooking tropical landscaping. The villa offers three bedrooms, three full bathrooms and a powder room. The community pool and the beaches of Mansita and Bonita are a short walk away."],
     facts: [
       { value: "3,423", label: "SQ FT" },
       { value: "3", label: "BEDROOMS" },
@@ -91,7 +91,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$925,000",
     description: "Spanish Colonial villa in Los Malinches with three bedrooms.",
-    narrative: ["Spanish Colonial villa in Los Malinches with three bedrooms."],
+    narrative: ["This three-bedroom townhome in Los Malinches combines Spanish Colonial architecture with details inspired by Guanacaste’s ranch houses. Three full bathrooms and a separate powder room serve the residence."],
     facts: [
       { value: "4,273.27", label: "SQ FT" },
       { value: "3", label: "BEDROOMS" },
@@ -123,7 +123,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$1,050,000",
     description: "Three-bedroom villa in Palma Real with ocean views and access to a pool and gym.",
-    narrative: ["Three-bedroom villa in Palma Real with ocean views and access to a pool and gym."],
+    narrative: ["A wraparound balcony and a private terrace open the three-bedroom villa to ocean views. The Palma Real common areas include a pool, gym and gazebo, and both Mansita and Bonita beaches are a short walk away."],
     facts: [
       { value: "3,950", label: "SQ FT" },
       { value: "3", label: "BEDROOMS" },
@@ -180,7 +180,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$1,350,000",
     description: "Four-bedroom villa in Lago de Palma Real with a contemporary tropical design, near the beach.",
-    narrative: ["Four-bedroom villa in Lago de Palma Real with a contemporary tropical design, near the beach."],
+    narrative: ["Four bedrooms and four full bathrooms are arranged within a modern tropical villa in Lago de Palma Real. The living spaces open to the outdoors, with glimpses of the ocean and the beach within walking distance."],
     facts: [
       { value: "3,961", label: "SQ FT" },
       { value: "4", label: "BEDROOMS" },
@@ -222,7 +222,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$1,399,000",
     description: "Four-bedroom villa with contemporary tropical architecture and ocean views.",
-    narrative: ["Four-bedroom villa with contemporary tropical architecture and ocean views."],
+    narrative: ["The villa sits in Lago de Palma Real, near the beach. Its four-bedroom layout includes four full bathrooms and a powder room. Open living areas connect to the outdoors, with partial ocean views through the tropical setting."],
     facts: [
       { value: "3,429", label: "SQ FT" },
       { value: "4", label: "BEDROOMS" },
@@ -263,7 +263,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$1,630,000",
     description: "Spanish Colonial home in Las Brisas with terraces, a pool and a separate guest house.",
-    narrative: ["Spanish Colonial home in Las Brisas with terraces, a pool and a separate guest house."],
+    narrative: ["The two-story main house has three bedrooms. A separate two-bedroom guest house gives visitors their own space. Terraces and open-air sitting areas wrap around the pool on a wooded lot of about half an acre."],
     facts: [
       { value: "4,272", label: "SQ FT" },
       { value: "3 + 2", label: "BEDROOMS" },
@@ -300,7 +300,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$2,000,000",
     description: "Seven-bedroom home in Las Brisas with a pool, soccer field and outdoor gathering areas.",
-    narrative: ["Seven-bedroom home in Las Brisas with a pool, soccer field and outdoor gathering areas."],
+    narrative: ["Seven bedrooms and seven full bathrooms accommodate family and guests. The garden includes a private pool, a small soccer field and a fire pit. An outdoor cooking area with a pizza oven serves a large dining terrace."],
     facts: [
       { value: "8,611", label: "SQ FT" },
       { value: "7", label: "BEDROOMS" },
@@ -347,7 +347,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$2,150,000",
     description: "Newly built five-bedroom residence with contemporary architecture.",
-    narrative: ["Newly built five-bedroom residence with contemporary architecture."],
+    narrative: ["The five-bedroom home includes two primary suites. High ceilings and broad glass doors connect the main living rooms to the pool and outdoor seating areas. The lot measures about 0.64 acres."],
     facts: [
       { value: "4,101", label: "SQ FT" },
       { value: "5", label: "BEDROOMS" },
@@ -381,11 +381,9 @@ export const additionalProperties = [
     kind: "residence",
     price: "$2,250,000",
     description: "Four-bedroom home in Reserva de Golf with an open floor plan and a large backyard.",
-    narrative: ["Four-bedroom home in Reserva de Golf with an open floor plan and a large backyard."],
+    narrative: ["Large sliding glass doors open the living areas onto the garden. The property includes a pool with wheelchair access, a covered barbecue area, a fire pit and an outdoor sports court."],
     facts: [
-      { value: "3,208", label: "SQ FT" },
       { value: "4", label: "BEDROOMS" },
-      { value: "4 + 1", label: "FULL + POWDER BATHROOMS" },
     ],
     images: officialGallery("Casa Reserva – Reserva de Golf",
       "18/18.jpg?v=1740156641",
@@ -417,7 +415,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$2,345,500",
     description: "Four-bedroom residence in Reserva de Golf with an open living area that leads to the pool.",
-    narrative: ["Four-bedroom residence in Reserva de Golf with an open living area that leads to the pool."],
+    narrative: ["The single-level home has four bedroom suites. The primary suite includes a walk-in closet and an outdoor shower. A covered terrace with a barbecue connects the living area to the pool and landscaped grounds."],
     facts: [
       { value: "4,305.56", label: "SQ FT" },
       { value: "4", label: "BEDROOMS" },
@@ -467,7 +465,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$2,475,000",
     description: "Home in Reserva de Golf with high ceilings, gardens and a pool.",
-    narrative: ["Home in Reserva de Golf with high ceilings, gardens and a pool."],
+    narrative: ["The home has four bedrooms and separate staff quarters. Tall ceilings define the main living room, while the dining area overlooks the pool and gardens. A two-car garage connects to the laundry area."],
     facts: [
       { value: "6,996", label: "SQ FT" },
       { value: "4", label: "BEDROOMS" },
@@ -495,7 +493,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$2,495,000",
     description: "Four-bedroom home near Playa Bonita with a wabi-sabi interior and open indoor-outdoor living spaces.",
-    narrative: ["Four-bedroom home near Playa Bonita with a wabi-sabi interior and open indoor-outdoor living spaces."],
+    narrative: ["Living spaces in this Las Golondrinas home were arranged around mature trees. The interiors feature chukum plaster and an Italian kitchen. Each of the four bedrooms has its own bathroom, and the primary suite opens to a private terrace and outdoor shower."],
     facts: [
       { value: "3,972", label: "SQ FT" },
       { value: "4", label: "BEDROOMS" },
@@ -521,7 +519,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$2,680,000",
     description: "Five-bedroom residence in Hacienda Pinilla with a design that takes advantage of the natural light.",
-    narrative: ["Five-bedroom residence in Hacienda Pinilla with a design that takes advantage of the natural light."],
+    narrative: ["Sliding glass doors connect the main living area to the terrace and pool. Three bedrooms occupy the upper floor of the main house, while two more are in a separate guest wing. All five have private bathrooms."],
     facts: [
       { value: "5,126", label: "SQ FT" },
       { value: "5", label: "BEDROOMS" },
@@ -564,9 +562,8 @@ export const additionalProperties = [
     kind: "residence",
     price: "$3,250,000",
     description: "Five-bedroom coastal home with a pool and a separate lounge for guests.",
-    narrative: ["Five-bedroom coastal home with a pool and a separate lounge for guests."],
+    narrative: ["In Las Golondrinas, the island kitchen and main living rooms open to a covered terrace with an outdoor kitchen and pool. An upstairs lounge with a kitchenette creates a separate space for guests. The beach is nearby."],
     facts: [
-      { value: "4,883", label: "SQ FT" },
       { value: "5", label: "BEDROOMS" },
       { value: "5 + 2", label: "FULL + POWDER BATHROOMS" },
     ],
@@ -608,7 +605,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$3,250,000",
     description: "Newly built five-bedroom home with contemporary tropical design.",
-    narrative: ["Newly built five-bedroom home with contemporary tropical design."],
+    narrative: ["Completed in 2026 in Los Almendros, Casa Alma combines natural wood finishes with expansive shared living rooms. Large openings connect the interior to the garden and draw the tropical setting into the main living spaces."],
     facts: [
       { value: "4,715", label: "SQ FT" },
       { value: "5", label: "BEDROOMS" },
@@ -654,11 +651,11 @@ export const additionalProperties = [
     name: "Casa Horizonte",
     kind: "residence",
     price: "$3,280,000",
-    description: "Coastal residence with five bedrooms in the main house and an additional bedroom in the guest house.",
-    narrative: ["Coastal residence with five bedrooms in the main house and an additional bedroom in the guest house."],
+    description: "Six-bedroom coastal residence with a private pool and fitness space.",
+    narrative: ["Large glass doors open the main living areas to a covered patio with a barbecue. The outdoor area has a 52-foot pool, and the home includes a private fitness space. The primary suite has a walk-in closet and a private terrace."],
     facts: [
       { value: "7,880", label: "SQ FT" },
-      { value: "5 + 1", label: "BEDROOMS" },
+      { value: "6", label: "BEDROOMS" },
       { value: "6 + 2", label: "FULL + POWDER BATHROOMS" },
     ],
     images: officialGallery("Casa Horizonte",
@@ -701,7 +698,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$3,400,000",
     description: "Six-bedroom villa with a 52-foot pool and a private, lighted pickleball court.",
-    narrative: ["Six-bedroom villa with a 52-foot pool and a private, lighted pickleball court."],
+    narrative: ["Two bedrooms are on the main level and four suites are upstairs. The living and dining areas open onto a covered terrace with a barbecue and a 52-foot pool. The private pickleball court is lit for evening play."],
     facts: [
       { value: "6,160", label: "SQ FT" },
       { value: "6", label: "BEDROOMS" },
@@ -744,7 +741,7 @@ export const additionalProperties = [
     kind: "residence",
     price: "$4,950,000",
     description: "Coastal residence in Coralis with Pacific views, a private elevator and an upper-level pool.",
-    narrative: ["Coastal residence in Coralis with Pacific views, a private elevator and an upper-level pool."],
+    narrative: ["This residence in Coralis has a private elevator and sea-facing living areas. A pool on the upper level looks out over the Pacific. The beach is a short walk from the property."],
     facts: [
       { value: "5,812", label: "SQ FT" },
       { value: "9 + 2", label: "FULL + POWDER BATHROOMS" },
