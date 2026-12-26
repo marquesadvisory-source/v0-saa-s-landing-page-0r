@@ -1,9 +1,9 @@
 "use client"
 
+import { WhatsAppLink } from "@/components/whatsapp-link"
 import { useEffect, useRef, useState } from "react"
 import { ArrowUpRight, ChevronLeft, ChevronRight, X } from "lucide-react"
 import { PropertyGallery, type PropertyImage } from "./property-gallery"
-import { siteConfig } from "@/lib/site"
 import type { Locale } from "@/lib/i18n/config"
 import { pinillaText } from "./pinilla-translations"
 import { HomesiteOptions } from "./homesite-options"
@@ -154,9 +154,9 @@ export function FeaturedPropertyCards({ opportunities, locale }: { opportunities
         </div>}
         {selected.kind === "homesite" && <HomesiteOptions name={selected.name} locale={locale} />}
         <div className={styles.dialogActions}>
-          <a href={siteConfig.whatsapp + "?text=" + encodeURIComponent(`${t("Hello Marqués, I would like more information and a private consultation about")} ${selected.name} ${t("at Hacienda Pinilla.")}`)} target="_blank" rel="noopener noreferrer" className={styles.spotlightInquiry}>
+          <WhatsAppLink message={`${t("Hello Marqués, I would like more information and a private consultation about")} ${selected.name} ${t("at Hacienda Pinilla.")}`} target="_blank" rel="noopener noreferrer" className={styles.spotlightInquiry}>
             {t(selected.kind === "homesite" ? "Request homesite information" : "Request a private viewing")} <ArrowUpRight size={18} aria-hidden="true" />
-          </a>
+          </WhatsAppLink>
           <p>{t("All property enquiries are handled directly by Marqués Advisory & Investments. Details and availability are subject to confirmation.")}</p>
         </div>
       </div>}
