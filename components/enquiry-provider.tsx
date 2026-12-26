@@ -1,4 +1,5 @@
 "use client"
+import { WhatsAppLink } from "@/components/whatsapp-link"
 import { T, useLanguage } from "@/components/language-provider"
 
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react"
@@ -75,7 +76,7 @@ export function EnquiryProvider({ children }: { children: ReactNode }) {
             <p><T>{request.kind === "callback" ? "To arrange a callback, contact our team with your preferred time and contact details." : "Begin a private conversation with our team about your objectives in Costa Rica."}</T></p>
             <p className={s.notice}><T>Online enquiries are not yet available. Please contact us directly.</T></p>
             <a className={s.primary} href={"mailto:" + siteConfig.email + "?subject=" + encodeURIComponent(titles[request.kind] + (request.subject ? " — " + request.subject : ""))}><T>Email our team </T><Mail size={17} /></a>
-            <a className={s.secondary} href={siteConfig.whatsapp} target="_blank" rel="noopener noreferrer"><T>WhatsApp · </T><T>{siteConfig.phone}</T> <MessageCircle size={17} /></a>
+            <WhatsAppLink className={s.secondary} target="_blank" rel="noopener noreferrer"><T>WhatsApp · </T><T>{siteConfig.phone}</T> <MessageCircle size={17} /></WhatsAppLink>
           </div>}
           <p className={s.privacy}><T>Please review our </T><Link href="/privacy" target="_blank" rel="noopener noreferrer"><T>Privacy Policy</T></Link><T> before sharing personal information. Do not send sensitive documents through an initial enquiry.</T></p>
         </>}

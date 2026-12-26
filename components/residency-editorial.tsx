@@ -1,3 +1,4 @@
+import { WhatsAppLink } from "@/components/whatsapp-link"
 import { Localized } from "@/components/language-provider"
 import { SeoImage } from "@/components/seo-image"
 import { pageSeo } from "@/lib/page-seo"
@@ -44,7 +45,7 @@ export function ResidencyFooter({ variant = "private-client" }: { variant?: "pri
           <h2><T>{group.label}</T></h2>
           <Localized as="nav" aria-label={group.label}>
             {group.links.map(link => <Link key={link.href} href={link.href}><T>{link.label}</T></Link>)}
-            {index === 3 && <><a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a><a href={siteConfig.whatsapp}><T>{siteConfig.phone}</T></a></>}
+            {index === 3 && <><a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a><WhatsAppLink><T>{siteConfig.phone}</T></WhatsAppLink></>}
           </Localized>
         </section>)}
       </div>

@@ -1,3 +1,4 @@
+import { WhatsAppLink } from "@/components/whatsapp-link"
 import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
 }
 
 export default function CostaRicaTaxGuidePage() {
-  const whatsapp = `${siteConfig.whatsapp}?text=${encodeURIComponent("Hello, I read the Costa Rica Tax Guide and would like a private consultation about Residency by Investment.")}`
+  const whatsappMessage = "Hello, I read the Costa Rica Tax Guide and would like a private consultation about Residency by Investment."
 
   return <>
     <SiteHeader />
@@ -81,7 +82,7 @@ export default function CostaRicaTaxGuidePage() {
         <p>Our Private Client team specializes in Costa Rica Residency by Investment. If you already own property or are planning to invest, we help you assess whether your investment may qualify and coordinate your application with Costa Rican immigration counsel.</p>
         <Link href="/residency">Explore Residency by Investment</Link>
         <EnquiryButton className={s.primary}>Request a private consultation</EnquiryButton>
-        <a href={whatsapp}>Book a private consultation on WhatsApp</a>
+        <WhatsAppLink message={whatsappMessage}>Book a private consultation on WhatsApp</WhatsAppLink>
         <a href={`mailto:${siteConfig.email}?subject=Costa%20Rica%20Residency%20by%20Investment`}>Contact by email</a>
       </section>
     </main>

@@ -1,4 +1,5 @@
 "use client"
+import { WhatsAppLink } from "@/components/whatsapp-link"
 import { locales, localeDefinitions } from "@/lib/i18n/config"
 import { T, useLanguage } from "@/components/language-provider"
 
@@ -133,9 +134,9 @@ export function SiteHeader() {
             <EnquiryButton kind="callback" className={styles.callback}><T>
               Request a Callback </T><ArrowUpRight size={12} aria-hidden="true" />
             </EnquiryButton>
-            <a href={siteConfig.whatsapp} className={styles.phone}>
+            <WhatsAppLink className={styles.phone}>
               <Phone size={12} aria-hidden="true" /> <T>{siteConfig.phone}</T>
-            </a>
+            </WhatsAppLink>
             <div className={styles.languages} lang={locale === "zh-cn" ? "zh-Hans" : locale} aria-label={t("Website language")}>
               {locales.map((code, index) => <span key={code} className={styles.languageItem}>
                 {index > 0 && <span aria-hidden="true">|</span>}

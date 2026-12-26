@@ -1,3 +1,4 @@
+import { WhatsAppLink } from "@/components/whatsapp-link"
 import { LocaleLink as Link } from "@/components/locale-link"
 import { ArrowUpRight } from "lucide-react"
 import { Localized, T } from "@/components/language-provider"
@@ -185,7 +186,7 @@ export default function Home() {
             <h3><T>{group.label}</T></h3>
             <Localized as="nav" aria-label={group.label}>
               {group.links.map(item => <Link key={item.href} href={item.href}><T>{item.label}</T></Link>)}
-              {index === 3 && <><a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a><a href={siteConfig.whatsapp}>{siteConfig.phone}</a></>}
+              {index === 3 && <><a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a><WhatsAppLink>{siteConfig.phone}</WhatsAppLink></>}
             </Localized>
           </div>)}
         </div>
