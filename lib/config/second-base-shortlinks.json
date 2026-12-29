@@ -1,0 +1,402 @@
+[
+  {
+    "source": "/r/democracy-li",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=democratic-institutions_company#democratic-institutions",
+    "permanent": false
+  },
+  {
+    "source": "/r/democracy-lp",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=democratic-institutions_personal#democratic-institutions",
+    "permanent": false
+  },
+  {
+    "source": "/r/democracy-fb",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=democratic-institutions_page#democratic-institutions",
+    "permanent": false
+  },
+  {
+    "source": "/r/democracy-pin",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=democratic-institutions_pin#democratic-institutions",
+    "permanent": false
+  },
+  {
+    "source": "/r/peace-li",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=peaceful-tradition_company#peaceful-tradition",
+    "permanent": false
+  },
+  {
+    "source": "/r/peace-lp",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=peaceful-tradition_personal#peaceful-tradition",
+    "permanent": false
+  },
+  {
+    "source": "/r/peace-fb",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=peaceful-tradition_page#peaceful-tradition",
+    "permanent": false
+  },
+  {
+    "source": "/r/peace-pin",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=peaceful-tradition_pin#peaceful-tradition",
+    "permanent": false
+  },
+  {
+    "source": "/r/switzerland-li",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=switzerland-comparison_company#switzerland-comparison",
+    "permanent": false
+  },
+  {
+    "source": "/r/switzerland-lp",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=switzerland-comparison_personal#switzerland-comparison",
+    "permanent": false
+  },
+  {
+    "source": "/r/switzerland-fb",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=switzerland-comparison_page#switzerland-comparison",
+    "permanent": false
+  },
+  {
+    "source": "/r/switzerland-pin",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=switzerland-comparison_pin#switzerland-comparison",
+    "permanent": false
+  },
+  {
+    "source": "/r/property-li",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=checking-property-rights_company#checking-property-rights",
+    "permanent": false
+  },
+  {
+    "source": "/r/property-lp",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=checking-property-rights_personal#checking-property-rights",
+    "permanent": false
+  },
+  {
+    "source": "/r/property-fb",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=checking-property-rights_page#checking-property-rights",
+    "permanent": false
+  },
+  {
+    "source": "/r/property-pin",
+    "destination": "/insights/stability-and-legal-certainty?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=checking-property-rights_pin#checking-property-rights",
+    "permanent": false
+  },
+  {
+    "source": "/r/healthcare-li",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=healthcare-access_company#healthcare-access",
+    "permanent": false
+  },
+  {
+    "source": "/r/healthcare-lp",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=healthcare-access_personal#healthcare-access",
+    "permanent": false
+  },
+  {
+    "source": "/r/healthcare-fb",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=healthcare-access_page#healthcare-access",
+    "permanent": false
+  },
+  {
+    "source": "/r/healthcare-pin",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=healthcare-access_pin#healthcare-access",
+    "permanent": false
+  },
+  {
+    "source": "/r/schools-li",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=schools-and-admissions_company#schools-and-admissions",
+    "permanent": false
+  },
+  {
+    "source": "/r/schools-lp",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=schools-and-admissions_personal#schools-and-admissions",
+    "permanent": false
+  },
+  {
+    "source": "/r/schools-fb",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=schools-and-admissions_page#schools-and-admissions",
+    "permanent": false
+  },
+  {
+    "source": "/r/schools-pin",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=schools-and-admissions_pin#schools-and-admissions",
+    "permanent": false
+  },
+  {
+    "source": "/r/regions-li",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=guanacaste-versus-central-valley_company#guanacaste-versus-central-valley",
+    "permanent": false
+  },
+  {
+    "source": "/r/regions-lp",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=guanacaste-versus-central-valley_personal#guanacaste-versus-central-valley",
+    "permanent": false
+  },
+  {
+    "source": "/r/regions-fb",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=guanacaste-versus-central-valley_page#guanacaste-versus-central-valley",
+    "permanent": false
+  },
+  {
+    "source": "/r/regions-pin",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=guanacaste-versus-central-valley_pin#guanacaste-versus-central-valley",
+    "permanent": false
+  },
+  {
+    "source": "/r/year-round-li",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=year-round-test_company#year-round-test",
+    "permanent": false
+  },
+  {
+    "source": "/r/year-round-lp",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=year-round-test_personal#year-round-test",
+    "permanent": false
+  },
+  {
+    "source": "/r/year-round-fb",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=year-round-test_page#year-round-test",
+    "permanent": false
+  },
+  {
+    "source": "/r/year-round-pin",
+    "destination": "/insights/quality-of-life-costa-rica?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=year-round-test_pin#year-round-test",
+    "permanent": false
+  },
+  {
+    "source": "/r/airports-li",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=liberia-or-san-jose_company#liberia-or-san-jose",
+    "permanent": false
+  },
+  {
+    "source": "/r/airports-lp",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=liberia-or-san-jose_personal#liberia-or-san-jose",
+    "permanent": false
+  },
+  {
+    "source": "/r/airports-fb",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=liberia-or-san-jose_page#liberia-or-san-jose",
+    "permanent": false
+  },
+  {
+    "source": "/r/airports-pin",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=liberia-or-san-jose_pin#liberia-or-san-jose",
+    "permanent": false
+  },
+  {
+    "source": "/r/flight-routes-li",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=routes-and-seasonality_company#routes-and-seasonality",
+    "permanent": false
+  },
+  {
+    "source": "/r/flight-routes-lp",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=routes-and-seasonality_personal#routes-and-seasonality",
+    "permanent": false
+  },
+  {
+    "source": "/r/flight-routes-fb",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=routes-and-seasonality_page#routes-and-seasonality",
+    "permanent": false
+  },
+  {
+    "source": "/r/flight-routes-pin",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=routes-and-seasonality_pin#routes-and-seasonality",
+    "permanent": false
+  },
+  {
+    "source": "/r/connections-li",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=domestic-connections_company#domestic-connections",
+    "permanent": false
+  },
+  {
+    "source": "/r/connections-lp",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=domestic-connections_personal#domestic-connections",
+    "permanent": false
+  },
+  {
+    "source": "/r/connections-fb",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=domestic-connections_page#domestic-connections",
+    "permanent": false
+  },
+  {
+    "source": "/r/connections-pin",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=domestic-connections_pin#domestic-connections",
+    "permanent": false
+  },
+  {
+    "source": "/r/travel-li",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=door-to-door-planning_company#door-to-door-planning",
+    "permanent": false
+  },
+  {
+    "source": "/r/travel-lp",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=door-to-door-planning_personal#door-to-door-planning",
+    "permanent": false
+  },
+  {
+    "source": "/r/travel-fb",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=door-to-door-planning_page#door-to-door-planning",
+    "permanent": false
+  },
+  {
+    "source": "/r/travel-pin",
+    "destination": "/insights/costa-rica-flight-connectivity?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=door-to-door-planning_pin#door-to-door-planning",
+    "permanent": false
+  },
+  {
+    "source": "/r/energy-li",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=renewable-electricity_company#renewable-electricity",
+    "permanent": false
+  },
+  {
+    "source": "/r/energy-lp",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=renewable-electricity_personal#renewable-electricity",
+    "permanent": false
+  },
+  {
+    "source": "/r/energy-fb",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=renewable-electricity_page#renewable-electricity",
+    "permanent": false
+  },
+  {
+    "source": "/r/energy-pin",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=renewable-electricity_pin#renewable-electricity",
+    "permanent": false
+  },
+  {
+    "source": "/r/wellbeing-li",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=happy-planet-index_company#happy-planet-index",
+    "permanent": false
+  },
+  {
+    "source": "/r/wellbeing-lp",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=happy-planet-index_personal#happy-planet-index",
+    "permanent": false
+  },
+  {
+    "source": "/r/wellbeing-fb",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=happy-planet-index_page#happy-planet-index",
+    "permanent": false
+  },
+  {
+    "source": "/r/wellbeing-pin",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=happy-planet-index_pin#happy-planet-index",
+    "permanent": false
+  },
+  {
+    "source": "/r/conservation-li",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=conservation-and-land-use_company#conservation-and-land-use",
+    "permanent": false
+  },
+  {
+    "source": "/r/conservation-lp",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=conservation-and-land-use_personal#conservation-and-land-use",
+    "permanent": false
+  },
+  {
+    "source": "/r/conservation-fb",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=conservation-and-land-use_page#conservation-and-land-use",
+    "permanent": false
+  },
+  {
+    "source": "/r/conservation-pin",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=conservation-and-land-use_pin#conservation-and-land-use",
+    "permanent": false
+  },
+  {
+    "source": "/r/utilities-li",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=water-and-utilities_company#water-and-utilities",
+    "permanent": false
+  },
+  {
+    "source": "/r/utilities-lp",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=water-and-utilities_personal#water-and-utilities",
+    "permanent": false
+  },
+  {
+    "source": "/r/utilities-fb",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=water-and-utilities_page#water-and-utilities",
+    "permanent": false
+  },
+  {
+    "source": "/r/utilities-pin",
+    "destination": "/insights/sustainability-in-costa-rica?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=water-and-utilities_pin#water-and-utilities",
+    "permanent": false
+  },
+  {
+    "source": "/r/living-li",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=seasonal-or-full-time_company#seasonal-or-full-time",
+    "permanent": false
+  },
+  {
+    "source": "/r/living-lp",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=seasonal-or-full-time_personal#seasonal-or-full-time",
+    "permanent": false
+  },
+  {
+    "source": "/r/living-fb",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=seasonal-or-full-time_page#seasonal-or-full-time",
+    "permanent": false
+  },
+  {
+    "source": "/r/living-pin",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=seasonal-or-full-time_pin#seasonal-or-full-time",
+    "permanent": false
+  },
+  {
+    "source": "/r/costs-li",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=location-and-costs_company#location-and-costs",
+    "permanent": false
+  },
+  {
+    "source": "/r/costs-lp",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=location-and-costs_personal#location-and-costs",
+    "permanent": false
+  },
+  {
+    "source": "/r/costs-fb",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=location-and-costs_page#location-and-costs",
+    "permanent": false
+  },
+  {
+    "source": "/r/costs-pin",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=location-and-costs_pin#location-and-costs",
+    "permanent": false
+  },
+  {
+    "source": "/r/due-diligence-li",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=guanacaste-due-diligence_company#guanacaste-due-diligence",
+    "permanent": false
+  },
+  {
+    "source": "/r/due-diligence-lp",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=guanacaste-due-diligence_personal#guanacaste-due-diligence",
+    "permanent": false
+  },
+  {
+    "source": "/r/due-diligence-fb",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=guanacaste-due-diligence_page#guanacaste-due-diligence",
+    "permanent": false
+  },
+  {
+    "source": "/r/due-diligence-pin",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=guanacaste-due-diligence_pin#guanacaste-due-diligence",
+    "permanent": false
+  },
+  {
+    "source": "/r/residency-li",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=property-and-residency_company#property-and-residency",
+    "permanent": false
+  },
+  {
+    "source": "/r/residency-lp",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=linkedin&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=property-and-residency_personal#property-and-residency",
+    "permanent": false
+  },
+  {
+    "source": "/r/residency-fb",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=facebook&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=property-and-residency_page#property-and-residency",
+    "permanent": false
+  },
+  {
+    "source": "/r/residency-pin",
+    "destination": "/insights/buying-property-in-guanacaste?utm_source=pinterest&utm_medium=organic_social&utm_campaign=costa_rica_second_base&utm_content=property-and-residency_pin#property-and-residency",
+    "permanent": false
+  }
+]
