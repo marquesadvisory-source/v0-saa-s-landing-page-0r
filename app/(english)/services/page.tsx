@@ -12,7 +12,7 @@ import s from "./services.module.css"
 
 const seo = {
   title: "Private Client Services in Costa Rica",
-  description: "Investment-led private client services in Costa Rica: residence planning, real estate review, concierge support and development coordination through Marqués.",
+  description: "Private client advisory in Costa Rica: residence pathways, property acquisition advisory, concierge and individually scoped professional coordination.",
   path: "/services",
   image: "/images/private-client/service-residence.webp",
 }
@@ -22,25 +22,25 @@ const services = [
   {
     name: "Residence", id: "residence", image: "service-residence",
     alt: "Illustrative couple arriving at a contemporary tropical residence",
-    description: "A considered starting point for your presence in Costa Rica, with attention to your personal objectives and professional coordination.",
-    focus: "Personal priorities / Local coordination", cta: "Explore residence pathways", href: "/residency",
+    description: "Residency by investment and other residence pathways: profile review, document preparation and coordination of the application with qualified professionals where required.",
+    focus: "Pathway assessment / Document coordination", cta: "Explore residence pathways", href: "/residency",
   },
   {
     name: "Real Estate", id: "real-estate", image: "service-real-estate",
     alt: "Illustrative penthouse interior with a green highland city outlook",
-    description: "A real asset perspective that connects location, intended use and long-term objectives with documentation and institutional review.",
-    focus: "Asset review / Structuring / Diligence", cta: "Explore our real asset approach", href: "/real-estate",
+    description: "Private property acquisition advisory, considering the intended use, location, investment objectives and documentation before a purchase decision.",
+    focus: "Property review / Acquisition coordination", cta: "Explore our real asset approach", href: "/real-estate",
   },
   {
     name: "Concierge", id: "concierge", image: "service-concierge",
     alt: "Illustrative private-client assistance in a quiet hospitality lounge",
-    description: "A personal conversation about the local arrangements, introductions and practical coordination your plans may require.",
+    description: "On-demand assistance with relocation arrangements, local introductions and practical coordination, individually scoped to your needs.",
     focus: "Local introductions / Individual priorities", cta: "Begin a private conversation", href: null,
   },
   {
     name: "Additional Services", id: "additional-services", image: "service-support",
     alt: "Illustrative private-client coordination near Costa Rica's National Theatre",
-    description: "Marqués coordinates additional services as needed, shaped around your objectives and circumstances, with the appropriate local professionals.",
+    description: "On-demand coordination with qualified independent professionals for legal, tax, banking, fiduciary and related matters. Scope, availability and fees are agreed separately.",
     focus: "Professional relationships / Coordinated review", cta: "Discuss your requirements", href: null,
   },
 ]
@@ -52,9 +52,9 @@ export default function ServicesPage() {
     <main>
       <section className={s.intro} aria-labelledby="services-heading">
         <div className={h.container}>
-          <p className={h.eyebrow}><T>COSTA RICA INVESTMENT PLATFORM</T></p>
-          <h1 id="services-heading"><T>Investment-Led Private Client Services</T></h1>
-          <p className={s.lead}><T>Residence, real estate and local execution, coordinated around your priorities.</T></p>
+          <p className={h.eyebrow}><T>PRIVATE CLIENT ADVISORY</T></p>
+          <h1 id="services-heading"><T>Private Client Services in Costa Rica</T></h1>
+          <p className={s.lead}><T>Explore residence, property acquisition and individually scoped support for your family in Costa Rica.</T></p>
           <Localized as="nav" className={s.index} aria-label="Private client service directory">
             {services.map((service,index) => <Link href={"#" + service.id} key={service.id}><span>0{index+1}</span><T>{service.name}</T></Link>)}
           </Localized>
@@ -82,9 +82,9 @@ export default function ServicesPage() {
           <article className={h.developmentFeature + " " + s.development}>
             <div className={h.developmentMedia}><SeoImage src="/images/private-client/service-development.webp" alt="Illustrative architectural model and development coordination discussion" loading="lazy" /><span><T>Development coordination · Illustrative concept</T></span></div>
             <div className={h.developmentCopy}>
-              <h2 id="development-heading"><T>Properties &amp; Hotel Development</T></h2>
-              <p><T>From the underlying asset to an institutional development framework. Origination, structuring and coordination across legal, financial, technical and commercial stakeholders.</T></p>
-              <Link className={h.textLink} href="/institutional-inquiry"><T>Discuss your plans</T><ArrowUpRight size={17} aria-hidden="true" /></Link>
+              <h2 id="development-heading"><T>Looking for institutional investment advisory?</T></h2>
+              <p><T>For development, real asset structuring and capital mandates, explore our separate investment advisory practice.</T></p>
+              <Link className={h.textLink} href="/what-we-do"><T>Explore Investment Capabilities</T><ArrowUpRight size={17} aria-hidden="true" /></Link>
             </div>
           </article>
         </div>

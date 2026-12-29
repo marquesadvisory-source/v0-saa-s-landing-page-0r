@@ -31,7 +31,7 @@ export default function Home() {
             <p className={styles.eyebrow}>MARQUÉS ADVISORY &amp; INVESTMENTS</p>
             <h1 id="hero-heading"><T>Costa Rica Residence &amp; Real Assets.</T></h1>
             <span className={styles.goldRule} aria-hidden="true" />
-            <p className={styles.heroDescription}><T>Private advisory for international clients, investors and capital partners through one trusted local relationship.</T></p>
+            <p className={styles.heroDescription}><T>Private client advisory for internationally mobile individuals and families, and investment structuring for private and institutional capital.</T></p>
           </div>
           <figure className={styles.heroMedia}>
             <SeoImage src="/costa-rica-coast.jpg" alt="Pacific coastline and forested headland in Costa Rica" sizes="(max-width: 760px) 100vw, (min-width: 1680px) 908px, 54vw" fetchPriority="high" />
@@ -49,7 +49,7 @@ export default function Home() {
           <div className={styles.pathGrid}>
             <article id="private-clients" className={styles.path}>
               <div className={styles.pathHeader}><span>01</span><p className={styles.eyebrow}><T>Private Clients</T></p></div>
-              <h3><T>Residence, real estate and private-client coordination in Costa Rica.</T></h3>
+              <h3><T>Residency by investment, property acquisition advisory and local coordination for globally mobile families.</T></h3>
               <Localized as="nav" className={styles.pathLinks} aria-label="Private client services">
                 <Link href="/residency"><T>Residence by Investment</T></Link>
                 <Link href="/real-estate"><T>Luxury Real Estate</T></Link>
@@ -60,7 +60,7 @@ export default function Home() {
 
             <article className={styles.path}>
               <div className={styles.pathHeader}><span>02</span><p className={styles.eyebrow}><T>Investments &amp; Capital</T></p></div>
-              <h3><T>Strategic real assets, development opportunities and capital relationships.</T></h3>
+              <h3><T>Origination, evaluation and structuring of real asset investments for private and institutional capital.</T></h3>
               <Localized as="nav" className={styles.pathLinks} aria-label="Investments and capital">
                 <Link href="/investments"><T>Strategic Real Assets</T></Link>
                 <Link href="/projects"><T>Selected Opportunities</T></Link>
@@ -80,8 +80,8 @@ export default function Home() {
               <h2 id="about-heading"><T>Local perspective. International standards.</T></h2>
             </div>
             <div className={styles.aboutCopy}>
-              <p><T>Marqués Advisory &amp; Investments is a Costa Rica-focused private advisory firm serving international clients, investors and capital partners across residence, real estate and strategic real assets.</T></p>
-              <p><T>We coordinate specialized local capabilities through one trusted relationship, helping clients navigate Costa Rica with greater clarity, discretion and continuity.</T></p>
+              <p><T>Marqués is a Costa Rica-based advisory firm with two connected practices: Private Client Advisory and Investment Advisory &amp; Structuring.</T></p>
+              <p><T>We work with qualified local professionals where required, with a defined scope and a single point of coordination for each engagement.</T></p>
             </div>
           </div>
           <Localized as="ul" className={styles.pillars} aria-label="Marqués areas of work">
@@ -101,7 +101,7 @@ export default function Home() {
           <div className={styles.residenceCopy}>
             <p className={styles.eyebrow}><T>Private Clients</T><span aria-hidden="true">/</span><T>Costa Rica</T></p>
             <h2 id="residence-heading"><T>Residence in Costa Rica.</T><br /><T>Structured around your life and investment.</T></h2>
-            <p><T>Marqués coordinates Costa Rica residence pathways for international clients through a private, structured and locally connected relationship.</T></p>
+            <p><T>We coordinate the residency process from an initial profile review to document preparation and local execution with qualified professionals where required.</T></p>
             <Localized as="ul" className={styles.residenceTypes} aria-label="Residence categories">
               <li><T>Investor</T></li>
               <li><T>Rentista</T></li>
@@ -121,10 +121,10 @@ export default function Home() {
           <div className={styles.investmentsCopy}>
             <p className={styles.eyebrow}><T>Investments &amp; Capital</T></p>
             <h2 id="investments-heading"><T>Strategic Real Assets.</T><br /><T>Local Context. Institutional Perspective.</T></h2>
-            <p><T>Marqués works across selected real assets, development opportunities and capital relationships in Costa Rica, connecting local context with disciplined investment conversations.</T></p>
+            <p><T>We evaluate selected income-producing assets and development opportunities through asset fundamentals, financial analysis and structured review before a capital decision.</T></p>
             <div className={styles.assetAreas}>
               <p className={styles.areaLabel}><T>Selected areas of consideration</T></p>
-              <p><T>Industrial · Hospitality · Development · Strategic Real Estate</T></p>
+              <p><T>Industrial &amp; Logistics · Hospitality · Development · Strategic Real Estate</T></p>
             </div>
             <div className={styles.investmentActions}>
               <EditorialLink href="/investments" light><T>Explore Investments</T></EditorialLink>
@@ -142,7 +142,7 @@ export default function Home() {
               <h2 id="relationships-heading"><T>Local expertise. Global relationships.</T></h2>
             </div>
             <div className={styles.relationshipCopy}>
-              <p><T>Marqués works across a network of professional, real estate, mobility and capital relationships to coordinate the expertise required by each engagement.</T></p>
+              <p><T>We collaborate with global mobility firms, real estate partners and specialist advisers as a Costa Rica execution partner, and develop capital relationships around specific investment opportunities.</T></p>
               <div className={styles.relatedLinks}>
                 <EditorialLink href="/who-we-serve"><T>Who We Serve</T></EditorialLink>
                 <EditorialLink href="/capital-partners"><T>Capital Partners</T></EditorialLink>

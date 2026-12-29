@@ -11,31 +11,31 @@ import s from "./what-we-do.module.css"
 export const metadata = createMetadata({
   title: "Capabilities",
   description:
-    "Marqués Advisory & Investments provides platform capabilities for real assets, origination, structuring, capital readiness and execution coordination in Costa Rica.",
+    "Residence coordination, investment origination, real asset structuring and capital readiness for private clients and institutional mandates in Costa Rica.",
   path: "/what-we-do",
 })
 
 const capabilities = [
   {
-    title: "Capital Readiness",
-    body: "Supports the organization of opportunity narratives, diligence materials, risk framing and decision-ready documentation.",
+    title: "Residence Coordination",
+    body: "Identify the relevant residence pathway, outline documentation and coordinate the application process with qualified professionals where required.",
   },
   {
     title: "Real Asset Structuring",
     body: "Helps structure assets and project concepts so legal, financial and strategic considerations can be reviewed coherently.",
   },
   {
-    title: "Capital Relationship Materials",
-    body: "Develops private materials that communicate thesis, asset logic, use of proceeds, phasing and institutional considerations.",
+    title: "Investment Evaluation",
+    body: "Review asset fundamentals, financial assumptions, risks and diligence priorities to support an informed investment decision.",
   },
   {
-    title: "Origination to Monetization",
-    body: "Connects early opportunity assessment with the documentation, governance and positioning required for private evaluation.",
+    title: "Capital Readiness & Coordination",
+    body: "Organize documentation, capital requirements and transaction milestones, coordinating the parties needed for the agreed mandate.",
   },
 ]
 
 export default function WhatWeDoPage() {
-  const description = "Marqués Advisory & Investments provides platform capabilities for real assets, origination, structuring, capital readiness and execution coordination in Costa Rica."
+  const description = "Residence coordination, investment origination, real asset structuring and capital readiness for private clients and institutional mandates in Costa Rica."
   return (
     <main className={s.page}>
       <JsonLd data={[
@@ -52,11 +52,11 @@ export default function WhatWeDoPage() {
           "@type": "Service",
           "@id": absoluteUrl("/what-we-do#service"),
           url: absoluteUrl("/what-we-do"),
-          name: "Institutional real asset preparation and structuring",
+          name: "Private client coordination and investment advisory",
           mainEntityOfPage: { "@id": absoluteUrl("/what-we-do#webpage") },
           provider: { "@id": absoluteUrl("/#organization") },
           areaServed: "Costa Rica",
-          description: "Platform capabilities for institutional preparation, documentation, capital readiness and structuring of private real asset opportunities.",
+          description: "Residence coordination and investment advisory capabilities, including asset documentation, evaluation, structuring and capital readiness.",
         },
       ]} />
       <SiteHeader />
@@ -64,8 +64,8 @@ export default function WhatWeDoPage() {
       <section className={s.hero} aria-labelledby="capabilities-title">
         <div className={s.heroCopy}>
           <p className={s.eyebrow}><T>Capabilities</T></p>
-          <h1 id="capabilities-title"><T>Platform capabilities for origination, structuring and capital readiness.</T></h1>
-          <p><T>The work is centered on clarity: asset logic, documentation, governance, risk framing and the capital readiness required before sophisticated capital relationships can evaluate an institutional opportunity responsibly.</T></p>
+          <h1 id="capabilities-title"><T>Advisory capabilities from initial assessment to local execution.</T></h1>
+          <p><T>We define the work required for each mandate: residence coordination for private clients and disciplined origination, analysis and structuring for investment engagements.</T></p>
         </div>
         <figure className={s.heroImage}>
           <SeoImage src="/images/optimized/architecture-interior-1400.webp" alt="Contemporary architectural interior with natural materials" sizes="(max-width: 760px) 100vw, 48vw" fetchPriority="high" loading="eager" />
