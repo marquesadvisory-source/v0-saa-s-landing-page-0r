@@ -35,7 +35,7 @@ export const internationalSeo: Record<string, LocalizedSeoEntry> = {
       fr: "Résidence par investissement et conseil privé au Costa Rica, évaluation et structuration d’actifs réels pour les capitaux privés et institutionnels.",
       "zh-cn": "哥斯达黎加投资居留与私人客户咨询，以及面向私人及机构资本的实物资产投资评估和架构设计。",
     },
-    image: "/costa-rica-coast.jpg",
+    image: "/images/editorial/home/private-client-salon-1672.webp",
   },
   "/about": {
     title: {

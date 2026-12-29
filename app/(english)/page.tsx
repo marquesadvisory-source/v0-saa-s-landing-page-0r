@@ -27,16 +27,31 @@ export default function Home() {
     <main id="home-content" tabIndex={-1}>
       <section id="hero" className={styles.hero} aria-labelledby="hero-heading">
         <div className={styles.heroGrid}>
-          <div className={styles.heroCopy}>
-            <p className={styles.eyebrow}>MARQUÉS ADVISORY &amp; INVESTMENTS</p>
-            <h1 id="hero-heading"><T>Costa Rica Residence &amp; Real Assets.</T></h1>
-            <span className={styles.goldRule} aria-hidden="true" />
-            <p className={styles.heroDescription}><T>Private client advisory for internationally mobile individuals and families, and investment structuring for private and institutional capital.</T></p>
-          </div>
           <figure className={styles.heroMedia}>
-            <SeoImage src="/costa-rica-coast.jpg" alt="Pacific coastline and forested headland in Costa Rica" sizes="(max-width: 760px) 100vw, (min-width: 1680px) 908px, 54vw" fetchPriority="high" />
-            <figcaption><T>Costa Rica</T><span aria-hidden="true">/</span><T>Pacific perspective</T></figcaption>
+            <picture>
+              <source media="(max-width: 600px)" srcSet="/images/editorial/home/private-client-salon-mobile.webp" />
+              <SeoImage src="/images/editorial/home/private-client-salon-1672.webp" alt="Illustrative private salon with contemporary art and a Pacific view" sizes="100vw" fetchPriority="high" loading="eager" />
+            </picture>
+            <figcaption><T>Art, architecture and perspective</T><span aria-hidden="true">/</span><T>Illustrative concept</T></figcaption>
           </figure>
+          <div className={styles.heroCopy}>
+            <p className={styles.eyebrow}><T>Costa Rica · Private Advisory</T></p>
+            <h1 id="hero-heading"><T>A global life.</T><br /><em><T>A considered investment.</T></em></h1>
+            <span className={styles.goldRule} aria-hidden="true" />
+            <p className={styles.heroDescription}><T>Residency by investment for internationally mobile families. Real asset structuring for private and institutional capital.</T></p>
+            <Localized as="nav" className={styles.heroRoutes} aria-label="Choose your advisory practice">
+              <Link href="/residency" className={styles.heroRoute}>
+                <span className={styles.heroRouteNumber} aria-hidden="true">01</span>
+                <span className={styles.heroRouteText}><span><T>Private Client Advisory</T></span><small><T>Residence by Investment</T></small></span>
+                <ArrowUpRight size={19} strokeWidth={1.35} aria-hidden="true" />
+              </Link>
+              <Link href="/investments" className={styles.heroRoute}>
+                <span className={styles.heroRouteNumber} aria-hidden="true">02</span>
+                <span className={styles.heroRouteText}><span><T>Investment Advisory &amp; Structuring</T></span><small><T>Strategic Real Assets</T></small></span>
+                <ArrowUpRight size={19} strokeWidth={1.35} aria-hidden="true" />
+              </Link>
+            </Localized>
+          </div>
         </div>
       </section>
 

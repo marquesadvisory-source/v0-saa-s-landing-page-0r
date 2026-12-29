@@ -5,6 +5,7 @@ export interface SeoImageDefinition {
   srcSet?: string
 }
 export const seoImages: Record<string, SeoImageDefinition> = {
+  "/images/editorial/home/private-client-salon-1672.webp": { width: 1672, height: 941, alt: "Illustrative private salon with contemporary art and a Pacific view", srcSet: "/images/editorial/home/private-client-salon-640.webp 640w, /images/editorial/home/private-client-salon-1200.webp 1200w, /images/editorial/home/private-client-salon-1672.webp 1672w" },
   "/images/private-client/country-life.webp": { width: 1122, height: 1402, alt: "Illustrative scene of a couple enjoying a tropical residential terrace", srcSet: "/images/private-client/country-life-640.webp 640w, /images/private-client/country-life.webp 1122w" },
   "/images/private-client/residence-program.webp": { width: 1536, height: 1024, alt: "Illustrative family breakfast overlooking a tropical mountain garden", srcSet: "/images/private-client/residence-program-640.webp 640w, /images/private-client/residence-program.webp 1536w" },
   "/images/private-client/service-residence.webp": { width: 1536, height: 1024, alt: "Illustrative couple arriving at a contemporary tropical residence", srcSet: "/images/private-client/service-residence-640.webp 640w, /images/private-client/service-residence.webp 1536w" },
