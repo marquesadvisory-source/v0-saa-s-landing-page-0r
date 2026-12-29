@@ -11,9 +11,9 @@ import s from "./framework.module.css"
 
 const stages = ["Asset context", "Commercial rationale", "Sponsor context", "Capital structure", "Execution context", "Risk and alignment"]
 const narrative = [
-  { title: "Asset and commercial context.", words: ["Location", "Use", "Context"], body: "The discussion considers the asset, its setting and the commercial rationale presented for its intended use." },
-  { title: "Sponsor and stakeholder alignment.", words: ["Sponsor", "Objectives", "Alignment"], body: "Sponsor context, participant objectives and areas of alignment help frame the opportunity." },
-  { title: "Capital structure and execution.", words: ["Structure", "Execution", "Risk"], body: "Capital structure, execution context and relevant risks are considered at a high level." },
+  { title: "Asset and commercial context.", words: ["Location", "Use", "Context"], body: "Define the investment thesis and evaluate location, use, demand, operating fundamentals and the scope of diligence." },
+  { title: "Financial analysis and stakeholder alignment.", words: ["Sponsor", "Objectives", "Alignment"], body: "Financial planning and analysis (FP&A) reconciles figures to available sources, separates recurring from one-off items and tests scenarios alongside sponsor and stakeholder objectives." },
+  { title: "Capital structure and execution.", words: ["Structure", "Execution", "Risk"], body: "Identify structural alternatives, capital needs, governance requirements and risks. The review clarifies conditions for further diligence or execution; it does not guarantee an investment outcome." },
 ]
 const clamp = (value: number) => Math.max(0, Math.min(1, value))
 
@@ -88,15 +88,15 @@ export function FrameworkExperience() {
       <div className={s.heroShade} />
       <div className={s.heroContent}>
         <p className={s.eyebrow}>{text("Investment Framework")}</p>
-        <h1 id="framework-title">{text("How Marqués Evaluates Real Asset Opportunities")}</h1>
-        <p className={s.heroSub}>{text("A considered perspective on context, rationale and alignment.")}</p>
-        <p className={s.heroBody}>{text("A high-level review may consider asset context, sponsor, commercial rationale, capital structure, execution, risk and alignment.")}</p>
+        <h1 id="framework-title">{text("MARQUÉS | AXIS™")}</h1>
+        <p className={s.heroSub}>{text("Institutional Investment Intelligence")}</p>
+        <p className={s.heroBody}>{text("Our framework organizes the investment decision: what is being evaluated, which risks matter and what conditions must be met before advancing.")}</p>
       </div>
     </section>
 
     <section className={s.rail} aria-labelledby="review-framework">
       <div className={s.pin}>
-        <p className={s.railLabel}>{text("The Marqués Review Framework")}</p>
+        <p className={s.railLabel}>{text("The AXIS™ Review Framework")}</p>
         <div className={s.railWindow}>
           <h2 id="review-framework" className={s.track + (paused ? " " + s.paused : "")}>
             <span className={s.cycle}>{stages.map(stage => <span key={stage}>{text(stage)}.</span>)}</span>

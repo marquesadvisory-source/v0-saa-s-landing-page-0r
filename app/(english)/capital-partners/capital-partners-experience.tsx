@@ -17,7 +17,7 @@ export function CapitalPartnersExperience() {
       <div className={`${s.container} ${s.heroCopy}`}>
         <p className={s.eyebrow}>{text("CAPITAL PARTNERS")}</p>
         <h1 id="capital-title">{text("Capital relationships for real assets in Costa Rica.")}</h1>
-        <p className={s.introduction}>{text("Marqués works with family offices, private and institutional investors, capital allocators and strategic investors considering opportunities in Costa Rica.")}</p>
+        <p className={s.introduction}>{text("For family offices, private investors and institutional capital allocators seeking a local advisory relationship in Costa Rica.")}</p>
       </div>
       <div className={s.heroImage}>
         <SeoImage src="/architecture-interior.jpg" alt={text("Contemporary architecture with natural materials and open living spaces")} sizes="100vw" fetchPriority="high" />
@@ -27,14 +27,14 @@ export function CapitalPartnersExperience() {
     <section className={`${s.container} ${s.opportunitySection}`} aria-label={text("Capital partner perspective")}>
       <div className={s.opportunityColumn}>
         <p className={s.sectionLabel}>{text("OPPORTUNITY CONTEXT")}</p>
-        <h2>{text("Selected real assets and capital perspectives.")}</h2>
-        <p>{text("Conversations may consider selected real estate, hospitality, industrial or strategic land opportunities, with co-investment perspectives where relevant to the parties and opportunity.")}</p>
+        <h2>{text("Start with your investment mandate.")}</h2>
+        <p>{text("We seek to understand sector priorities, ticket range, investment horizon, risk appetite and capital structure before discussing relevant opportunities. Co-investment is considered only when appropriate and agreed.")}</p>
       </div>
       <div className={s.opportunityColumn}>
         <p className={s.sectionLabel}>{text("LOCAL PERSPECTIVE")}</p>
-        <h2>{text("A Costa Rica-based advisory relationship.")}</h2>
-        <p>{text("Marqués brings local context to real asset and project conversations, including relevant structure, counterparties and execution considerations.")}</p>
-        <p>{text("The scope of each relationship depends on the opportunity and the objectives of the parties involved.")}</p>
+        <h2>{text("A defined local execution mandate.")}</h2>
+        <p>{text("An agreed mandate may include origination, assessment, coordination of independent diligence and structuring support with relevant professional advisers.")}</p>
+        <p>{text("Any future investment participation requires separate diligence, approvals and transaction documentation; this page is not an offer of securities or a fund.")}</p>
       </div>
     </section>
 
@@ -43,7 +43,7 @@ export function CapitalPartnersExperience() {
         <div>
           <p className={s.ctaEyebrow}>{text("PRIVATE CONVERSATION")}</p>
           <h2 id="capital-inquiry-title">{text("Begin with a capital conversation.")}</h2>
-          <p>{text("A private starting point for discussing Costa Rica real assets and capital relationships.")}</p>
+          <p>{text("Tell us about your investment mandate, objectives and preferred structure so we can identify whether there is a relevant fit.")}</p>
         </div>
         <Link href="/institutional-inquiry" className={s.ctaLink}>{text("Institutional Inquiry")}<ArrowUpRight size={17} aria-hidden="true" /></Link>
       </div>
