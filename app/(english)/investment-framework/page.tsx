@@ -5,9 +5,9 @@ import { breadcrumbSchema, createMetadata, webPageSchema } from "@/lib/seo"
 import { FrameworkExperience } from "./framework-experience"
 
 export const metadata: Metadata = createMetadata({
-  title: "Investment Framework",
+  title: "MARQUÉS | AXIS™ – Investment Framework",
   description:
-    "Investment framework for Costa Rica real assets, capital readiness, investment structuring, institutional review and real asset opportunities with Marqués Advisory & Investments.",
+    "MARQUÉS | AXIS™ combines investment thesis, risk review and financial planning and analysis (FP&A) to organize real asset investment decisions.",
   path: "/investment-framework",
 })
 
@@ -19,9 +19,9 @@ export default function InvestmentFrameworkPage() {
         { name: "Investment Framework", path: "/investment-framework" },
       ]),
       webPageSchema({
-        title: "Investment Framework",
+        title: "MARQUÉS | AXIS™ – Investment Framework",
         description:
-          "A disciplined framework for evaluating Costa Rica real asset opportunities before capital, execution and monetization.",
+          "MARQUÉS | AXIS™ combines investment thesis, risk review and financial planning and analysis (FP&A) to organize real asset investment decisions.",
         path: "/investment-framework",
       }),
     ]} />

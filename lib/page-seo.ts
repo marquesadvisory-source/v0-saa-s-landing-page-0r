@@ -7,7 +7,7 @@ export const pageSeo = {
   },
   "/investments": {
     title: "Costa Rica Real Assets & Investment Opportunities | Marqués",
-    description: "Explore Marqués’ investment universe across Costa Rica real estate, hospitality, development and income-producing real assets, with a focus on asset fundamentals and investment context.",
+    description: "Explore industrial, logistics, hospitality, development and income-producing real asset sectors evaluated by Marqués in Costa Rica.",
     path: "/investments", image: "/costa-rica-coast.jpg",
   },
   "/residency": {
@@ -45,7 +45,7 @@ export const pageSeo = {
   "/capital-partners": {
     title: "Costa Rica Real Estate Investment Advisory | Marqués",
     absoluteTitle: true,
-    description: "Marqués helps family offices and funds identify, evaluate and structure real estate investments in Costa Rica, with local due diligence support.",
+    description: "Explore local origination, investment assessment and structuring mandates for family offices and institutional capital in Costa Rica.",
     path: "/capital-partners",
   },
 } as const
