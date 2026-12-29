@@ -15,6 +15,7 @@ import { heroPositioningMessages } from "./hero-positioning-translations"
 import { homeArchitectureMessages } from "./home-architecture-translations"
 import { partnerMessages } from "./partner-translations"
 import { homepageMessages } from "./homepage-translations"
+import { whoWeServeMessages } from "./who-we-serve-translations"
 import type { Locale } from "./i18n/config"
 export type { Locale } from "./i18n/config"
 type Translation = readonly [es: string, fr: string, zh: string]
@@ -38,6 +39,7 @@ export const messages: Record<string, Translation> = {
   ...homeArchitectureMessages,
   ...homepageMessages,
   ...partnerMessages,
+  ...whoWeServeMessages,
   "Marqués on social media": ["Marqués en redes sociales", "Marqués sur les réseaux sociaux", "Marqués 社交媒体"],
   "Website language": ["Idioma del sitio", "Langue du site", "网站语言"],
   "Costa Rica residency": ["Residencia en Costa Rica", "Résidence au Costa Rica", "哥斯达黎加居留"],

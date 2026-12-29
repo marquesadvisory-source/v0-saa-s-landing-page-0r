@@ -53,17 +53,18 @@ export const internationalSeo: Record<string, LocalizedSeoEntry> = {
   },
   "/who-we-serve": {
     title: {
-      en: "Who We Serve | Marqués Advisory & Investments",
-      es: "A quiénes acompañamos | Marqués Advisory & Investments",
-      fr: "Nos interlocuteurs | Marqués Advisory & Investments",
-      "zh-cn": "服务对象｜Marqués Advisory & Investments",
+      en: "Private Clients & Investment Structuring | Marqués Costa Rica",
+      es: "Clientes privados y estructuración | Marqués Costa Rica",
+      fr: "Clients privés et structuration | Marqués Costa Rica",
+      "zh-cn": "服务对象｜私人客户与哥斯达黎加投资架构设计｜Marqués",
     },
     description: {
-      en: "Marqués supports private stakeholders evaluating real asset opportunities that require institutional preparation in Costa Rica.",
-      es: "Marqués acompaña a actores privados que evalúan oportunidades en activos reales que requieren preparación institucional en Costa Rica.",
-      fr: "Marqués accompagne les parties prenantes privées qui évaluent des opportunités d’actifs réels nécessitant une préparation institutionnelle au Costa Rica.",
-      "zh-cn": "Marqués 为评估需要机构化准备的哥斯达黎加实物资产机会的私人相关方提供支持。",
+      en: "Costa Rica residency by investment for high-net-worth families and global mobility firms, plus real asset origination, advisory and investment structuring.",
+      es: "Residencia por inversión en Costa Rica para familias de alto patrimonio y firmas de movilidad global, además de originación y estructuración de activos reales.",
+      fr: "Résidence par investissement au Costa Rica pour familles fortunées et cabinets de mobilité internationale, origination et structuration d’actifs réels.",
+      "zh-cn": "为高净值家庭和全球流动咨询机构提供哥斯达黎加投资居留服务，并为私人及机构资本提供实物资产咨询、机会发掘与投资架构设计。",
     },
+    image: "/costa-rica-forest.jpg",
   },
   "/what-we-do": {
     title: {
