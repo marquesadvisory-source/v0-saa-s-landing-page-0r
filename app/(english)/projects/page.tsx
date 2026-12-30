@@ -7,9 +7,9 @@ import { opportunities } from "./opportunities-data"
 import s from "./opportunities.module.css"
 
 export const metadata: Metadata = createMetadata({
-  title: "Institutional Opportunities",
+  title: "Investment Opportunities",
   description:
-    "Selected institutional real asset opportunity showcases in Costa Rica, including Plaza Los Mangos and Décima Avenida, presented for review subject to diligence and appropriate institutional procedures.",
+    "Explore selected real asset project profiles in Costa Rica, including Plaza Los Mangos and Décima Avenida, with location, development stage and Marqués’ role.",
   path: "/projects",
 })
 
@@ -23,10 +23,10 @@ export default function ProjectsPage() {
         data={[
           breadcrumbSchema([
             { name: "Home", path: "/" },
-            { name: "Institutional Opportunities", path: "/projects" },
+            { name: "Investment Opportunities", path: "/projects" },
           ]),
           {
-            ...webPageSchema({title: "Institutional Opportunities", description: "Selected real asset opportunities reviewed through MA&I's institutional preparation framework in Costa Rica.", path: "/projects"}, "CollectionPage"),
+            ...webPageSchema({title: "Investment Opportunities", description: "Selected real asset project profiles in Costa Rica, including development stage, location and Marqués’ role.", path: "/projects"}, "CollectionPage"),
             mainEntity: opportunityListSchema(opportunities.map(opportunity => ({name: opportunity.name, slug: opportunity.href.split("/").pop()!})), "/projects"),
           },
         ]}

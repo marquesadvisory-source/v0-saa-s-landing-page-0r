@@ -10,7 +10,7 @@ export const footerNavigation: readonly FooterGroup[] = [
   { label: "Investments", links: [
     { label: "Strategic Real Assets", href: "/investments" },
     { label: "Investment Framework", href: "/investment-framework" },
-    { label: "Institutional Opportunities", href: "/projects" },
+    { label: "Investment Opportunities", href: "/projects" },
     { label: "Capital Partners", href: "/capital-partners" },
   ] },
   { label: "The Firm", links: [

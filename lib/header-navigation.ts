@@ -25,7 +25,7 @@ export const headerNavigation: readonly HeaderItem[] = [
     groups: [{ links: [
       { label: "Strategic Real Assets", href: "/investments" },
       { label: "Investment Framework", href: "/investment-framework" },
-      { label: "Institutional Opportunities", href: "/projects" },
+      { label: "Investment Opportunities", href: "/projects" },
     ] }],
   },
   { id: "capital-partners", label: "Capital Partners", href: "/capital-partners" },
