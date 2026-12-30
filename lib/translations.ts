@@ -1,3 +1,4 @@
+import { heroPremiumMessages } from "./hero-premium-translations"
 import { brandCoherenceMessages } from "./brand-coherence-translations"
 import { residencyMessages } from "./residency-translations"
 import { realEstateMessages } from "./real-estate-translations"
@@ -42,6 +43,7 @@ export const messages: Record<string, Translation> = {
   ...partnerMessages,
   ...whoWeServeMessages,
   ...brandCoherenceMessages,
+  ...heroPremiumMessages,
   "Marqués on social media": ["Marqués en redes sociales", "Marqués sur les réseaux sociaux", "Marqués 社交媒体"],
   "Website language": ["Idioma del sitio", "Langue du site", "网站语言"],
   "Costa Rica residency": ["Residencia en Costa Rica", "Résidence au Costa Rica", "哥斯达黎加居留"],
