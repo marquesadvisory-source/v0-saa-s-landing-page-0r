@@ -3,7 +3,7 @@ export const pageSeo = {
   "/": {
     title: "Marqués Advisory & Investments | Costa Rica",
     description: "Residency by investment and private client advisory in Costa Rica, plus real asset investment evaluation and structuring for private and institutional capital.",
-    path: "/", image: "/images/editorial/home/private-client-salon-1672.webp",
+    path: "/", image: "/images/editorial/home/private-advisory-lounge-1672.webp",
   },
   "/investments": {
     title: "Costa Rica Real Assets & Investment Opportunities | Marqués",

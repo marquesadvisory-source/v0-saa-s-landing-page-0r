@@ -29,10 +29,10 @@ export default function Home() {
         <div className={styles.heroGrid}>
           <figure className={styles.heroMedia}>
             <picture>
-              <source media="(max-width: 600px)" srcSet="/images/editorial/home/private-client-salon-mobile.webp" />
-              <SeoImage src="/images/editorial/home/private-client-salon-1672.webp" alt="Illustrative private salon with contemporary art and a Pacific view" sizes="100vw" fetchPriority="high" loading="eager" />
+              <source media="(max-width: 600px)" srcSet="/images/editorial/home/private-advisory-lounge-mobile.webp" />
+              <SeoImage src="/images/editorial/home/private-advisory-lounge-1672.webp" alt="Illustrative photograph of a contemporary lounge with warm sunlight and geometric design" sizes="100vw" fetchPriority="high" loading="eager" />
             </picture>
-            <figcaption><T>Art, architecture and perspective</T><span aria-hidden="true">/</span><T>Illustrative concept</T></figcaption>
+            <figcaption><T>Illustrative photograph</T><span aria-hidden="true">/</span><span>Andretti Brown · Pexels</span></figcaption>
           </figure>
           <div className={styles.heroCopy}>
             <p className={styles.eyebrow}><T>Costa Rica · Private Advisory</T></p>

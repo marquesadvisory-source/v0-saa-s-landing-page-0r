@@ -8,7 +8,6 @@ export const heroPremiumMessages: Record<string, readonly [string, string, strin
     "为全球流动家庭提供投资居留咨询，为私人及机构资本提供实物资产架构设计。",
   ],
   "Choose your advisory practice": ["Elija su área de asesoría", "Choisissez votre domaine de conseil", "选择您的咨询领域"],
-  "Illustrative private salon with contemporary art and a Pacific view": ["Salón privado ilustrativo con arte contemporáneo y vista al Pacífico", "Salon privé illustratif avec art contemporain et vue sur le Pacifique", "具有当代艺术作品与太平洋景观的示意私人会客厅"],
-  "Art, architecture and perspective": ["Arte, arquitectura y perspectiva", "Art, architecture et perspective", "艺术、建筑与视野"],
-  "Illustrative concept": ["Concepto ilustrativo", "Concept illustratif", "示意概念"],
+  "Illustrative photograph of a contemporary lounge with warm sunlight and geometric design": ["Fotografía ilustrativa de un salón contemporáneo con luz cálida y diseño geométrico", "Photographie illustrative d’un salon contemporain à la lumière chaleureuse et au design géométrique", "具有温暖阳光与几何设计的当代休息室示意照片"],
+  "Illustrative photograph": ["Fotografía ilustrativa", "Photographie illustrative", "示意照片"],
 }
