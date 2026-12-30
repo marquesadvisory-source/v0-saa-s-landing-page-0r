@@ -43,9 +43,9 @@ export const pageSeo = {
     path: "/contact", image: "/costa-rica-coast.jpg",
   },
   "/capital-partners": {
-    title: "Costa Rica Real Estate Investment Advisory | Marqués",
+    title: "Capital Partners in Costa Rica | Marqués",
     absoluteTitle: true,
-    description: "Explore local origination, investment assessment and structuring mandates for family offices and institutional capital in Costa Rica.",
+    description: "Build a Costa Rica investment relationship with Marqués: local origination, investment assessment and structuring for family offices, funds and strategic capital.",
     path: "/capital-partners",
   },
 } as const
