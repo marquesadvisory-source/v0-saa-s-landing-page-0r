@@ -4,6 +4,7 @@ import { useEffect, useRef, type CSSProperties } from "react"
 import { LocaleLink as Link } from "@/components/locale-link"
 import { T, useLanguage } from "@/components/language-provider"
 import { SeoImage } from "@/components/seo-image"
+import { ArrowUpRight } from "lucide-react"
 import { opportunities } from "./opportunities-data"
 import { opportunitiesCopy } from "./opportunities-copy"
 import s from "./opportunities.module.css"
@@ -48,9 +49,10 @@ export function OpportunitiesExperience({ disclaimer }: { disclaimer: string }) 
     <div ref={root}>
       <section className={s.hero} aria-labelledby="opportunities-title">
         <div className={s.container}>
-          <p className={s.eyebrow}>{text("SELECTED OPPORTUNITIES")}</p>
-          <h1 id="opportunities-title">{text("Institutional Opportunities")}</h1>
-          <p className={s.intro}>{text("Selected real asset opportunities in Costa Rica, presented with context on location, development concept and current stage.")}</p>
+          <p className={s.eyebrow}>{text("INSTITUTIONAL CATALOGUE")}</p>
+          <h1 id="opportunities-title">{text("Investment Opportunities")}</h1>
+          <p className={s.intro}>{text("Explore selected real asset project profiles in Costa Rica. Each profile identifies the location, development stage, investment concept and Marqués’ role.")}</p>
+          <p className={s.statusNote}>{text("The projects below are early-stage development concepts, not completed assets or public investment offers. Availability, terms and participation are subject to review.")}</p>
         </div>
       </section>
 
@@ -66,11 +68,14 @@ export function OpportunitiesExperience({ disclaimer }: { disclaimer: string }) 
                 </div>
               </header>
               <div className={`${s.projectGrid} ${index === 1 ? s.reversed : ""}`}>
-                <div className={s.visual} data-reveal>
-                  <SeoImage src={opportunity.image} alt={text(opportunity.imageAlt)}
-                    sizes="(max-width: 900px) 100vw, 55vw" loading={index === 0 ? "eager" : "lazy"}
-                    style={{ objectPosition: opportunity.imagePosition }} />
-                </div>
+                <figure className={s.projectFigure} data-reveal>
+                  <div className={s.visual}>
+                    <SeoImage src={opportunity.image} alt={text(opportunity.imageAlt)}
+                      width={1024} height={1024} sizes="(max-width: 900px) 100vw, 55vw" loading={index === 0 ? "eager" : "lazy"}
+                      style={{ objectPosition: opportunity.imagePosition }} />
+                  </div>
+                  <figcaption>{text("Development concept · Rendering")}</figcaption>
+                </figure>
                 <div className={s.details}>
                   <p className={s.classification} data-reveal>{text(opportunity.classification)}</p>
                   <p className={s.thesis} data-reveal>{text(opportunity.thesis)}</p>
@@ -86,7 +91,7 @@ export function OpportunitiesExperience({ disclaimer }: { disclaimer: string }) 
                       </div>
                     ))}
                   </dl>
-                  <Link href={opportunity.href} className={s.overviewLink}>{text("View Institutional Overview")}</Link>
+                  <Link href={opportunity.href} className={s.overviewLink}>{text("View project profile")}<ArrowUpRight size={15} aria-hidden="true" /></Link>
                 </div>
               </div>
             </div>
@@ -96,10 +101,10 @@ export function OpportunitiesExperience({ disclaimer }: { disclaimer: string }) 
 
       <section className={s.access} aria-labelledby="confidential-materials">
         <div className={`${s.container} ${s.accessInner}`}>
-          <h2 id="confidential-materials" data-reveal>{text("Confidential Investment Materials")}</h2>
+          <h2 id="confidential-materials" data-reveal>{text("Discuss a specific opportunity.")}</h2>
           <div data-reveal>
-            <p>{text("Qualified private and institutional parties may request further information, subject to confidentiality requirements.")}</p>
-            <Link href="/institutional-inquiry" className={s.accessLink}>{text("Request Institutional Access")}</Link>
+            <p>{text("Identify the project or asset class that interests you, your investment objectives and preferred role. Qualified parties may request additional materials, subject to availability, review and confidentiality requirements.")}</p>
+            <Link href="/institutional-inquiry" className={s.accessLink}>{text("Begin an institutional inquiry")}<ArrowUpRight size={16} aria-hidden="true" /></Link>
           </div>
         </div>
       </section>

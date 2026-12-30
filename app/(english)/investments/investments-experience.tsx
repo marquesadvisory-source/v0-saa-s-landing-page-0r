@@ -2,18 +2,14 @@
 
 import { ArrowUpRight } from "lucide-react"
 import { LocaleLink as Link } from "@/components/locale-link"
-import { SeoImage } from "@/components/seo-image"
 import { useLanguage } from "@/components/language-provider"
-import { opportunities } from "../projects/opportunities-data"
-import { opportunitiesCopy } from "../projects/opportunities-copy"
 import { investmentsCopy } from "./investments-copy"
 import styles from "./investments.module.css"
 import pageStyles from "@/app/(english)/residency/residency.module.css"
 
 export function InvestmentsExperience() {
-  const { locale, t } = useLanguage()
+  const { locale } = useLanguage()
   const copy = investmentsCopy[locale]
-  const projectText = (key: string) => locale === "en" ? key : opportunitiesCopy[key]?.[locale === "es" ? 0 : locale === "fr" ? 1 : 2] ?? t(key)
 
   return (
     <main id="main-content" className={styles.main}>
@@ -26,7 +22,7 @@ export function InvestmentsExperience() {
             <p className={styles.heroIntro}>{copy.intro}</p>
             <div className={styles.heroActions}>
               <Link href="/institutional-inquiry" className={styles.primary}>{copy.primaryAction}<ArrowUpRight size={16} aria-hidden="true" /></Link>
-              <a href="#selected-opportunities" className={styles.heroLink}>{copy.opportunitiesAction}<ArrowUpRight size={16} aria-hidden="true" /></a>
+              <Link href="/projects" className={styles.heroLink}>{copy.opportunitiesAction}<ArrowUpRight size={16} aria-hidden="true" /></Link>
             </div>
           </div>
 
@@ -46,33 +42,13 @@ export function InvestmentsExperience() {
       </section>
 
       <section className={styles.opportunities} id="selected-opportunities" aria-labelledby="opportunities-title">
-        <div className={pageStyles.container}>
-          <header className={styles.sectionHeading}>
-            <div>
-              <p className={pageStyles.eyebrow}>{copy.opportunitiesEyebrow}</p>
-              <h2 id="opportunities-title">{copy.opportunitiesTitle}</h2>
-            </div>
-            <p>{copy.opportunitiesIntro}</p>
-          </header>
-          <div className={styles.projectGrid}>
-            {opportunities.map(project => (
-              <article key={project.href} className={styles.projectCard}>
-                <figure className={styles.projectFigure}>
-                  <SeoImage src={project.image} alt={projectText(project.imageAlt)} width={1024} height={1024} sizes="(max-width: 720px) 100vw, 50vw" loading="lazy" style={{ objectPosition: project.imagePosition }} />
-                  <figcaption>{copy.renderingLabel}</figcaption>
-                </figure>
-                <div className={styles.projectContent}>
-                  <p className={styles.stage}>{projectText(project.stage)}</p>
-                  <h3 translate="no">{project.name}</h3>
-                  <p className={styles.location}>{projectText(project.location)}</p>
-                  <p>{projectText(project.thesis)}</p>
-                  <Link className={styles.textLink} href={project.href}>{copy.opportunityAction}<ArrowUpRight size={16} aria-hidden="true" /></Link>
-                </div>
-              </article>
-            ))}
+        <div className={pageStyles.container + " " + styles.catalogueBridge}>
+          <div>
+            <p className={pageStyles.eyebrow}>{copy.opportunitiesEyebrow}</p>
+            <h2 id="opportunities-title">{copy.opportunitiesTitle}</h2>
           </div>
-          <div className={styles.opportunityBottom}>
-            <p className={styles.note}>{copy.opportunityNote}</p>
+          <div>
+            <p className={styles.catalogueCopy}>{copy.opportunitiesIntro}</p>
             <Link className={styles.textLink} href="/projects">{copy.allOpportunities}<ArrowUpRight size={16} aria-hidden="true" /></Link>
           </div>
         </div>

@@ -6,6 +6,7 @@ export const navigationMessages: Record<string, readonly [string, string, string
   "Private Client Services": ["Servicios para clientes privados", "Services aux clients privés", "私人客户服务"],
   "Strategic Real Assets": ["Activos reales estratégicos", "Actifs réels stratégiques", "战略实物资产"],
   "Investment Framework": ["Marco de inversión", "Cadre d’investissement", "投资框架"],
+  "Investment Opportunities": ["Oportunidades de inversión", "Opportunités d’investissement", "投资机会"],
   "Institutional Opportunities": ["Oportunidades institucionales", "Opportunités institutionnelles", "机构投资机会"],
   "Capital Partners": ["Socios de capital", "Partenaires financiers", "资本合作伙伴"],
   "Institutional Inquiry": ["Consulta institucional", "Demande institutionnelle", "机构咨询"],

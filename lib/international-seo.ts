@@ -230,16 +230,16 @@ export const internationalSeo: Record<string, LocalizedSeoEntry> = {
   },
   "/projects": {
     title: {
-      en: "Institutional Opportunities | Marqués Advisory & Investments",
-      es: "Oportunidades institucionales | Marqués Advisory & Investments",
-      fr: "Opportunités institutionnelles | Marqués Advisory & Investments",
-      "zh-cn": "机构投资机会｜Marqués Advisory & Investments",
+      en: "Investment Opportunities | Marqués Advisory & Investments",
+      es: "Oportunidades de inversión | Marqués Advisory & Investments",
+      fr: "Opportunités d’investissement | Marqués Advisory & Investments",
+      "zh-cn": "投资机会｜Marqués Advisory & Investments",
     },
     description: {
-      en: "Selected institutional real asset opportunity showcases in Costa Rica, presented for review subject to diligence and appropriate institutional procedures.",
-      es: "Selección de oportunidades institucionales en activos reales en Costa Rica, sujetas a debida diligencia y a los procedimientos institucionales correspondientes.",
-      fr: "Sélection d’opportunités institutionnelles en actifs réels au Costa Rica, soumises à la diligence et aux procédures institutionnelles appropriées.",
-      "zh-cn": "精选哥斯达黎加机构实物资产机会，供相关方在完成尽职调查并遵循适当机构程序后审阅。",
+      en: "Explore selected real asset project profiles in Costa Rica, including Plaza Los Mangos and Décima Avenida, with location, development stage and Marqués’ role.",
+      es: "Explore fichas de proyectos de activos reales en Costa Rica, incluidos Plaza Los Mangos y Décima Avenida, con ubicación, etapa de desarrollo y rol de Marqués.",
+      fr: "Découvrez des projets d’actifs réels au Costa Rica, dont Plaza Los Mangos et Décima Avenida, avec leur emplacement, stade de développement et rôle de Marqués.",
+      "zh-cn": "了解哥斯达黎加精选实物资产项目，包括 Plaza Los Mangos 和 Décima Avenida，以及其区位、开发阶段与 Marqués 的角色。",
     },
   },
   "/projects/plaza-los-mangos": {

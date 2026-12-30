@@ -1,5 +1,27 @@
 // Page-scoped editorial copy: Spanish, French, Simplified Chinese.
 export const opportunitiesCopy: Record<string, readonly [string, string, string]> = {
+  "INSTITUTIONAL CATALOGUE": ["CATÁLOGO INSTITUCIONAL", "CATALOGUE INSTITUTIONNEL", "机构投资目录"],
+  "Investment Opportunities": ["Oportunidades de inversión", "Opportunités d’investissement", "投资机会"],
+  "Explore selected real asset project profiles in Costa Rica. Each profile identifies the location, development stage, investment concept and Marqués’ role.": [
+    "Explore fichas de proyectos seleccionados en activos reales de Costa Rica. Cada ficha presenta la ubicación, etapa de desarrollo, concepto de inversión y rol de Marqués.",
+    "Découvrez des fiches de projets d’actifs réels sélectionnés au Costa Rica. Chaque fiche présente l’emplacement, le stade de développement, le concept d’investissement et le rôle de Marqués.",
+    "探索哥斯达黎加精选实物资产项目简介。每份简介说明项目位置、开发阶段、投资构想及 Marqués 的角色。",
+  ],
+  "The projects below are early-stage development concepts, not completed assets or public investment offers. Availability, terms and participation are subject to review.": [
+    "Los proyectos a continuación son conceptos de desarrollo en etapas iniciales, no activos terminados ni ofertas públicas de inversión. La disponibilidad, los términos y la participación están sujetos a revisión.",
+    "Les projets ci-dessous sont des concepts de développement à un stade préliminaire, et non des actifs achevés ni des offres publiques d’investissement. La disponibilité, les conditions et la participation restent soumises à examen.",
+    "以下项目处于早期开发构想阶段，并非已竣工资产或公开投资要约。可用性、条款和参与均须经过审查。",
+  ],
+  "Development concept · Rendering": ["Concepto de desarrollo · Render", "Concept de développement · Vue d’artiste", "开发概念 · 项目效果图"],
+  "View project profile": ["Ver ficha del proyecto", "Consulter la fiche du projet", "查看项目简介"],
+  "Discuss a specific opportunity.": ["Conversemos sobre una oportunidad concreta.", "Échangeons sur une opportunité précise.", "讨论具体投资机会。"],
+  "Identify the project or asset class that interests you, your investment objectives and preferred role. Qualified parties may request additional materials, subject to availability, review and confidentiality requirements.": [
+    "Indique el proyecto o tipo de activo que le interesa, sus objetivos de inversión y el rol que desea asumir. Las partes calificadas pueden solicitar documentación adicional, sujeta a disponibilidad, revisión y requisitos de confidencialidad.",
+    "Indiquez le projet ou la classe d’actifs qui vous intéresse, vos objectifs d’investissement et le rôle souhaité. Les parties qualifiées peuvent demander des documents complémentaires, sous réserve de disponibilité, d’examen et des exigences de confidentialité.",
+    "请说明您感兴趣的项目或资产类别、投资目标及希望承担的角色。符合条件的各方可申请补充资料，但须视资料可用性、审查及保密要求而定。",
+  ],
+  "Begin an institutional inquiry": ["Iniciar una consulta institucional", "Initier un échange institutionnel", "发起机构咨询"],
+
   "SELECTED OPPORTUNITIES": ["OPORTUNIDADES SELECCIONADAS", "OPPORTUNITÉS SÉLECTIONNÉES", "精选机会"],
   "INSTITUTIONAL PIPELINE": ["OPORTUNIDADES INSTITUCIONALES EN DESARROLLO", "OPPORTUNITÉS INSTITUTIONNELLES À L’ÉTUDE", "机构级机会储备"],
   "Institutional Opportunities": ["Oportunidades institucionales", "Opportunités institutionnelles", "机构级机会"],
