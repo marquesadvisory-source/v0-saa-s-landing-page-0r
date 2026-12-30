@@ -1,0 +1,23 @@
+// Page-scoped copy: Spanish, French, Simplified Chinese.
+export const partnersCopy: Record<string, readonly [string, string, string]> = {
+  "Your Costa Rica residency partner.": ["Su aliado en residencia en Costa Rica.", "Votre partenaire pour la résidence au Costa Rica.", "您在哥斯达黎加的居留合作伙伴。"],
+  "Marqués manages the residency-by-investment process for your international clients, coordinating each step with qualified local professionals.": ["Marqués gestiona el proceso de residencia por inversión de sus clientes internacionales, coordinando cada etapa con profesionales locales calificados.", "Marqués gère le processus de résidence par investissement de vos clients internationaux, en coordonnant chaque étape avec des professionnels locaux qualifiés.", "Marqués 为您的国际客户管理投资居留流程，并与合格的本地专业人士协调每个环节。"],
+  "WHO WE WORK WITH": ["CON QUIÉNES TRABAJAMOS", "NOS PARTENAIRES", "我们的合作对象"],
+  "Real estate brokers and developers": ["Corredores inmobiliarios y desarrolladores", "Courtiers immobiliers et promoteurs", "房地产经纪人与开发商"],
+  "Global mobility and private wealth firms": ["Firmas de movilidad global y patrimonio privado", "Cabinets de mobilité internationale et de gestion de patrimoine privé", "全球流动与私人财富服务机构"],
+  "Advisers and qualified introducers": ["Asesores y referidores calificados", "Conseillers et apporteurs qualifiés", "顾问与合格引荐方"],
+  "Complement your relationship with the client.": ["Complemente su relación con el cliente.", "Enrichissez votre relation client.", "完善您的客户服务关系。"],
+  "We provide local residency coordination while you continue serving your clients.": ["Coordinamos la residencia localmente mientras usted continúa atendiendo a sus clientes.", "Nous coordonnons la résidence localement tandis que vous continuez d’accompagner vos clients.", "我们负责本地居留协调，您继续为自己的客户提供服务。"],
+  "Build a mutually beneficial relationship.": ["Construya una relación de beneficio mutuo.", "Construisez une relation mutuellement avantageuse.", "建立互利合作关系。"],
+  "Eligible referral arrangements may include compensation, subject to agreement and applicable requirements.": ["Las relaciones de referidos elegibles pueden incluir una retribución, sujeta a acuerdo y requisitos aplicables.", "Les accords d’apport éligibles peuvent prévoir une rémunération, sous réserve d’un accord et des exigences applicables.", "符合条件的引荐安排可包括报酬，须经协议并符合适用要求。"],
+  "Start with a conversation.": ["Comencemos con una conversación.", "Commençons par un échange.", "从一次交流开始。"],
+  "Tell us how you would like to work with Marqués. No formal commitment is required.": ["Indíquenos cómo le gustaría trabajar con Marqués. No se requiere compromiso formal.", "Indiquez-nous comment vous souhaitez collaborer avec Marqués. Aucun engagement formel n’est requis.", "请告诉我们您希望如何与 Marqués 合作，无需作出正式承诺。"],
+  "Your interest": ["Su interés", "Votre intérêt", "您的合作意向"],
+  "I represent a firm seeking a strategic partnership": ["Represento una firma que busca una alianza estratégica", "Je représente un cabinet recherchant un partenariat stratégique", "我代表一家寻求战略合作的机构"],
+  "Additional details (optional)": ["Detalles adicionales (opcional)", "Précisions supplémentaires (facultatif)", "补充信息（选填）"],
+  "Please do not include your clients’ confidential information at this stage.": ["Por favor, no incluya información confidencial de sus clientes en esta etapa.", "À ce stade, ne communiquez aucune information confidentielle concernant vos clients.", "现阶段请勿提供客户的保密信息。"],
+  "Professional email": ["Correo profesional", "Adresse e-mail professionnelle", "工作电子邮件"],
+  "Firm or organization (optional)": ["Firma u organización (opcional)", "Cabinet ou organisation (facultatif)", "机构或公司（选填）"],
+  "Telephone / WhatsApp (optional)": ["Teléfono / WhatsApp (opcional)", "Téléphone / WhatsApp (facultatif)", "电话 / WhatsApp（选填）"],
+  "Required fields are marked *.": ["Los campos obligatorios se indican con *.", "Les champs obligatoires sont signalés par *.", "带 * 的字段为必填项。"],
+}

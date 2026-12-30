@@ -4,6 +4,7 @@ import type { Locale } from "./i18n/config"
 const enquiryTypes = [
   "I have a client interested in Costa Rica residence",
   "I am interested in introducing clients to Marqués",
+  "I represent a firm seeking a strategic partnership",
   "I have a specific question",
 ] as const
 const salutations = ["Mr", "Mrs", "Ms", "Dr", "Other"] as const
@@ -32,7 +33,7 @@ export type PartnerEnquiry = {
   locale: Locale
   enquiryType: (typeof enquiryTypes)[number]
   question: string
-  salutation: (typeof salutations)[number]
+  salutation: (typeof salutations)[number] | ""
   firstName: string
   lastName: string
   phone: string
@@ -61,21 +62,21 @@ export function validatePartnerEnquiry(input: unknown): PartnerEnquiryValidation
   const locale = record.locale
   if (typeof locale !== "string" || !["en", "es", "fr", "zh-cn"].includes(locale)) return { ok: false, issue: "invalid" }
 
-  const requiredKeys = ["enquiryType", "salutation", "firstName", "lastName", "phone", "email", "companyLocation"] as const
+  const requiredKeys = ["enquiryType", "firstName", "lastName", "email"] as const
   const values: Record<string, string> = {}
   for (const key of requiredKeys) {
     const value = readString(record, key)
     if (value === null || !value || value.length > limits[key]) return { ok: false, issue: "invalid" }
     values[key] = value
   }
-  const optionalKeys = ["question", "companyName", "companyPosition"] as const
+  const optionalKeys = ["question", "salutation", "phone", "companyName", "companyLocation", "companyPosition"] as const
   for (const key of optionalKeys) {
     const value = readString(record, key, true)
     if (value === null || value.length > limits[key]) return { ok: false, issue: "invalid" }
     values[key] = value
   }
   if (!enquiryTypes.includes(values.enquiryType as (typeof enquiryTypes)[number])) return { ok: false, issue: "invalid" }
-  if (!salutations.includes(values.salutation as (typeof salutations)[number])) return { ok: false, issue: "invalid" }
+  if (values.salutation && !salutations.includes(values.salutation as (typeof salutations)[number])) return { ok: false, issue: "invalid" }
   if (!/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/u.test(values.email)) return { ok: false, issue: "invalid" }
   if (values.enquiryType === "I have a specific question" && !values.question) return { ok: false, issue: "invalid" }
   if (record.privacyConsent !== true) return { ok: false, issue: "invalid" }
@@ -90,11 +91,11 @@ export function createPartnerEnquiryEmail(enquiry: PartnerEnquiry, submittedAt =
   }).format(submittedAt)
   const fields: [string, string][] = [
     ["Enquiry type", enquiry.enquiryType],
-    ...(enquiry.question ? [["Specific question", enquiry.question] as [string, string]] : []),
-    ["Salutation", enquiry.salutation], ["First Name", enquiry.firstName], ["Last Name", enquiry.lastName],
-    ["Telephone / WhatsApp", enquiry.phone], ["Email Address", enquiry.email],
+    ...(enquiry.question ? [["Enquiry details", enquiry.question] as [string, string]] : []),
+    ...(enquiry.salutation ? [["Salutation", enquiry.salutation] as [string, string]] : []), ["First Name", enquiry.firstName], ["Last Name", enquiry.lastName],
+    ...(enquiry.phone ? [["Telephone / WhatsApp", enquiry.phone] as [string, string]] : []), ["Email Address", enquiry.email],
     ...(enquiry.companyName ? [["Company Name", enquiry.companyName] as [string, string]] : []),
-    ["Company Location / Country", enquiry.companyLocation],
+    ...(enquiry.companyLocation ? [["Company Location / Country", enquiry.companyLocation] as [string, string]] : []),
     ...(enquiry.companyPosition ? [["Company Position", enquiry.companyPosition] as [string, string]] : []),
     ["Submitted from", "Marqués Partner Network"], ["Submission language", localeLabels[enquiry.locale]],
     ["Timestamp (Costa Rica)", costaRicaTimestamp],
