@@ -7,7 +7,7 @@ import styles from "./partners.module.css"
 
 const page = {
   title: "Become a Partner",
-  description: "Explore strategic partnerships and introducer relationships with Marqués for Costa Rica residence and private-client services.",
+  description: "Partner with Marqués to coordinate Costa Rica residency by investment for international clients, through referral arrangements or strategic partnerships.",
   path: "/partners",
   image: "/images/private-client/service-support.webp",
 }
