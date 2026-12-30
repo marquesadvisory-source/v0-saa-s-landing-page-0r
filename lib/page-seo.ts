@@ -6,9 +6,9 @@ export const pageSeo = {
     path: "/", image: "/images/editorial/home/private-advisory-lounge-1672.webp",
   },
   "/investments": {
-    title: "Costa Rica Real Assets & Investment Opportunities | Marqués",
-    description: "Explore industrial, logistics, hospitality, development and income-producing real asset sectors evaluated by Marqués in Costa Rica.",
-    path: "/investments", image: "/costa-rica-coast.jpg",
+    title: "Costa Rica Investment Advisory & Real Asset Opportunities | Marqués",
+    description: "Origination, evaluation and structuring of real assets in Costa Rica for investors, funds, developers and asset owners. Explore selected opportunities and local investment mandates.",
+    path: "/investments", image: "/images/marques-official.png",
   },
   "/residency": {
     title: "Costa Rica Residency by Investment | Marqués",

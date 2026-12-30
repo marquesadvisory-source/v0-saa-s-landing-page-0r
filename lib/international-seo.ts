@@ -201,18 +201,18 @@ export const internationalSeo: Record<string, LocalizedSeoEntry> = {
   },
   "/investments": {
     title: {
-      en: "Costa Rica Real Assets Investment Platform",
-      es: "Plataforma de inversión en activos reales en Costa Rica",
-      fr: "Plateforme d’investissement en actifs réels au Costa Rica",
-      "zh-cn": "哥斯达黎加实物资产投资平台",
+      en: "Costa Rica Investment Advisory & Real Asset Opportunities",
+      es: "Asesoría de inversión y oportunidades en activos reales en Costa Rica",
+      fr: "Conseil en investissement et opportunités en actifs réels au Costa Rica",
+      "zh-cn": "哥斯达黎加投资咨询与实物资产机会",
     },
     description: {
-      en: "Explore industrial, logistics, hospitality, development and income-producing real asset sectors evaluated by Marqués in Costa Rica.",
-      es: "Explore los sectores industrial, logístico, hotelero, de desarrollo y activos reales generadores de ingresos que evalúa Marqués en Costa Rica.",
-      fr: "Découvrez les secteurs industriel, logistique, hôtelier, du développement et des actifs réels générateurs de revenus évalués par Marqués au Costa Rica.",
-      "zh-cn": "了解 Marqués 在哥斯达黎加评估的工业、物流、酒店、开发及收益型实物资产行业。",
+      en: "Origination, evaluation and structuring of real assets in Costa Rica for investors, funds, developers and asset owners. Explore selected opportunities and local investment mandates.",
+      es: "Originación, evaluación y estructuración de activos reales en Costa Rica para inversionistas, fondos, desarrolladores y propietarios. Explore oportunidades y mandatos locales.",
+      fr: "Origination, évaluation et structuration d’actifs réels au Costa Rica pour investisseurs, fonds, promoteurs et propriétaires. Découvrez les opportunités et mandats locaux.",
+      "zh-cn": "为投资者、基金、开发商及资产所有者发掘、评估和规划哥斯达黎加实物资产投资机会。探索精选机会及本地投资委托。",
     },
-    image: "/costa-rica-coast.jpg",
+    image: "/images/marques-official.png",
   },
   "/investment-framework": {
     title: {
