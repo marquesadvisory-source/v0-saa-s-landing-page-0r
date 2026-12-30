@@ -273,9 +273,9 @@ export const internationalSeo: Record<string, LocalizedSeoEntry> = {
   "/capital-partners": {
     title: {
       en: pageSeo["/capital-partners"].title,
-      es: "Asesoría de inversión inmobiliaria en Costa Rica | Marqués",
-      fr: "Conseil en investissement immobilier au Costa Rica | Marqués",
-      "zh-cn": "哥斯达黎加房地产投资咨询｜Marqués",
+      es: "Socios de capital en Costa Rica | Marqués",
+      fr: "Partenaires en capital au Costa Rica | Marqués",
+      "zh-cn": "哥斯达黎加资本合作伙伴｜Marqués",
     },
     description: {
       en: pageSeo["/capital-partners"].description,
