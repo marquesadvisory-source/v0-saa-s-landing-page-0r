@@ -286,16 +286,16 @@ export const internationalSeo: Record<string, LocalizedSeoEntry> = {
   },
   "/institutional-inquiry": {
     title: {
-      en: "Institutional Inquiry | Marqués Advisory & Investments",
-      es: "Consulta institucional | Marqués Advisory & Investments",
-      fr: "Demande institutionnelle | Marqués Advisory & Investments",
-      "zh-cn": "机构咨询｜Marqués Advisory & Investments",
+      en: "Institutional Investment Inquiry | Marqués Advisory & Investments",
+      es: "Consulta institucional de inversiones | Marqués Advisory & Investments",
+      fr: "Demande institutionnelle d’investissement | Marqués Advisory & Investments",
+      "zh-cn": "机构投资咨询｜Marqués Advisory & Investments",
     },
     description: {
-      en: "Start a private institutional inquiry regarding real asset preparation and structuring in Costa Rica.",
-      es: "Inicie una consulta institucional privada sobre la preparación y estructuración de activos reales en Costa Rica.",
-      fr: "Entamez une demande institutionnelle privée concernant la préparation et la structuration d’actifs réels au Costa Rica.",
-      "zh-cn": "就哥斯达黎加实物资产准备和架构设计发起私人机构咨询。",
+      en: "Discuss your Costa Rica investment mandate, development project or real asset objective privately with Marqués Advisory & Investments.",
+      es: "Converse en privado con Marqués sobre su mandato de inversión, proyecto de desarrollo u objetivo en activos reales en Costa Rica.",
+      fr: "Échangez en privé avec Marqués sur votre mandat d’investissement, projet de développement ou objectif en actifs réels au Costa Rica.",
+      "zh-cn": "与 Marqués 私下讨论您在哥斯达黎加的投资委托、开发项目或实物资产目标。",
     },
   },
 }
